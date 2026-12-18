@@ -1,0 +1,59 @@
+{
+  "schema": "gates-act-decision-triage-research-context-v1",
+  "competitor": {
+    "team": "Three-Pointer",
+    "entry": "More screening decisions from fewer measurements",
+    "kaggle_writeup": "https://www.kaggle.com/competitions/ai-4-s-open-innovation-artificial-intelligence-for-life-scien/writeups/more-screening-decisions-from-fewer-measurements#3533055",
+    "repository": "https://github.com/logxio/ooc-evaluation-audit",
+    "repository_commit_inspected": "5f46b15b6c439b1d1254a5e767a0e31a41f71d3e",
+    "technical_report": "https://github.com/logxio/ooc-evaluation-audit/blob/main/technical_report.pdf",
+    "workbench": "https://logxio.github.io/ooc-evaluation-audit/workbench/",
+    "reported_result": {
+      "calls_released": 925,
+      "possible_calls": 965,
+      "wrong_calls": 69,
+      "exposure_wells": 12119,
+      "measured_only_calls": 818,
+      "measured_only_wrong_calls": 75,
+      "measured_only_exposure_wells": 13503,
+      "reported_well_reduction_fraction": 0.102
+    },
+    "verified_method_summary": [
+      "AnchorBoost residual gradient boosting over an interpolation anchor",
+      "exhaustive sparse-design supervision",
+      "training-only activity-score cutoff",
+      "group-calibrated conformal selective release",
+      "direct measured threshold crossings released as active",
+      "unresolved cases completed rather than forced"
+    ],
+    "interpretation_boundary": "Activity is the full-series assay reference, not independently established biological toxicity; the risk statement is group-average selective-call error, not a per-batch guarantee.",
+    "local_verification": {
+      "technical_report_sha256": "23b7f2081eed03045f037d3fb6606f4785b3ef7db43cf45d7eae704aec7eccb4",
+      "readme_sha256": "85fe0a5b6f6111fbd9cb76ed819f7d1e75cbf86df99ff2a4437ebe6570cc370a",
+      "paper_nested_decision_sha256": "22de67e35239a390a03e93d1df2c557671837944afc341e1eb2f5d46a9c094d7"
+    },
+    "transfer_boundary": "Ideas were independently reimplemented. No competitor source or presentation asset was copied into GATES-ACT."
+  },
+  "organ_on_chip_eligibility": [
+    {
+      "doi": "10.5281/zenodo.10203721",
+      "records": 3072,
+      "independence_unit": "acquisition date",
+      "groups": 59,
+      "labels": "expert image-quality good/bad",
+      "decision_level_mea_test_eligible": false,
+      "reason": "No compound dose-series MEA effect truth or compatible measurement-cost contract."
+    },
+    {
+      "doi": "10.5281/zenodo.10301912",
+      "records": 1407,
+      "independence_unit": "organoid",
+      "groups": 64,
+      "laboratories": 2,
+      "labels": "segmentation masks and longitudinal size metadata",
+      "decision_level_mea_test_eligible": false,
+      "reason": "No paired compounds, dose-series electrophysiology, or biological effect calls."
+    }
+  ],
+  "conclusion": "No inspected organ-on-chip archive is eligible to validate or rescue the MEA decision claim; both remain independent imaging stress tests."
+}

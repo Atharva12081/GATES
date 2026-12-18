@@ -1,0 +1,15 @@
+{
+  "dataset": "OrganoID gemcitabine PI fluorescence",
+  "groups": 6,
+  "grid_cells_per_group": 133,
+  "max_budget": 30,
+  "target_nrmse": 0.12,
+  "validation": "leave-one-replicate-out; three training and two calibration groups",
+  "act_mean_nrmse_over_budget": 0.059028593451614854,
+  "decisions": {
+    "STOP": 4,
+    "ABSTAIN": 2
+  },
+  "stopped_tolerance_violations": 0,
+  "retrospective_grid_measurement_reduction": 0.6416040100250626
+}

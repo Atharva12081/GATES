@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GATES-ACT defense replay</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="kicker">GATES-ACT · OFFLINE EVALUATION REPLAY</p>
+        <h1>Choose the next neural MEA measurement under uncertainty</h1>
+        <p class="lede">Frozen artifacts only. Future assay cells stay hidden until their scheduled replay round.</p>
+      </div>
+      <div class="release-lock">
+        <span>RELEASE ACTION</span>
+        <strong>COMPLETE OR ABSTAIN</strong>
+        <small>Early stopping disabled</small>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Replay controls">
+      <label>Case
+        <select id="case-select"></select>
+      </label>
+      <label>Available round
+        <input id="round" type="range" min="1" max="4" value="2" step="1">
+        <output id="round-label">2</output>
+      </label>
+      <button id="play" type="button">Play replay</button>
+      <button id="reveal" type="button" class="secondary" hidden>Reveal retained failure</button>
+    </section>
+
+    <section class="scenario">
+      <div>
+        <p class="eyebrow" id="case-label"></p>
+        <h2 id="compound"></h2>
+        <p id="selection-rule"></p>
+      </div>
+      <div class="scenario-state" id="scenario-state"></div>
+    </section>
+
+    <section class="workspace">
+      <article class="assay-panel">
+        <div class="panel-title">
+          <div>
+            <p class="eyebrow">LEGAL VISIBILITY</p>
+            <h3>Observed and hidden dose-time cells</h3>
+          </div>
+          <div class="legend"><span class="obs"></span>Observed <span class="new"></span>New this round <span class="hidden"></span>Hidden</div>
+        </div>
+        <div id="heatmap" class="heatmap" role="img" aria-label="Dose by assay day measurement grid"></div>
+        <p class="caption">Index mapping and selected cells come directly from the frozen acquisition trace.</p>
+      </article>
+
+      <article class="decision-panel">
+        <p class="eyebrow">CURRENT EVIDENCE</p>
+        <h3>Conditional maximum variance</h3>
+        <div class="metric-grid">
+          <div><span>Protected recall</span><strong id="cmv-recall"></strong></div>
+          <div><span>Effect precision</span><strong id="cmv-precision"></strong></div>
+          <div><span>Hidden NRMSE</span><strong id="cmv-nrmse"></strong></div>
+          <div><span>Posterior uncertainty</span><strong id="cmv-uncertainty"></strong></div>
+        </div>
+        <div class="comparison">
+          <p>Matched fixed sentinel</p>
+          <div><span>Recall</span><strong id="fixed-recall"></strong></div>
+          <div><span>Hidden NRMSE</span><strong id="fixed-nrmse"></strong></div>
+        </div>
+        <div class="next-step" id="next-step"></div>
+      </article>
+    </section>
+
+    <section class="evidence-strip">
+      <div><span>76</span><p>held-out external compound groups</p></div>
+      <div><span>97.87%</span><p>group-weighted protected recall</p></div>
+      <div><span>0.334</span><p>pooled hidden-response NRMSE</p></div>
+      <div><span>0%</span><p>claimed physical session savings</p></div>
+    </section>
+
+    <footer>
+      <p><strong>Evidence boundary:</strong> no eligible independent confirmation dataset was found. This replay demonstrates saved held-out outputs, not a live laboratory experiment.</p>
+      <button id="audit" type="button" class="text-button">Show artifact hashes</button>
+      <pre id="hashes" hidden></pre>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

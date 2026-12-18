@@ -1,0 +1,1155 @@
+                                       Wellplate.ID             M03864            M03869            M04145            M04149                                                     Wellplate.ID            M03861            M04688            M04698                                                    Wellplate.ID             M04827            M04833            M04838            M04840                                             Wellplate.ID    M04685       M04689     M04690   M04693
+
+
+
+
+                                                                     Acetaminophen                                                                                                                        Amoxicillin                                                                                                                          BDE47                                                                                                              Dieldrin
+
+                                                                                                                                                                                                                                                                                                  15
+
+
+
+
+            AUC                                                                                                                            AUC                                                                                                                             AUC                                                                                                                             AUC
+                                   9                                                                                                                              15
+                                                                                                                                                                                                                                                                                                                                                                                                                                   10
+
+                                                                                                                                                                                                                                                                                                  10
+
+
+                                   6                                                                                                                              10
+
+
+
+
+(Mean Spheroid Firing Rate [Hz])                                                                                               (Mean Spheroid Firing Rate [Hz])                                                                                                (Mean Spheroid Firing Rate [Hz])                                                                                                (Mean Spheroid Firing Rate [Hz])
+                                                                                                                                                                                                                                                                                                                                                                                                                                    5
+                                                                                                                                                                                                                                                                                                   5
+                                   3                                                                                                                              5
+
+
+
+
+                                   0                                                                                                                              0                                                                                                                                0                                                                                                                                0
+
+                                             0            0.1              1          10              30          90                                                         0            0.1              1          10              30          90                                                         0            0.1              1          10              30          90                                                           0        0.1       1         10     30     90
+                                                                    Concentration                                                                                                                   Concentration                                                                                                                   Concentration                                                                                                             Concentration
+
+                                       Wellplate.ID             M03864            M03869            M04145            M04149                                                     Wellplate.ID            M03861            M04688            M04838                                                              Wellplate.ID            M03861            M03864            M03869                                                      Wellplate.ID    M04693       M04827     M04833   M04840
+
+
+
+
+                                                                          Loperamide                                                                                                                 Methylmercury                                                                                                                       Valproic Acid                                                                                                                BPA
+                                                                                                                                                                  6                                                                                                                                4                                                                                                                              10.0
+                                   8
+
+
+
+
+            AUC                                                                                                                            AUC                                                                                                                             AUC                                                                                                                             AUC
+                                                                                                                                                                                                                                                                                                   3                                                                                                                               7.5
+                                   6
+                                                                                                                                                                  4
+
+
+
+                                   4                                                                                                                                                                                                                                                               2                                                                                                                               5.0
+
+
+
+
+(Mean Spheroid Firing Rate [Hz])                                                                                               (Mean Spheroid Firing Rate [Hz])                                                                                                (Mean Spheroid Firing Rate [Hz])                                                                                                (Mean Spheroid Firing Rate [Hz])
+                                                                                                                                                                  2
+
+                                   2                                                                                                                                                                                                                                                               1                                                                                                                               2.5
+
+
+
+
+                                   0                                                                                                                              0                                                                                                                                0                                                                                                                               0.0
+
+                                             0            0.1              1          10              30          90                                                         0            0.1              1          10              30          90                                                         0            0.1              1          10              30          90                                                           0        0.1       1         10     30     90
+                                                                    Concentration                                                                                                                   Concentration                                                                                                                   Concentration                                                                                                             Concentration
+
+                                                 Wellplate.ID            M03864            M03869            M04693                                                    Wellplate.ID             M03861            M04688            M05027            M05036
+
+
+
+
+                                                                         Deltamethrin                                                                                                                    Domoic Acid
+                                                                                                                                                                  6
+
+
+
+                                   3
+
+
+
+
+            AUC                                                                                                                            AUC
+                                                                                                                                                                  4
+
+                                   2
+
+
+
+
+(Mean Spheroid Firing Rate [Hz])                                                                                               (Mean Spheroid Firing Rate [Hz])
+                                                                                                                                                                  2
+                                   1
+
+
+
+
+                                   0                                                                                                                              0
+
+                                             0            0.1              1          10              30          90                                                         0            0.1             0.3          1              10          30
+                                                                    Concentration                                                                                                                   Concentration
+                                                        Wellplate.ID           M03864            M03869            M04145            M04149                                                                   Wellplate.ID            M03861            M04688            M04698                                                                    Wellplate.ID           M04827            M04833            M04838            M04840                                                           Wellplate.ID    M04685       M04689     M04690   M04693
+
+
+
+
+                                                                                    Acetaminophen                                                                                                                                      Amoxicillin                                                                                                                                        BDE47                                                                                                                            Dieldrin
+
+
+
+
+                   AUC                                                                                                                                           AUC                                                                                                                                           AUC                                                                                                                                           AUC
+                                                                                                                                                                                                                                                                                                                                              700
+                                                                                                                                                                                                700                                                                                                                                                                                                                                                                                         700
+
+
+
+                                                  800
+                                                                                                                                                                                                                                                                                                                                              600
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            600
+                                                                                                                                                                                                600
+
+
+
+                                                                                                                                                                                                                                                                                                                                              500
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            500
+
+
+
+
+(Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])
+                                                  600                                                                                                                                           500
+
+
+                                                                                                                                                                                                                                                                                                                                              400
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            400
+                                                                                                                                                                                                400
+
+
+                                                  400                                                                                                                                                                                                                                                                                         300
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            300
+                                                                                                                                                                                                300
+
+                                                              0          0.1              1          10             30           90                                                                         0          0.1              1          10             30           90                                                                         0          0.1              1          10             30           90                                                                         0        0.1       1         10    30      90
+                                                                                   Concentration                                                                                                                                 Concentration                                                                                                                                 Concentration                                                                                                                           Concentration
+
+                                                        Wellplate.ID           M03864            M03869            M04145            M04149                                                                   Wellplate.ID            M03861            M04688            M04838                                                                            Wellplate.ID            M03861            M03864            M03869                                                                    Wellplate.ID    M04693       M04827     M04833   M04840
+
+
+
+
+                                                                                         Loperamide                                                                                                                               Methylmercury                                                                                                                                     Valproic Acid                                                                                                                              BPA
+                                                  600
+
+
+
+
+                   AUC                                                                                                                                           AUC                                                                                                                                           AUC                                                                                                                                           AUC
+                                                                                                                                                                                                600
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            600
+                                                  500                                                                                                                                                                                                                                                                                         500
+
+
+
+                                                                                                                                                                                                500
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            500
+                                                  400
+
+
+
+
+(Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])
+                                                                                                                                                                                                                                                                                                                                              400
+
+
+                                                                                                                                                                                                400
+                                                  300                                                                                                                                                                                                                                                                                                                                                                                                                                       400
+
+
+
+                                                                                                                                                                                                                                                                                                                                              300
+                                                  200                                                                                                                                           300
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            300
+                                                              0          0.1              1          10             30           90                                                                         0          0.1              1          10             30           90                                                                         0          0.1              1          10             30           90                                                                         0        0.1       1         10    30      90
+                                                                                   Concentration                                                                                                                                 Concentration                                                                                                                                 Concentration                                                                                                                           Concentration
+
+                                                                Wellplate.ID            M03864            M03869            M04693                                                                    Wellplate.ID           M03861            M04688            M05027            M05036
+
+
+
+
+                                                                                        Deltamethrin                                                                                                                                  Domoic Acid
+                                                                                                                                                                                                700
+
+
+
+
+                   AUC                                                                                                                                           AUC
+                                                  800
+
+                                                                                                                                                                                                600
+
+                                                  700
+
+
+
+                                                  600                                                                                                                                           500
+
+
+
+
+(Spheroid Spike Amplitude 90th Percentile [µV])                                                                                               (Spheroid Spike Amplitude 90th Percentile [µV])
+                                                  500
+                                                                                                                                                                                                400
+
+
+                                                  400
+
+
+                                                                                                                                                                                                300
+
+                                                              0          0.1              1          10             30           90                                                                         0          0.1             0.3          1             10           30
+                                                                                   Concentration                                                                                                                                 Concentration
+                                      Wellplate.ID            M03864            M03869            M04145            M04149                                                  Wellplate.ID            M03861            M04688            M04698                                                  Wellplate.ID            M04827            M04833            M04838            M04840                                         Wellplate.ID     M04685         M04689    M04690   M04693
+
+
+
+
+                                                                   Acetaminophen                                                                                                                     Amoxicillin                                                                                                                       BDE47                                                                                                               Dieldrin
+                                  8
+                                                                                                                                                               8                                                                                                                            8
+
+
+
+
+             AUC                                                                                                                          AUC                                                                                                                          AUC                                                                                                                          AUC
+                                                                                                                                                                                                                                                                                                                                                                                                                         6
+                                  6                                                                                                                                                                                                                                                         6
+                                                                                                                                                               6
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                         4
+                                  4                                                                                                                            4                                                                                                                            4
+
+
+
+
+(Spheroid Burst Frequency [Hz])   2                                                                                          (Spheroid Burst Frequency [Hz])   2                                                                                          (Spheroid Burst Frequency [Hz])   2                                                                                          (Spheroid Burst Frequency [Hz])   2
+
+
+
+
+                                  0                                                                                                                            0                                                                                                                            0                                                                                                                            0
+
+                                           0           0.1               1           10             30              90                                                  0           0.1               1           10             30              90                                                  0           0.1               1           10             30              90                                                  0         0.1        1          10     30     90
+                                                                  Concentration                                                                                                                Concentration                                                                                                                Concentration                                                                                                         Concentration
+
+                                      Wellplate.ID            M03864            M03869            M04145            M04149                                                  Wellplate.ID            M03861            M04688            M04838                                                           Wellplate.ID            M03861            M03864            M03869                                                  Wellplate.ID     M04693         M04827    M04833   M04840
+
+
+
+
+                                                                        Loperamide                                                                                                              Methylmercury                                                                                                                    Valproic Acid                                                                                                              BPA
+                                                                                                                                                                                                                                                                                                                                                                                                                         8
+
+
+
+                                                                                                                                                               6
+                                  6
+
+
+
+
+             AUC                                                                                                                          AUC                                                                                                                          AUC                                                                                                                          AUC
+                                                                                                                                                                                                                                                                                                                                                                                                                         6
+                                                                                                                                                                                                                                                                                            4
+
+
+                                  4                                                                                                                            4
+                                                                                                                                                                                                                                                                                                                                                                                                                         4
+
+
+
+
+(Spheroid Burst Frequency [Hz])                                                                                              (Spheroid Burst Frequency [Hz])                                                                                              (Spheroid Burst Frequency [Hz])                                                                                              (Spheroid Burst Frequency [Hz])
+                                                                                                                                                                                                                                                                                            2
+                                  2                                                                                                                            2
+                                                                                                                                                                                                                                                                                                                                                                                                                         2
+
+
+
+
+                                  0                                                                                                                            0                                                                                                                            0                                                                                                                            0
+
+                                           0           0.1               1           10             30              90                                                  0           0.1               1           10             30              90                                                  0           0.1               1           10             30              90                                                  0         0.1        1          10     30     90
+                                                                  Concentration                                                                                                                Concentration                                                                                                                Concentration                                                                                                         Concentration
+
+                                               Wellplate.ID            M03864            M03869            M04693                                                  Wellplate.ID            M03861            M04688            M05027            M05036
+
+
+
+
+                                                                       Deltamethrin                                                                                                                 Domoic Acid
+
+
+
+
+                                  3
+
+
+
+
+             AUC                                                                                                                          AUC
+                                                                                                                                                               4
+
+
+
+                                  2
+
+
+
+
+(Spheroid Burst Frequency [Hz])                                                                                              (Spheroid Burst Frequency [Hz])
+                                                                                                                                                               2
+
+                                  1
+
+
+
+
+                                  0                                                                                                                            0
+
+                                           0           0.1               1           10             30              90                                                  0           0.1              0.3          1              10              30
+                                                                  Concentration                                                                                                                Concentration
+                                                   Wellplate.ID             M03864            M03869            M04145            M04149                                                                Wellplate.ID            M03861            M04688            M04698                                                               Wellplate.ID             M04827            M04833            M04838            M04840                                                      Wellplate.ID    M04685       M04689     M04690   M04693
+
+
+
+
+                                                                                 Acetaminophen                                                                                                                                   Amoxicillin                                                                                                                                     BDE47                                                                                                                       Dieldrin
+                                                                                                                                                                                         60
+
+                                                                                                                                                                                                                                                                                                                                    80                                                                                                                                         50
+
+
+
+
+                  AUC                                                                                                                                        AUC                                                                                                                                        AUC                                                                                                                                        AUC
+                                              40
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                               40
+                                                                                                                                                                                                                                                                                                                                    60
+                                                                                                                                                                                         40
+                                              30
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                               30
+
+                                                                                                                                                                                                                                                                                                                                    40
+
+
+
+
+(Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])
+                                              20
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                               20
+                                                                                                                                                                                         20
+
+                                                                                                                                                                                                                                                                                                                                    20
+                                              10                                                                                                                                                                                                                                                                                                                                                                                                                               10
+
+
+
+
+                                              0                                                                                                                                          0                                                                                                                                          0                                                                                                                                          0
+
+                                                         0            0.1              1           10             30          90                                                                    0            0.1              1           10             30          90                                                                    0            0.1              1           10             30          90                                                                    0        0.1       1         10     30     90
+                                                                                Concentration                                                                                                                              Concentration                                                                                                                              Concentration                                                                                                                      Concentration
+
+                                                   Wellplate.ID             M03864            M03869            M04145            M04149                                                                Wellplate.ID            M03861            M04688            M04838                                                                         Wellplate.ID            M03861            M03864            M03869                                                               Wellplate.ID    M04693       M04827     M04833   M04840
+
+
+
+
+                                                                                      Loperamide                                                                                                                            Methylmercury                                                                                                                                  Valproic Acid                                                                                                                         BPA
+                                                                                                                                                                                                                                                                                                                                    20
+                                              30
+
+
+
+
+                  AUC                                                                                                                                        AUC                                                                                                                                        AUC                                                                                                                                        AUC
+                                                                                                                                                                                         15
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                               75
+                                                                                                                                                                                                                                                                                                                                    15
+
+
+                                              20
+
+                                                                                                                                                                                         10
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                               50
+                                                                                                                                                                                                                                                                                                                                    10
+
+
+
+
+(Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])
+                                              10
+                                                                                                                                                                                         5                                                                                                                                                                                                                                                                                     25
+                                                                                                                                                                                                                                                                                                                                    5
+
+
+
+
+                                              0                                                                                                                                          0                                                                                                                                          0                                                                                                                                          0
+
+                                                         0            0.1              1           10             30          90                                                                    0            0.1              1           10             30          90                                                                    0            0.1              1           10             30          90                                                                    0        0.1       1         10     30     90
+                                                                                Concentration                                                                                                                              Concentration                                                                                                                              Concentration                                                                                                                      Concentration
+
+                                                             Wellplate.ID            M03864            M03869            M04693                                                               Wellplate.ID             M03861            M04688            M05027            M05036
+
+
+
+
+                                                                                     Deltamethrin                                                                                                                               Domoic Acid
+
+
+                                                                                                                                                                                         40
+
+
+
+
+                  AUC                                                                                                                                        AUC
+                                              20
+                                                                                                                                                                                         30
+
+
+
+
+                                                                                                                                                                                         20
+
+
+
+
+(Mean Spheroid Burst Peak Firing Rate [Hz])                                                                                                (Mean Spheroid Burst Peak Firing Rate [Hz])
+                                              10
+
+
+                                                                                                                                                                                         10
+
+
+
+
+                                              0                                                                                                                                          0
+
+                                                         0            0.1              1           10             30          90                                                                    0            0.1             0.3          1              10          30
+                                                                                Concentration                                                                                                                              Concentration
+                                          Wellplate.ID           M03864            M03869            M04145            M04149                                                     Wellplate.ID            M03861            M04688            M04698                                                      Wellplate.ID           M04827            M04833            M04838            M04840                                            Wellplate.ID    M04685       M04689     M04690    M04693
+
+
+
+
+                                                                      Acetaminophen                                                                                                                        Amoxicillin                                                                                                                       BDE47                                                                                                                Dieldrin
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                   800
+                                                                                                                                                                                                                                                                                                   3000
+
+
+
+
+             AUC                                                                                                                             AUC                                                                                                                             AUC                                                                                                                             AUC
+                                                                                                                                                                   900
+                                   1000
+                                                                                                                                                                                                                                                                                                                                                                                                                                   600
+
+
+                                                                                                                                                                                                                                                                                                   2000
+                                                                                                                                                                   600
+                                                                                                                                                                                                                                                                                                                                                                                                                                   400
+
+
+
+
+(Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)
+                                   500
+
+                                                                                                                                                                                                                                                                                                   1000
+                                                                                                                                                                   300
+                                                                                                                                                                                                                                                                                                                                                                                                                                   200
+
+
+
+
+                                     0                                                                                                                               0                                                                                                                               0                                                                                                                               0
+
+                                                 0          0.1             1          10             30          90                                                             0          0.1             1          10             30          90                                                             0          0.1             1          10             30          90                                                            0       0.1       1         10    30      90
+                                                                     Concentration                                                                                                                   Concentration                                                                                                                   Concentration                                                                                                            Concentration
+
+                                          Wellplate.ID           M03864            M03869            M04145            M04149                                                     Wellplate.ID            M03861            M04688            M04838                                                              Wellplate.ID            M03861            M03864            M03869                                                     Wellplate.ID    M04693       M04827     M04833    M04840
+
+
+
+
+                                                                           Loperamide                                                                                                                 Methylmercury                                                                                                                       Valproic Acid                                                                                                               BPA
+
+
+                                                                                                                                                                   800
+                                                                                                                                                                                                                                                                                                                                                                                                                                   600
+                                   600
+                                                                                                                                                                                                                                                                                                   750
+
+
+
+
+             AUC                                                                                                                             AUC                                                                                                                             AUC                                                                                                                             AUC
+                                                                                                                                                                   600
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                   400
+                                   400                                                                                                                                                                                                                                                             500
+
+                                                                                                                                                                   400
+
+
+
+
+(Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)
+                                   200                                                                                                                                                                                                                                                                                                                                                                                             200
+                                                                                                                                                                                                                                                                                                   250
+                                                                                                                                                                   200
+
+
+
+
+                                     0                                                                                                                               0                                                                                                                               0                                                                                                                               0
+
+                                                 0          0.1             1          10             30          90                                                             0          0.1             1          10             30          90                                                             0          0.1             1          10             30          90                                                            0       0.1       1         10    30      90
+                                                                     Concentration                                                                                                                   Concentration                                                                                                                   Concentration                                                                                                            Concentration
+
+                                                  Wellplate.ID            M03864            M03869            M04693                                                      Wellplate.ID           M03861            M04688            M05027            M05036
+
+
+
+
+                                                                          Deltamethrin                                                                                                                    Domoic Acid
+
+
+
+                                   2000
+                                                                                                                                                                   1500
+
+
+
+
+             AUC                                                                                                                             AUC
+                                   1500
+
+                                                                                                                                                                   1000
+
+
+
+
+(Mean Spheroid Spikes per Burst)                                                                                                (Mean Spheroid Spikes per Burst)
+                                   1000
+
+
+
+                                                                                                                                                                   500
+                                   500
+
+
+
+
+                                     0                                                                                                                               0
+
+                                                 0          0.1             1          10             30          90                                                             0          0.1            0.3          1             10          30
+                                                                     Concentration                                                                                                                   Concentration
+                                                        Wellplate.ID           M03864            M03869            M04145            M04149                                                                 Wellplate.ID            M03861            M04688            M04698                                                                    Wellplate.ID           M04827            M04833            M04838            M04840                                                         Wellplate.ID    M04685       M04689     M04690   M04693
+
+
+
+
+                                                                                    Acetaminophen                                                                                                                                    Amoxicillin                                                                                                                                        BDE47                                                                                                                          Dieldrin
+                                                                                                                                                                                               20                                                                                                                                           50
+                                                  25
+
+
+
+
+                    AUC                                                                                                                                           AUC                                                                                                                                         AUC                                                                                                                                           AUC
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         15
+
+
+                                                                                                                                                                                                                                                                                                                                            40
+                                                  20
+                                                                                                                                                                                               15
+
+
+                                                                                                                                                                                                                                                                                                                                            30                                                                                                                                           10
+                                                  15
+
+                                                                                                                                                                                               10
+
+
+
+
+(Mean Spheroid Spikes per Burst per Electrode)                                                                                                (Mean Spheroid Spikes per Burst per Electrode)                                                                                              (Mean Spheroid Spikes per Burst per Electrode)                                                                                                (Mean Spheroid Spikes per Burst per Electrode)
+                                                                                                                                                                                                                                                                                                                                            20
+                                                  10
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         5
+                                                                                                                                                                                               5
+                                                   5                                                                                                                                                                                                                                                                                        10
+
+
+
+
+                                                   0                                                                                                                                           0                                                                                                                                             0                                                                                                                                           0
+
+                                                              0          0.1              1          10             30           90                                                                       0          0.1              1          10             30           90                                                                         0          0.1              1          10             30           90                                                                       0        0.1       1         10    30      90
+                                                                                   Concentration                                                                                                                               Concentration                                                                                                                                 Concentration                                                                                                                         Concentration
+
+                                                        Wellplate.ID           M03864            M03869            M04145            M04149                                                                 Wellplate.ID            M03861            M04688            M04838                                                                            Wellplate.ID            M03861            M03864            M03869                                                                  Wellplate.ID    M04693       M04827     M04833   M04840
+
+
+
+
+                                                                                         Loperamide                                                                                                                             Methylmercury                                                                                                                                     Valproic Acid                                                                                                                            BPA
+                                                 12.5
+                                                                                                                                                                                                                                                                                                                                           10.0
+
+
+
+
+                    AUC                                                                                                                                           AUC                                                                                                                                         AUC                                                                                                                                           AUC
+                                                                                                                                                                                               6
+                                                 10.0
+
+                                                                                                                                                                                                                                                                                                                                            7.5
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         20
+
+                                                  7.5
+                                                                                                                                                                                               4
+
+                                                                                                                                                                                                                                                                                                                                            5.0
+
+
+
+
+(Mean Spheroid Spikes per Burst per Electrode)                                                                                                (Mean Spheroid Spikes per Burst per Electrode)                                                                                              (Mean Spheroid Spikes per Burst per Electrode)                                                                                                (Mean Spheroid Spikes per Burst per Electrode)
+                                                  5.0
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         10
+                                                                                                                                                                                               2
+                                                                                                                                                                                                                                                                                                                                            2.5
+                                                  2.5
+
+
+
+
+                                                  0.0                                                                                                                                          0                                                                                                                                            0.0                                                                                                                                          0
+
+                                                              0          0.1              1          10             30           90                                                                       0          0.1              1          10             30           90                                                                         0          0.1              1          10             30           90                                                                       0        0.1       1         10    30      90
+                                                                                   Concentration                                                                                                                               Concentration                                                                                                                                 Concentration                                                                                                                         Concentration
+
+                                                                Wellplate.ID            M03864            M03869            M04693                                                                  Wellplate.ID           M03861            M04688            M05027            M05036
+
+
+
+
+                                                                                        Deltamethrin                                                                                                                                Domoic Acid
+
+
+
+
+                    AUC                                                                                                                                           AUC
+                                                                                                                                                                                               20
+                                                  20
+
+
+
+                                                                                                                                                                                               15
+                                                  15
+
+
+
+
+                                                                                                                                                                                               10
+                                                  10
+
+
+
+
+(Mean Spheroid Spikes per Burst per Electrode)                                                                                                (Mean Spheroid Spikes per Burst per Electrode)
+                                                   5                                                                                                                                           5
+
+
+
+
+                                                   0                                                                                                                                           0
+
+                                                              0          0.1              1          10             30           90                                                                       0          0.1             0.3          1             10           30
+                                                                                   Concentration                                                                                                                               Concentration
+                                           Wellplate.ID             M03864            M03869            M04145            M04149                                                        Wellplate.ID            M03861            M04688            M04698                                                       Wellplate.ID             M04827            M04833            M04838            M04840                                            Wellplate.ID    M04685       M04689     M04690   M04693
+
+
+
+
+                                                                         Acetaminophen                                                                                                                           Amoxicillin                                                                                                                             BDE47                                                                                                             Dieldrin
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                              6
+                                      6                                                                                                                                  6                                                                                                                                 7.5
+
+
+
+
+             AUC                                                                                                                                AUC                                                                                                                                AUC                                                                                                                                AUC                     4
+                                      4                                                                                                                                  4                                                                                                                                 5.0
+
+
+
+
+(Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])
+                                                                                                                                                                         2                                                                                                                                                                                                                                                                    2
+                                                                                                                                                                                                                                                                                                           2.5
+                                      2
+
+
+
+
+                                                                                                                                                                         0                                                                                                                                 0.0                                                                                                                                0
+                                      0
+                                                 0            0.1              1          10              30          90                                                            0            0.1              1          10              30          90                                                            0            0.1              1          10              30          90                                                          0        0.1       1         10     30     90
+                                                                        Concentration                                                                                                                      Concentration                                                                                                                      Concentration                                                                                                            Concentration
+
+                                           Wellplate.ID             M03864            M03869            M04145            M04149                                                        Wellplate.ID            M03861            M04688            M04838                                                                 Wellplate.ID            M03861            M03864            M03869                                                     Wellplate.ID    M04693       M04827     M04833   M04840
+
+
+
+
+                                                                              Loperamide                                                                                                                    Methylmercury                                                                                                                          Valproic Acid                                                                                                               BPA
+                                                                                                                                                                                                                                                                                                            8
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                              6
+
+                                                                                                                                                                         4
+
+
+
+
+             AUC                                                                                                                                AUC                                                                                                                                AUC                                                                                                                                AUC
+                                      6
+                                                                                                                                                                                                                                                                                                            6
+
+
+                                                                                                                                                                         3                                                                                                                                                                                                                                                                    4
+
+                                      4
+                                                                                                                                                                                                                                                                                                            4
+
+
+
+
+(Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])
+                                                                                                                                                                         2
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                              2
+                                      2                                                                                                                                                                                                                                                                     2
+                                                                                                                                                                         1
+
+
+
+
+                                      0                                                                                                                                  0                                                                                                                                  0                                                                                                                                 0
+
+                                                 0            0.1              1          10              30          90                                                            0            0.1              1          10              30          90                                                            0            0.1              1          10              30          90                                                          0        0.1       1         10     30     90
+                                                                        Concentration                                                                                                                      Concentration                                                                                                                      Concentration                                                                                                            Concentration
+
+                                                     Wellplate.ID            M03864            M03869            M04693                                                       Wellplate.ID             M03861            M04688            M05027            M05036
+
+
+
+
+                                                                             Deltamethrin                                                                                                                       Domoic Acid
+
+
+
+
+                                                                                                                                                                        7.5
+
+
+
+
+             AUC                                                                                                                                AUC
+                                     7.5
+
+
+
+
+                                                                                                                                                                        5.0
+                                     5.0
+
+
+
+
+(Mean Spheroid Burst Duration [s])                                                                                                 (Mean Spheroid Burst Duration [s])
+                                     2.5                                                                                                                                2.5
+
+
+
+
+                                     0.0                                                                                                                                0.0
+
+                                                 0            0.1              1          10              30          90                                                            0            0.1             0.3          1              10          30
+                                                                        Concentration                                                                                                                      Concentration
+                                Wellplate.ID           M03864            M03869            M04145            M04149                                           Wellplate.ID            M03861            M04688            M04698                                             Wellplate.ID           M04827            M04833            M04838            M04840                                   Wellplate.ID    M04685       M04689     M04690   M04693
+
+
+
+
+                                                            Acetaminophen                                                                                                              Amoxicillin                                                                                                                 BDE47                                                                                                    Dieldrin
+                                                                                                                                                                                                                                                                      1000
+                                                                                                                                                                                                                                                                                                                                                                                             800
+                          600                                                                                                                   500
+
+
+
+
+                                                                                                                                                400                                                                                                                   750
+                                                                                                                                                                                                                                                                                                                                                                                             600
+
+
+
+        AUC                                                                                                                   AUC                                                                                                                   AUC                                                                                                                    AUC
+                          400
+                                                                                                                                                300
+                                                                                                                                                                                                                                                                      500
+                                                                                                                                                                                                                                                                                                                                                                                             400
+
+
+
+(Mean Spheroid IBI [s])                                                                                               (Mean Spheroid IBI [s])                                                                                               (Mean Spheroid IBI [s])                                                                                                (Mean Spheroid IBI [s])
+                                                                                                                                                200
+                          200
+                                                                                                                                                                                                                                                                      250                                                                                                                    200
+                                                                                                                                                100
+
+
+
+
+                           0                                                                                                                     0                                                                                                                      0                                                                                                                      0
+
+                                      0          0.1              1          10             30          90                                                  0          0.1              1          10             30          90                                                   0          0.1              1          10             30          90                                                  0        0.1       1         10    30      90
+                                                           Concentration                                                                                                         Concentration                                                                                                          Concentration                                                                                                   Concentration
+
+                                Wellplate.ID           M03864            M03869            M04145            M04149                                           Wellplate.ID            M03861            M04688            M04838                                                     Wellplate.ID            M03861            M03864            M03869                                            Wellplate.ID    M04693       M04827     M04833   M04840
+
+
+
+
+                                                                 Loperamide                                                                                                       Methylmercury                                                                                                              Valproic Acid                                                                                                      BPA
+
+                                                                                                                                                                                                                                                                                                                                                                                             800
+
+
+                          750
+                                                                                                                                                600                                                                                                                   600
+                                                                                                                                                                                                                                                                                                                                                                                             600
+
+
+
+        AUC               500                                                                                                 AUC                                                                                                                   AUC                                                                                                                    AUC
+                                                                                                                                                400                                                                                                                   400
+                                                                                                                                                                                                                                                                                                                                                                                             400
+
+
+
+(Mean Spheroid IBI [s])                                                                                               (Mean Spheroid IBI [s])                                                                                               (Mean Spheroid IBI [s])                                                                                                (Mean Spheroid IBI [s])
+                          250                                                                                                                   200                                                                                                                   200
+                                                                                                                                                                                                                                                                                                                                                                                             200
+
+
+
+
+                           0                                                                                                                     0                                                                                                                      0                                                                                                                      0
+
+                                      0          0.1              1          10             30          90                                                  0          0.1              1          10             30          90                                                   0          0.1              1          10             30          90                                                  0        0.1       1         10    30      90
+                                                           Concentration                                                                                                         Concentration                                                                                                          Concentration                                                                                                   Concentration
+
+                                        Wellplate.ID            M03864            M03869            M04693                                            Wellplate.ID           M03861            M04688            M05027            M05036
+
+
+
+
+                                                                Deltamethrin                                                                                                          Domoic Acid
+
+
+                          800                                                                                                                   600
+
+
+
+
+        AUC                                                                                                                   AUC
+                          600
+                                                                                                                                                400
+
+
+
+                          400
+
+
+(Mean Spheroid IBI [s])                                                                                               (Mean Spheroid IBI [s])   200
+
+                          200
+
+
+
+
+                           0                                                                                                                     0
+
+                                      0          0.1              1          10             30          90                                                  0          0.1             0.3          1             10          30
+                                                           Concentration                                                                                                         Concentration
+                                        Wellplate.ID           M03864            M03869            M04145            M04149                                                   Wellplate.ID            M03861            M04688            M04698                                                    Wellplate.ID           M04827            M04833            M04838            M04840                                           Wellplate.ID    M04685       M04689     M04690    M04693
+
+
+
+
+                                                                    Acetaminophen                                                                                                                      Amoxicillin                                                                                                                     BDE47                                                                                                               Dieldrin
+
+                                                                                                                                                                                                                                                                                             2500
+                                 1500                                                                                                                                                                                                                                                                                                                                                                                      1500
+                                                                                                                                                               1500
+
+
+
+
+           AUC                                                                                                                           AUC                                                                                                                           AUC                                                                                                                           AUC
+                                                                                                                                                                                                                                                                                             2000
+
+
+
+                                 1000                                                                                                                                                                                                                                                                                                                                                                                      1000
+                                                                                                                                                               1000                                                                                                                          1500
+
+
+
+
+(Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])
+                                                                                                                                                                                                                                                                                             1000
+
+                                 500                                                                                                                           500                                                                                                                                                                                                                                                         500
+
+                                                                                                                                                                                                                                                                                             500
+
+
+
+
+                                   0                                                                                                                             0                                                                                                                             0                                                                                                                             0
+
+                                               0          0.1             1          10             30          90                                                           0          0.1             1          10             30          90                                                           0          0.1             1          10             30          90                                                           0       0.1       1         10    30      90
+                                                                   Concentration                                                                                                                 Concentration                                                                                                                 Concentration                                                                                                           Concentration
+
+                                        Wellplate.ID           M03864            M03869            M04145            M04149                                                   Wellplate.ID            M03861            M04688            M04838                                                            Wellplate.ID            M03861            M03864            M03869                                                    Wellplate.ID    M04693       M04827     M04833    M04840
+
+
+
+
+                                                                         Loperamide                                                                                                               Methylmercury                                                                                                                     Valproic Acid                                                                                                              BPA
+
+
+                                                                                                                                                               1200
+
+                                                                                                                                                                                                                                                                                             1500
+
+
+
+
+           AUC                                                                                                                           AUC                                                                                                                           AUC                                                                                                                           AUC
+                                 1000                                                                                                                                                                                                                                                                                                                                                                                      1000
+
+
+                                                                                                                                                               800
+                                                                                                                                                                                                                                                                                             1000
+
+
+
+
+(Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])
+                                 500                                                                                                                                                                                                                                                                                                                                                                                       500
+                                                                                                                                                               400
+                                                                                                                                                                                                                                                                                             500
+
+
+
+
+                                   0                                                                                                                             0                                                                                                                             0                                                                                                                             0
+
+                                               0          0.1             1          10             30          90                                                           0          0.1             1          10             30          90                                                           0          0.1             1          10             30          90                                                           0       0.1       1         10    30      90
+                                                                   Concentration                                                                                                                 Concentration                                                                                                                 Concentration                                                                                                           Concentration
+
+                                                Wellplate.ID            M03864            M03869            M04693                                                    Wellplate.ID           M03861            M04688            M05027            M05036
+
+
+
+
+                                                                        Deltamethrin                                                                                                                  Domoic Acid
+
+
+                                 2000
+
+
+
+
+           AUC                                                                                                                           AUC
+                                 1500                                                                                                                          1000
+
+
+
+
+                                 1000
+
+
+
+
+(Mean Spheroid Burst ISI [ms])                                                                                                (Mean Spheroid Burst ISI [ms])
+                                                                                                                                                               500
+
+                                 500
+
+
+
+
+                                   0                                                                                                                             0
+
+                                               0          0.1             1          10             30          90                                                           0          0.1            0.3          1             10          30
+                                                                   Concentration                                                                                                                 Concentration
+                                         Wellplate.ID           M03864            M03869            M04145            M04149                                                   Wellplate.ID            M03861            M04688            M04698                                                    Wellplate.ID           M04827            M04833            M04838            M04840                                            Wellplate.ID   M04685       M04689     M04690    M04693
+
+
+
+
+                                                                     Acetaminophen                                                                                                                      Amoxicillin                                                                                                                     BDE47                                                                                                               Dieldrin
+
+                                    200000                                                                                                                                                                                                                                                                                                                                                                                     150000
+                                                                                                                                                                                                                                                                                                 3e+05
+
+
+
+
+             AUC                                                                                                                            AUC                                                                                                                           AUC                                                                                                                           AUC
+                                                                                                                                                                   75000
+                                    150000
+                                                                                                                                                                                                                                                                                                                                                                                                                               100000
+                                                                                                                                                                                                                                                                                                 2e+05
+
+                                                                                                                                                                   50000
+                                    100000
+
+
+
+
+(Mean Spheroid Nonburst ISI [ms])                                                                                              (Mean Spheroid Nonburst ISI [ms])                                                                                             (Mean Spheroid Nonburst ISI [ms])                                                                                             (Mean Spheroid Nonburst ISI [ms])
+                                                                                                                                                                                                                                                                                                 1e+05                                                                                                                          50000
+                                                                                                                                                                   25000
+                                    50000
+
+
+
+
+                                         0                                                                                                                             0                                                                                                                         0e+00                                                                                                                             0
+
+                                                 0         0.1             1          10             30         90                                                             0         0.1             1          10             30         90                                                             0         0.1             1          10             30         90                                                              0      0.1      1         10    30      90
+                                                                    Concentration                                                                                                                 Concentration                                                                                                                 Concentration                                                                                                            Concentration
+
+                                         Wellplate.ID           M03864            M03869            M04145            M04149                                                   Wellplate.ID            M03861            M04688            M04838                                                            Wellplate.ID            M03861            M03864            M03869                                                     Wellplate.ID   M04693       M04827     M04833    M04840
+
+
+
+
+                                                                          Loperamide                                                                                                               Methylmercury                                                                                                                     Valproic Acid                                                                                                              BPA
+                                    4e+05                                                                                                                                                                                                                                                                                                                                                                                      5e+05
+
+
+
+
+             AUC                                                                                                                            AUC                                                                                                                           AUC                                                                                                                           AUC
+                                                                                                                                                                                                                                                                                                 3e+05                                                                                                                         4e+05
+                                    3e+05
+                                                                                                                                                                   1e+05
+
+                                                                                                                                                                                                                                                                                                                                                                                                                               3e+05
+                                                                                                                                                                                                                                                                                                 2e+05
+                                    2e+05
+
+
+
+
+(Mean Spheroid Nonburst ISI [ms])                                                                                              (Mean Spheroid Nonburst ISI [ms])                                                                                             (Mean Spheroid Nonburst ISI [ms])                                                                                             (Mean Spheroid Nonburst ISI [ms])
+                                                                                                                                                                                                                                                                                                                                                                                                                               2e+05
+                                                                                                                                                                   5e+04
+
+                                    1e+05                                                                                                                                                                                                                                                        1e+05
+                                                                                                                                                                                                                                                                                                                                                                                                                               1e+05
+
+
+
+
+                                    0e+00                                                                                                                          0e+00                                                                                                                         0e+00                                                                                                                         0e+00
+
+                                                 0         0.1             1          10             30         90                                                             0         0.1             1          10             30         90                                                             0         0.1             1          10             30         90                                                              0      0.1      1         10    30      90
+                                                                    Concentration                                                                                                                 Concentration                                                                                                                 Concentration                                                                                                            Concentration
+
+                                                 Wellplate.ID            M03864            M03869            M04693                                                    Wellplate.ID           M03861            M04688            M05027            M05036
+
+
+
+
+                                                                         Deltamethrin                                                                                                                  Domoic Acid
+                                    125000
+
+
+
+
+             AUC                                                                                                                            AUC
+                                    100000
+
+                                                                                                                                                                   1e+05
+
+                                    75000
+
+
+
+
+(Mean Spheroid Nonburst ISI [ms])                                                                                              (Mean Spheroid Nonburst ISI [ms])
+                                    50000
+                                                                                                                                                                   5e+04
+
+
+
+                                    25000
+
+
+
+
+                                         0                                                                                                                         0e+00
+
+                                                 0         0.1             1          10             30         90                                                             0         0.1            0.3          1             10         30
+                                                                    Concentration                                                                                                                 Concentration
+

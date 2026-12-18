@@ -1,0 +1,194 @@
+fold,run_id,compound_group,source,time_rank,trigger,rank4_truth,omitted_rank5_truth,rank4_effect,omitted_rank5_effect
+0,NTP::1-Methyl-4-phenylpyridinium iodide,1-methyl-4-phenylpyridinium iodide,legacy_epa,1,prior_effect,0.07366507160473501,-0.24223392597743953,False,False
+0,NTP::1-Methyl-4-phenylpyridinium iodide,1-methyl-4-phenylpyridinium iodide,legacy_epa,2,prior_effect,-0.026750616415595396,-0.15581942842429308,False,False
+0,NTP::1-Methyl-4-phenylpyridinium iodide,1-methyl-4-phenylpyridinium iodide,legacy_epa,3,prior_temporal_change,-0.015098501146684873,-0.027757462830285906,False,False
+0,NTP::Di(2-ethylhexyl) phthalate,di(2-ethylhexyl) phthalate,legacy_epa,2,prior_temporal_change,-0.3752392243078369,-0.22288895382009843,False,False
+0,NTP::L-Ascorbic acid,l-ascorbic acid,legacy_epa,2,prior_temporal_change,0.06860498974403895,-0.026786780860979353,False,False
+0,NTP::L-Ascorbic acid,l-ascorbic acid,legacy_epa,3,prior_temporal_change,0.08906727712878981,0.00909638029574622,False,False
+0,TC::Bifenthrin,bifenthrin,legacy_epa,2,prior_effect,-0.042656996392061663,-0.1626388137185507,False,False
+0,TC::Bifenthrin,bifenthrin,legacy_epa,3,prior_effect,-0.7939521927933183,-0.8836681021356898,True,True
+0,TC::Glycerol,glycerol,legacy_epa,2,prior_temporal_change,-0.09807381358108691,-0.09921524314794716,False,False
+0,TC::Glycerol,glycerol,legacy_epa,3,prior_temporal_change,-0.10861016584206695,-0.026216810920767775,False,False
+0,TC::Methoxychlor,methoxychlor,legacy_epa,2,prior_effect,-0.03295586399089068,-0.0635429911110843,False,False
+0,TC::Methoxychlor,methoxychlor,legacy_epa,3,prior_effect,0.019351470695510464,-0.06707159402989393,False,False
+0,TC::PharmaGSID_47330,pharmagsid_47330,legacy_epa,2,prior_temporal_change,-0.2446996124219334,-0.31543719590233715,False,False
+0,TC::PharmaGSID_47330,pharmagsid_47330,legacy_epa,3,prior_effect,-0.24458032823136644,-0.31273823569390224,False,False
+0,TC::Tamoxifen,tamoxifen,legacy_epa,3,prior_effect,-0.5783191682548543,-0.6069191782303222,True,True
+0,TC::Tefluthrin,tefluthrin,legacy_epa,2,prior_effect,-0.31226200037921825,-0.4706234453755085,False,True
+0,TC::Tefluthrin,tefluthrin,legacy_epa,3,prior_effect,-0.7169536223425238,-0.7398425525335467,True,True
+0,TC::Thiacloprid,thiacloprid,legacy_epa,3,prior_temporal_change,0.14731719480477157,0.1483733431948051,False,False
+0,P1::DTXSID0037601::7126 E10,DTXSID0037601,phase1_external,2,prior_effect,-0.1082440056648486,-0.13883502951801208,False,False
+0,P1::DTXSID0037601::7126 E10,DTXSID0037601,phase1_external,3,prior_effect,-0.5796881669276606,-0.3433068654083533,True,False
+0,P1::DTXSID1024174::7126 G12,DTXSID1024174,phase1_external,2,prior_effect,0.04806387903867115,-0.13664343831275394,False,False
+0,P1::DTXSID1024174::7126 G12,DTXSID1024174,phase1_external,3,prior_effect,-0.06892917506566021,-0.18888530906617285,False,False
+0,P1::DTXSID1052741::7126 C6,DTXSID1052741,phase1_external,1,prior_effect,-0.24000051360533847,-0.6585845511675026,False,True
+0,P1::DTXSID1052741::7126 C6,DTXSID1052741,phase1_external,2,prior_effect,-0.28295049405446604,-0.4517113146958485,False,True
+0,P1::DTXSID1052741::7126 C6,DTXSID1052741,phase1_external,3,prior_effect,-0.14105034470900124,-0.5118806203685804,False,True
+0,P1::DTXSID3020596::7126 D8,DTXSID3020596,phase1_external,2,prior_temporal_change,-0.1890963596571087,-0.14158867908613637,False,False
+0,P1::DTXSID3020596::7126 D8,DTXSID3020596,phase1_external,3,prior_temporal_change,0.39549465377139614,0.32792095284917266,False,False
+0,P1::DTXSID3037709::7126 F5,DTXSID3037709,phase1_external,2,prior_effect,-0.2689677819734417,-0.3926217319084904,False,False
+0,P1::DTXSID3037709::7126 F5,DTXSID3037709,phase1_external,3,prior_temporal_change,-0.2015865451611416,-0.2022926894455308,False,False
+0,P1::DTXSID4024983::7126 F11,DTXSID4024983,phase1_external,2,prior_effect,-0.046559250611508896,-0.23863089886365807,False,False
+0,P1::DTXSID4024983::7126 F11,DTXSID4024983,phase1_external,3,prior_effect,-0.14485042432659323,-0.17556510454145824,False,False
+0,P1::DTXSID5026259::7126 G1,DTXSID5026259,phase1_external,2,prior_effect,0.22457076198212134,0.14793658993458647,False,False
+0,P1::DTXSID5026259::7126 G1,DTXSID5026259,phase1_external,3,prior_effect,0.25476703424543623,0.06890607212906064,False,False
+0,P1::DTXSID5035084::7126 C3,DTXSID5035084,phase1_external,3,prior_temporal_change,-0.03137405815557792,-0.09135012698318135,False,False
+0,P1::DTXSID8031865::7126 H6,DTXSID8031865,phase1_external,1,prior_effect,0.05315517161615313,0.04773062949377038,False,False
+0,P1::DTXSID8031865::7126 H6,DTXSID8031865,phase1_external,2,prior_effect,0.11545941657194259,0.0795179341818435,False,False
+0,P1::DTXSID8031865::7126 H6,DTXSID8031865,phase1_external,3,prior_temporal_change,-0.061952056030946334,-0.20749383567151602,False,False
+0,P1::DTXSID90909356::7126 A2,DTXSID90909356,phase1_external,2,prior_effect,0.2637984435877606,-0.6018611809204057,False,True
+0,P1::DTXSID90909356::7126 A2,DTXSID90909356,phase1_external,3,prior_effect,0.1853906476642515,-1.0824419135199668,False,True
+1,NTP::Bisphenol AF,bisphenol af,legacy_epa,1,prior_effect,-0.016194375046638676,-0.2793537308763217,False,False
+1,NTP::Bisphenol AF,bisphenol af,legacy_epa,2,prior_effect,-0.10466558542440829,-0.19071610814239615,False,False
+1,NTP::Bisphenol AF,bisphenol af,legacy_epa,3,prior_effect,-0.21671556693556537,-0.05198659226809388,False,False
+1,"NTP::Carbamic acid, butyl-, 3-iodo-2-propynyl ester","carbamic acid, butyl-, 3-iodo-2-propynyl ester",legacy_epa,2,prior_effect,0.11999292607068035,-0.6956820396450971,False,True
+1,"NTP::Carbamic acid, butyl-, 3-iodo-2-propynyl ester","carbamic acid, butyl-, 3-iodo-2-propynyl ester",legacy_epa,3,prior_effect,-0.01596369507613843,-0.9045359960811816,False,True
+1,NTP::Permethrin,permethrin,legacy_epa,2,prior_effect,-0.10987759255250062,-0.07766591865039407,False,False
+1,NTP::Permethrin,permethrin,legacy_epa,3,prior_effect,0.1903288886061254,0.18902740261591378,False,False
+1,TC::Bisphenol AF,bisphenol af,legacy_epa,2,prior_temporal_change,0.14405532177931357,-0.06005527710239367,False,False
+1,TC::Bisphenol AF,bisphenol af,legacy_epa,3,prior_effect,-0.0006236855262621299,0.022744906349712046,False,False
+1,TC::Clove leaf oil,clove leaf oil,legacy_epa,3,prior_temporal_change,-0.3454666926886064,-0.24914661143043282,False,False
+1,TC::Cyfluthrin,cyfluthrin,legacy_epa,2,prior_effect,-0.4074317928596015,-0.44455939280327894,True,True
+1,TC::Cyfluthrin,cyfluthrin,legacy_epa,3,prior_effect,-0.8119283739827989,-0.8782377959827461,True,True
+1,TC::Flufenacet,flufenacet,legacy_epa,2,prior_temporal_change,0.15013752785542905,0.03543140484061508,False,False
+1,TC::Tributyltin methacrylate,tributyltin methacrylate,legacy_epa,2,prior_effect,-0.3126286573294081,-0.42774870428263156,False,True
+1,TC::Tributyltin methacrylate,tributyltin methacrylate,legacy_epa,3,prior_effect,-0.3344677393172475,-0.47230875637371195,False,True
+1,"TC::o,p'-DDT","o,p'-ddt",legacy_epa,1,prior_effect,-0.2880519849727298,-0.17768784483934408,False,False
+1,"TC::o,p'-DDT","o,p'-ddt",legacy_epa,2,prior_effect,-0.3500925515091866,-0.13460480133342068,False,False
+1,"TC::o,p'-DDT","o,p'-ddt",legacy_epa,3,prior_effect,-0.4079674758628493,-0.31294014306405993,True,False
+1,"TC::p,p'-DDT","p,p'-ddt",legacy_epa,2,prior_effect,-0.021533271029934298,0.4003628878530694,False,True
+1,"TC::p,p'-DDT","p,p'-ddt",legacy_epa,3,prior_effect,0.02949487989108701,0.17130926596737506,False,False
+1,P1::DTXSID4032580::7126 B2,DTXSID4032580,phase1_external,1,prior_effect,-0.920177800026745,-0.9720185643870917,True,True
+1,P1::DTXSID4032580::7126 B2,DTXSID4032580,phase1_external,2,prior_effect,-1.098930399398859,-1.098930399398859,True,True
+1,P1::DTXSID4032580::7126 B2,DTXSID4032580,phase1_external,3,prior_effect,-1.377177679174891,-1.377177679174891,True,True
+1,P1::DTXSID7037509::7126 H7,DTXSID7037509,phase1_external,1,prior_effect,-0.33804165251966145,-1.1361208320872864,False,True
+1,P1::DTXSID7037509::7126 H7,DTXSID7037509,phase1_external,2,prior_effect,-0.3077906720746386,-0.981662795019044,False,True
+1,P1::DTXSID7037509::7126 H7,DTXSID7037509,phase1_external,3,prior_effect,-0.3838186728265073,-1.0268000378924722,False,True
+1,P1::DTXSID8032386::7126 B12,DTXSID8032386,phase1_external,1,prior_effect,-0.36459155366889195,-0.25429817855160763,False,False
+1,P1::DTXSID8032386::7126 B12,DTXSID8032386,phase1_external,2,prior_effect,-0.3801040447955585,-0.13824409893910894,False,False
+1,P1::DTXSID8032386::7126 B12,DTXSID8032386,phase1_external,3,prior_effect,-0.20131580195522591,0.08139898252187949,False,False
+1,P1::DTXSID9022522::7126 E9,DTXSID9022522,phase1_external,2,prior_effect,-0.11090360681009581,0.3709055728655124,False,False
+1,P1::DTXSID9022522::7126 E9,DTXSID9022522,phase1_external,3,prior_effect,-0.3150369099828585,0.13266005429873062,False,False
+2,"NTP::Acetic acid, manganese (2+) salt","acetic acid, manganese (2+) salt",legacy_epa,2,prior_effect,-0.009682932460529203,0.056843888735959136,False,False
+2,"NTP::Acetic acid, manganese (2+) salt","acetic acid, manganese (2+) salt",legacy_epa,3,prior_temporal_change,0.03383759090039984,-0.14235320645503236,False,False
+2,NTP::Acetylsalicylic acid,acetylsalicylic acid,legacy_epa,2,prior_effect,-0.04233507101138678,-0.12784716712232697,False,False
+2,NTP::Acetylsalicylic acid,acetylsalicylic acid,legacy_epa,3,prior_temporal_change,-0.061906289742575116,-0.044601160144728536,False,False
+2,NTP::Dichlorodiphenyltrichloroethane,dichlorodiphenyltrichloroethane,legacy_epa,2,prior_effect,-0.17593588012793404,-0.07021010144934264,False,False
+2,NTP::Dichlorodiphenyltrichloroethane,dichlorodiphenyltrichloroethane,legacy_epa,3,prior_effect,-0.26619356013617235,-0.2054170731065244,False,False
+2,NTP::Tris(2-chloroisopropyl) phosphate,tris(2-chloroisopropyl) phosphate,legacy_epa,2,prior_temporal_change,0.22443581570188376,0.16581970474286867,False,False
+2,TC::Aspirin,acetylsalicylic acid,legacy_epa,3,prior_temporal_change,-0.21350087444168753,-0.046401327369311796,False,False
+2,TC::CP-409092,cp-409092,legacy_epa,2,prior_effect,-0.033911650278922845,-0.25022683209232877,False,False
+2,TC::CP-409092,cp-409092,legacy_epa,3,prior_effect,-0.3456075736901071,-0.13955129421830015,False,False
+2,TC::Chlorendic acid,chlorendic acid,legacy_epa,3,prior_temporal_change,0.03702028147448733,0.2732542750281197,False,False
+2,TC::Etofenprox,etofenprox,legacy_epa,2,prior_effect,-0.05139564540935293,-0.18173011492038615,False,False
+2,TC::Etofenprox,etofenprox,legacy_epa,3,prior_effect,-0.09568686698772799,-0.1781572751444075,False,False
+2,TC::Methimazole,methimazole,legacy_epa,2,prior_effect,0.13926371288167516,-0.21403328933965882,False,False
+2,TC::Methimazole,methimazole,legacy_epa,3,prior_temporal_change,0.1250721826106016,-0.30329572992330484,False,False
+2,TC::Piperonyl butoxide,piperonyl butoxide,legacy_epa,2,prior_temporal_change,-0.45459372238468654,-0.0652242008367141,True,False
+2,TC::Prallethrin,prallethrin,legacy_epa,2,prior_effect,-0.18846718625004633,-0.19106244715447251,False,False
+2,TC::Prallethrin,prallethrin,legacy_epa,3,prior_temporal_change,-0.5204392526830066,-0.6795526032445756,True,True
+2,TC::Pravastin sodium,pravastin sodium,legacy_epa,1,prior_effect,0.4111276528882316,-0.0468631893843543,True,False
+2,TC::Pravastin sodium,pravastin sodium,legacy_epa,2,prior_effect,-0.020866155200752967,-0.46409425272700877,False,True
+2,TC::Pravastin sodium,pravastin sodium,legacy_epa,3,prior_effect,-0.13592749765068546,-0.6870386625767213,False,True
+2,TC::Triclosan,triclosan,legacy_epa,2,prior_effect,-0.07273671040952612,-0.08755507374351057,False,False
+2,TC::Triclosan,triclosan,legacy_epa,3,prior_effect,0.09487719032968289,0.0721665592765881,False,False
+2,P1::DTXSID2034625::7126 F12,DTXSID2034625,phase1_external,2,prior_effect,-0.7229756791971373,-0.7229756791971373,True,True
+2,P1::DTXSID2034625::7126 F12,DTXSID2034625,phase1_external,3,prior_effect,-0.9372367534811464,-0.9372367534811464,True,True
+2,P1::DTXSID4024729::7126 A6,DTXSID4024729,phase1_external,1,prior_effect,-0.1398490143985276,-0.006482620069824141,False,False
+2,P1::DTXSID4024729::7126 A6,DTXSID4024729,phase1_external,2,prior_effect,0.1312641309868201,0.12677365655630257,False,False
+2,P1::DTXSID4024729::7126 A6,DTXSID4024729,phase1_external,3,prior_temporal_change,-0.11266180599089737,0.13106557802417518,False,False
+2,P1::DTXSID4037586::7126 E5,DTXSID4037586,phase1_external,2,prior_effect,0.07058865718062601,0.11724834283576024,False,False
+2,P1::DTXSID4037586::7126 E5,DTXSID4037586,phase1_external,3,prior_temporal_change,-0.3913413650339398,0.006058226076936846,False,False
+2,P1::DTXSID4046812::7126 D12,DTXSID4046812,phase1_external,2,prior_effect,-0.12912458195102994,0.13609874503323804,False,False
+2,P1::DTXSID4046812::7126 D12,DTXSID4046812,phase1_external,3,prior_effect,0.01328104611594938,0.06945113569510442,False,False
+2,P1::DTXSID5035957::7126 F9,DTXSID5035957,phase1_external,2,prior_effect,0.2264776203445974,-0.1215164273429139,False,False
+2,P1::DTXSID5035957::7126 F9,DTXSID5035957,phase1_external,3,prior_effect,-0.04145578259127569,-0.6055355121223753,False,True
+2,P1::DTXSID7032424::7126 E12,DTXSID7032424,phase1_external,2,prior_effect,-0.06664640870873262,0.19077428857868373,False,False
+2,P1::DTXSID7032424::7126 E12,DTXSID7032424,phase1_external,3,prior_effect,-0.05531814846832073,-0.2510870223832613,False,False
+2,P1::DTXSID901018461::9163 B1,DTXSID901018461,phase1_external,1,prior_effect,-0.21414706619821916,0.053762961014647614,False,False
+2,P1::DTXSID901018461::9163 B1,DTXSID901018461,phase1_external,2,prior_temporal_change,0.046902597970087,0.01102644557255772,False,False
+2,P1::DTXSID901018461::9163 B1,DTXSID901018461,phase1_external,3,prior_temporal_change,0.04750827843001204,-0.19291763708451215,False,False
+3,NTP::Chrysene,chrysene,legacy_epa,2,prior_temporal_change,-0.2792904943646246,-0.2601626381638986,False,False
+3,NTP::Chrysene,chrysene,legacy_epa,3,prior_temporal_change,-0.055415513676040584,-0.07960854125251715,False,False
+3,NTP::Isodecyl diphenyl phosphate,isodecyl diphenyl phosphate,legacy_epa,3,prior_temporal_change,-0.19404250864485006,0.00580582449154976,False,False
+3,NTP::Pyrene,pyrene,legacy_epa,2,prior_temporal_change,-0.14380734767888148,-0.18400751563637718,False,False
+3,"TC::2,2-Bis(4-hydroxyphenyl)-1,1,1-trichloroethane","2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",legacy_epa,2,prior_effect,-0.257824147851347,-0.11427750082507193,False,False
+3,"TC::2,2-Bis(4-hydroxyphenyl)-1,1,1-trichloroethane","2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",legacy_epa,3,prior_effect,-0.29582185102928404,-0.34817298485582615,False,False
+3,TC::Boscalid,boscalid,legacy_epa,2,prior_effect,-0.305477029998109,-0.46823754563729103,False,True
+3,TC::Boscalid,boscalid,legacy_epa,3,prior_effect,-0.2388938381233754,-0.5070779799154436,False,True
+3,TC::Busulfan,busulfan,legacy_epa,2,prior_temporal_change,-0.08234519170844568,-0.1913334747130785,False,False
+3,TC::Busulfan,busulfan,legacy_epa,3,prior_temporal_change,-0.21488873300038758,-0.14147297687663873,False,False
+3,TC::Disulfiram,disulfiram,legacy_epa,2,prior_effect,-0.6329610667410736,-0.8194482055864081,True,True
+3,TC::Disulfiram,disulfiram,legacy_epa,3,prior_effect,-0.8229482661700169,-0.8229482661700169,True,True
+3,TC::Disulfiram - ToxCast G-8,disulfiram,legacy_epa,1,prior_effect,0.10748780468958286,0.0428185314686329,False,False
+3,TC::Disulfiram - ToxCast G-8,disulfiram,legacy_epa,2,prior_temporal_change,0.1860359219888934,0.2871752165326298,False,False
+3,TC::Disulfiram - ToxCast G-8,disulfiram,legacy_epa,3,prior_effect,0.09199038320808506,0.1424982982300651,False,False
+3,TC::Endosulfan,endosulfan,legacy_epa,1,prior_effect,-0.13449981471283645,0.5771099286242004,False,True
+3,TC::Endosulfan,endosulfan,legacy_epa,2,prior_effect,-0.1898592055374082,0.07747704946931844,False,False
+3,TC::Endosulfan,endosulfan,legacy_epa,3,prior_effect,0.09808189286149593,0.3460022334398387,False,False
+3,TC::Esfenvalerate,esfenvalerate,legacy_epa,2,prior_effect,-0.09006335606035853,-0.14270739615664463,False,False
+3,TC::Esfenvalerate,esfenvalerate,legacy_epa,3,prior_effect,-0.29445078214444464,-0.5137777280389979,False,True
+3,TC::Tributyltin methylacrylate,tributyltin methylacrylate,legacy_epa,3,prior_effect,0.0,0.0,False,False
+3,TC::Triphenyl phosphite,triphenyl phosphite,legacy_epa,1,prior_effect,0.18381127978771006,0.3431380341763871,False,False
+3,TC::Triphenyl phosphite,triphenyl phosphite,legacy_epa,2,prior_temporal_change,-0.3071362574387215,0.13784032043080408,False,False
+3,TC::Triphenyl phosphite,triphenyl phosphite,legacy_epa,3,prior_temporal_change,-0.07453655085004174,0.16090733753142383,False,False
+3,P1::DTXSID0032520::7126 G6,DTXSID0032520,phase1_external,2,prior_effect,-0.7236571194052966,-0.7236571194052966,True,True
+3,P1::DTXSID0032520::7126 G6,DTXSID0032520,phase1_external,3,prior_effect,-0.8721697495894898,-0.960688657604508,True,True
+3,P1::DTXSID1032482::7126 G4,DTXSID1032482,phase1_external,2,prior_effect,0.1366082679482633,-0.3555365338603738,False,False
+3,P1::DTXSID1032482::7126 G4,DTXSID1032482,phase1_external,3,prior_effect,-0.06807898378917532,-0.16464520338917055,False,False
+3,P1::DTXSID4032291::9163 A10,DTXSID4032291,phase1_external,2,prior_effect,-0.12233686699717516,-0.754687787674904,False,True
+3,P1::DTXSID4032291::9163 A10,DTXSID4032291,phase1_external,3,prior_effect,-0.5204354256699276,-0.9172211748777811,True,True
+3,P1::DTXSID4032291::9163 B6,DTXSID4032291,phase1_external,2,prior_effect,-0.1897430724731478,-0.22220398450272982,False,False
+3,P1::DTXSID4032291::9163 B6,DTXSID4032291,phase1_external,3,prior_effect,-0.29501297833471307,-0.422922165803591,False,True
+3,P1::DTXSID4032291::9163 A3,DTXSID4032291,phase1_external,1,prior_effect,-0.10721855411775527,-0.5251987994248873,False,True
+3,P1::DTXSID4032291::9163 A3,DTXSID4032291,phase1_external,2,prior_effect,-0.06141564658198506,-0.45449652115807426,False,True
+3,P1::DTXSID4032291::9163 A3,DTXSID4032291,phase1_external,3,prior_effect,-0.03586182010772676,-0.40779208773102027,False,True
+3,P1::DTXSID4032291::9163 A8,DTXSID4032291,phase1_external,2,prior_effect,0.1644678448495548,-0.1546510200644181,False,False
+3,P1::DTXSID4032291::9163 A8,DTXSID4032291,phase1_external,3,prior_effect,-0.21718776640341364,-0.19762214904348774,False,False
+3,P1::DTXSID4034869::7126 C8,DTXSID4034869,phase1_external,1,prior_effect,-0.2861776423338219,0.11020897823374498,False,False
+3,P1::DTXSID4034869::7126 C8,DTXSID4034869,phase1_external,2,prior_effect,-0.310294443112177,-0.23566396652520483,False,False
+3,P1::DTXSID4034869::7126 C8,DTXSID4034869,phase1_external,3,prior_effect,-0.00880507037327205,-0.23656718343822114,False,False
+3,P1::DTXSID5030030::7126 F10,DTXSID5030030,phase1_external,2,prior_effect,-0.08291673349330697,-0.1286261945623811,False,False
+3,P1::DTXSID5030030::7126 F10,DTXSID5030030,phase1_external,3,prior_effect,-0.23806981192600551,-0.269004343933818,False,False
+3,P1::DTXSID6042286::7126 E6,DTXSID6042286,phase1_external,2,prior_temporal_change,-0.12362721922572906,-0.34770804444353876,False,False
+3,P1::DTXSID6042286::7126 E6,DTXSID6042286,phase1_external,3,prior_temporal_change,-0.3405109126201522,-0.30672510081910953,False,False
+3,P1::DTXSID6042444::7126 C4,DTXSID6042444,phase1_external,1,prior_effect,-0.10698639278521471,-0.09044438813219835,False,False
+3,P1::DTXSID6042444::7126 C4,DTXSID6042444,phase1_external,2,prior_temporal_change,-0.07504276128873855,-0.07029885680105552,False,False
+3,P1::DTXSID701334843::9163 A11,DTXSID701334843,phase1_external,2,prior_effect,0.09728806567847226,-0.027114471912750737,False,False
+3,P1::DTXSID701334843::9163 A11,DTXSID701334843,phase1_external,3,prior_effect,-0.043689996446045765,0.04173269518244571,False,False
+4,NTP::Auramine O,auramine o,legacy_epa,2,prior_temporal_change,0.07828884241706044,-0.2455638590649873,False,False
+4,NTP::Auramine O,auramine o,legacy_epa,3,prior_effect,-0.018356465847998327,-0.2405860947124172,False,False
+4,NTP::Benzo(a)pyrene,benzo(a)pyrene,legacy_epa,3,prior_temporal_change,0.05338240101684988,0.1744984204955572,False,False
+4,NTP::Benzo(e)pyrene,benzo(e)pyrene,legacy_epa,2,prior_temporal_change,0.08557738786575453,-0.2350868287253513,False,False
+4,NTP::Benzo(k)fluoranthene,benzo(k)fluoranthene,legacy_epa,3,prior_temporal_change,-0.13066176038841204,-0.04829806371387868,False,False
+4,"NTP::Dibenz(a,h)anthracene","dibenz(a,h)anthracene",legacy_epa,2,prior_temporal_change,0.07853883844529563,-0.09819910840302859,False,False
+4,NTP::Phenanthrene,phenanthrene,legacy_epa,2,prior_temporal_change,-0.16073219320344567,0.06310951113396746,False,False
+4,NTP::Phenanthrene,phenanthrene,legacy_epa,3,prior_temporal_change,0.23650951587234492,0.08954355160805083,False,False
+4,NTP::Phenol isopropylated phosphate,phenol isopropylated phosphate,legacy_epa,2,prior_effect,0.098697607087601,0.22527736958742817,False,False
+4,NTP::Phenol isopropylated phosphate,phenol isopropylated phosphate,legacy_epa,3,prior_effect,0.20346849871079198,0.41977642853561536,False,True
+4,TC::6-Propyl-2-thiouracil,6-propyl-2-thiouracil,legacy_epa,2,prior_effect,-0.5386622059030902,-0.18335569993615608,True,False
+4,TC::Carbofuran,carbofuran,legacy_epa,1,prior_effect,-0.09253737497414272,-0.008145984984994192,False,False
+4,TC::Carbofuran,carbofuran,legacy_epa,2,prior_effect,-0.1168502083777112,-0.20632016657475005,False,False
+4,TC::Carbofuran,carbofuran,legacy_epa,3,prior_effect,0.0765232364000763,-0.0840700048763996,False,False
+4,TC::Cariporide mesylate,cariporide mesylate,legacy_epa,2,prior_temporal_change,-0.09602561122743103,-0.1978652750142551,False,False
+4,TC::Cariporide mesylate,cariporide mesylate,legacy_epa,3,prior_effect,-0.2613241386265792,-0.1806140413830808,False,False
+4,TC::Chlordane,chlordane,legacy_epa,2,prior_effect,0.004723050296962961,0.2577626289588264,False,False
+4,TC::Chlordane,chlordane,legacy_epa,3,prior_effect,-0.007056971572237947,0.16210697043472022,False,False
+4,TC::EPTC,eptc,legacy_epa,2,prior_temporal_change,-0.04744818843808962,-0.10987731241871301,False,False
+4,TC::Endrin,endrin,legacy_epa,2,prior_effect,0.042795837473954546,0.29790772305157165,False,False
+4,TC::Endrin,endrin,legacy_epa,3,prior_temporal_change,0.33280548156340783,0.47143513910716894,False,True
+4,TC::Erythromycin,erythromycin,legacy_epa,3,prior_effect,0.06444014196303982,-0.29263460048004775,False,False
+4,TC::Kepone,kepone,legacy_epa,2,prior_effect,-0.2354110195142154,-0.18462184396372416,False,False
+4,TC::Kepone,kepone,legacy_epa,3,prior_effect,-0.05098152330260741,-0.1036809296990504,False,False
+4,TC::Mancozeb,mancozeb,legacy_epa,2,prior_effect,0.02054304165948384,-0.16947564819225058,False,False
+4,TC::Mancozeb,mancozeb,legacy_epa,3,prior_effect,-0.08054971626306373,-0.17742064658284318,False,False
+4,TC::Methadone hydrochloride,methadone hydrochloride,legacy_epa,2,prior_temporal_change,0.11378530624869043,-0.11984389143753571,False,False
+4,TC::Methadone hydrochloride,methadone hydrochloride,legacy_epa,3,prior_effect,0.06313287343266394,-0.10627947624305323,False,False
+4,P1::DTXSID2033736::7126 A3,DTXSID2033736,phase1_external,2,prior_effect,-0.8191895199801502,-1.0322079447653179,True,True
+4,P1::DTXSID2033736::7126 A3,DTXSID2033736,phase1_external,3,prior_effect,-0.7374936789302649,-1.0351263257522867,True,True
+4,P1::DTXSID4058104::7126 A10,DTXSID4058104,phase1_external,1,prior_effect,-0.17706404206824033,-0.1456484063115212,False,False
+4,P1::DTXSID4058104::7126 A10,DTXSID4058104,phase1_external,2,prior_effect,0.036816841998069894,0.0008176036615411553,False,False
+4,P1::DTXSID4058104::7126 A10,DTXSID4058104,phase1_external,3,prior_effect,0.09142489858417635,-0.05826333842642373,False,False
+4,P1::DTXSID801336159::9163 A2,DTXSID801336159,phase1_external,3,prior_temporal_change,0.17385369922177496,-0.004676720772916587,False,False
+4,P1::DTXSID8023892::7126 B11,DTXSID8023892,phase1_external,2,prior_effect,-0.7340394794520018,-0.8373980277096954,True,True
+4,P1::DTXSID8023892::7126 B11,DTXSID8023892,phase1_external,3,prior_effect,-0.706245521789123,-0.9152209814951948,True,True

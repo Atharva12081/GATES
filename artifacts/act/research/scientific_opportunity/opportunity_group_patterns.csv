@@ -1,0 +1,107 @@
+fold,source,run_id,compound_group,reference_active,direct_high_dose_active,gates_called_active,lower_dose_only,transient,delayed,observed_max_absolute_response,hidden_agreement_score
+0,legacy_epa,NTP::1-Methyl-4-phenylpyridinium iodide,1-methyl-4-phenylpyridinium iodide,True,True,True,False,True,False,0.5471939490723479,0.12253964088065852
+0,legacy_epa,NTP::Di(2-ethylhexyl) phthalate,di(2-ethylhexyl) phthalate,False,False,False,False,False,False,0.36759538265127395,0.11053665687012346
+0,legacy_epa,NTP::L-Ascorbic acid,l-ascorbic acid,False,False,False,False,False,False,0.27421607130167264,0.05086302943879478
+0,legacy_epa,TC::Bifenthrin,bifenthrin,True,True,True,False,False,False,1.0019164001794894,0.4171188709551744
+0,legacy_epa,TC::Glycerol,glycerol,False,False,False,False,False,False,0.3191632049454599,0.08727180214719037
+0,legacy_epa,TC::Methoxychlor,methoxychlor,True,True,True,False,False,False,0.9309823452604222,0.14973981123545577
+0,legacy_epa,TC::PharmaGSID_47330,pharmagsid_47330,True,True,True,False,False,True,0.7860606985432299,0.15609326091260986
+0,legacy_epa,TC::Tamoxifen,tamoxifen,True,True,True,False,False,True,0.8660014617066107,0.21959177862138102
+0,legacy_epa,TC::Tefluthrin,tefluthrin,True,True,True,False,False,False,1.076941281817379,0.3915889313766962
+0,legacy_epa,TC::Thiacloprid,thiacloprid,True,False,False,True,True,False,0.2156611630239882,0.07257959862927615
+0,phase1_external,P1::DTXSID0037601::7126 E10,DTXSID0037601,True,True,True,False,False,False,0.8572031532895688,0.1500237054452751
+0,phase1_external,P1::DTXSID1024174::7126 G12,DTXSID1024174,True,True,True,False,False,False,1.002405109413373,0.11119940107904053
+0,phase1_external,P1::DTXSID1052741::7126 C6,DTXSID1052741,True,True,True,False,False,False,1.0309342390310934,0.3278652430689064
+0,phase1_external,P1::DTXSID3020596::7126 D8,DTXSID3020596,False,False,False,False,False,False,0.34087638202820436,0.08768472185636475
+0,phase1_external,P1::DTXSID3037709::7126 F5,DTXSID3037709,True,True,True,False,True,False,0.7562570696815785,0.13587847639016176
+0,phase1_external,P1::DTXSID4024983::7126 F11,DTXSID4024983,True,True,True,False,False,False,0.6964655753249909,0.10709125888796062
+0,phase1_external,P1::DTXSID5026259::7126 G1,DTXSID5026259,True,True,True,False,False,False,0.7023427833607023,0.08523427623059843
+0,phase1_external,P1::DTXSID5035084::7126 C3,DTXSID5035084,False,False,False,False,False,False,0.2074915676271627,0.12456276628196808
+0,phase1_external,P1::DTXSID8031865::7126 H6,DTXSID8031865,True,True,True,False,False,False,0.5484287228705329,0.10899057912468958
+0,phase1_external,P1::DTXSID90909356::7126 A2,DTXSID90909356,True,True,True,False,False,False,1.0824419135199668,0.5781064617749574
+1,legacy_epa,NTP::2-Methoxyethanol,2-methoxyethanol,True,True,True,False,True,False,0.44128109811457306,0.08690175574005862
+1,legacy_epa,NTP::Bisphenol AF,bisphenol af,True,True,True,False,False,False,0.7107308148680651,0.19203993657842128
+1,legacy_epa,"NTP::Carbamic acid, butyl-, 3-iodo-2-propynyl ester","carbamic acid, butyl-, 3-iodo-2-propynyl ester",True,True,True,False,False,False,0.9045359960811816,0.5498112625014806
+1,legacy_epa,NTP::Firemaster 550,firemaster 550,False,False,False,False,False,False,0.39739211030870897,0.09654016025904905
+1,legacy_epa,NTP::Permethrin,permethrin,True,True,True,False,False,False,0.7896090791542212,0.11883285078587107
+1,legacy_epa,"TC::1H,1H,2H,2H-Perfluorooctyl iodide - TP0001413","1h,1h,2h,2h-perfluorooctyl iodide - tp0001413",False,False,False,False,False,False,0.3394818821912856,0.06101381927853161
+1,legacy_epa,TC::Allethrin,allethrin,True,True,True,False,False,False,0.5376777177184755,0.10206339799509256
+1,legacy_epa,TC::Bisphenol AF,bisphenol af,True,True,True,False,True,False,0.5578644424553703,0.12059686505688287
+1,legacy_epa,TC::Clove leaf oil,clove leaf oil,False,False,False,False,False,False,0.38727767163570526,0.07409624150932982
+1,legacy_epa,TC::Cyfluthrin,cyfluthrin,True,True,True,False,False,False,1.1091204418482252,0.4611838370308481
+1,legacy_epa,TC::Flufenacet,flufenacet,False,False,False,False,False,False,0.3216872680737516,0.0706223153754744
+1,legacy_epa,TC::Tributyltin methacrylate,tributyltin methacrylate,True,True,True,False,False,False,0.8915813225727196,0.30638327611567673
+1,legacy_epa,"TC::o,p'-DDT","o,p'-ddt",True,True,True,False,False,False,1.6469232734267378,0.12337422572253193
+1,legacy_epa,"TC::p,p'-DDT","p,p'-ddt",True,True,True,False,False,False,0.9737294173454516,0.12649857287313881
+1,phase1_external,P1::DTXSID4032580::7126 B2,DTXSID4032580,True,True,True,False,False,False,1.377177679174891,0.20546781229356287
+1,phase1_external,P1::DTXSID7037509::7126 H7,DTXSID7037509,True,True,True,False,False,False,1.1361208320872864,0.3339447411023888
+1,phase1_external,P1::DTXSID8032386::7126 B12,DTXSID8032386,True,True,True,False,False,False,1.3283563521952357,0.17800160814562
+1,phase1_external,P1::DTXSID9022522::7126 E9,DTXSID9022522,True,True,True,False,False,False,1.3433267117705114,0.11049726220218917
+2,legacy_epa,"NTP::Acetic acid, manganese (2+) salt","acetic acid, manganese (2+) salt",True,True,True,False,True,False,0.4111033715998441,0.1566359207950722
+2,legacy_epa,NTP::Acetylsalicylic acid,acetylsalicylic acid,True,True,True,False,True,False,0.41200565735208533,0.12732827782623873
+2,legacy_epa,NTP::Dichlorodiphenyltrichloroethane,dichlorodiphenyltrichloroethane,True,True,True,False,False,False,1.1396860838527003,0.05548688781566932
+2,legacy_epa,NTP::Tris(2-chloroisopropyl) phosphate,tris(2-chloroisopropyl) phosphate,False,False,False,False,False,False,0.22831430148076715,0.13494570502056802
+2,legacy_epa,TC::Acenaphthylene,acenaphthylene,False,False,False,False,False,False,0.2180772466706966,0.05981194947001731
+2,legacy_epa,TC::Aspirin,acetylsalicylic acid,True,True,True,False,False,True,0.47674786458503093,0.11045254826882354
+2,legacy_epa,TC::CP-409092,cp-409092,True,True,True,False,False,False,0.8747559900765621,0.1120005322393525
+2,legacy_epa,TC::Chlorendic acid,chlorendic acid,True,True,True,False,True,False,0.4074492419864083,0.14457020060618705
+2,legacy_epa,TC::Etofenprox,etofenprox,True,True,True,False,False,False,1.0941227437261927,0.12494758797578778
+2,legacy_epa,TC::Methimazole,methimazole,True,True,True,False,True,False,0.4722960465232541,0.15820805073184036
+2,legacy_epa,TC::Molinate,molinate,False,False,False,False,False,False,0.35727171403669633,0.15381926949291636
+2,legacy_epa,TC::Piperonyl butoxide,piperonyl butoxide,True,False,False,True,True,True,0.3633890842026244,0.05804392305400081
+2,legacy_epa,TC::Prallethrin,prallethrin,True,True,True,False,False,False,0.6802932688786995,0.35580252992889394
+2,legacy_epa,TC::Pravastin sodium,pravastin sodium,True,True,True,False,False,False,0.6870386625767213,0.23533887948688814
+2,legacy_epa,TC::Triclosan,triclosan,True,True,True,False,False,False,0.925892388878354,0.07532471604574453
+2,phase1_external,P1::DTXSID2034625::7126 F12,DTXSID2034625,True,True,True,False,False,False,0.9372367534811464,0.5428607995011547
+2,phase1_external,P1::DTXSID4024729::7126 A6,DTXSID4024729,True,True,True,False,False,False,0.8015569018099046,0.0643885213378991
+2,phase1_external,P1::DTXSID4037586::7126 E5,DTXSID4037586,True,True,True,False,True,False,0.4327208856657523,0.17957801918305719
+2,phase1_external,P1::DTXSID4046812::7126 D12,DTXSID4046812,True,True,True,False,False,False,1.1367836471143489,0.09421264086628717
+2,phase1_external,P1::DTXSID5035957::7126 F9,DTXSID5035957,True,True,True,False,False,False,0.9372367534811464,0.3173711215112047
+2,phase1_external,P1::DTXSID7032424::7126 E12,DTXSID7032424,True,True,True,False,True,False,0.5880419838168179,0.09799318841079269
+2,phase1_external,P1::DTXSID901018461::9163 B1,DTXSID901018461,True,True,True,False,True,False,0.689342677069532,0.08510229859723126
+3,legacy_epa,NTP::Chrysene,chrysene,False,False,False,False,False,False,0.383427176190281,0.09141839181747669
+3,legacy_epa,NTP::Isodecyl diphenyl phosphate,isodecyl diphenyl phosphate,True,True,True,False,True,False,0.43144375363003856,0.12004810987778514
+3,legacy_epa,NTP::Pyrene,pyrene,False,False,False,False,False,False,0.3264495851497897,0.08105262281419216
+3,legacy_epa,"TC::2,2-Bis(4-hydroxyphenyl)-1,1,1-trichloroethane","2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",True,True,True,False,False,False,0.45808354841478727,0.16957905648724497
+3,legacy_epa,TC::Boscalid,boscalid,True,True,True,False,False,False,0.6696914112309726,0.27744553135137007
+3,legacy_epa,TC::Busulfan,busulfan,False,False,False,False,False,False,0.3331659912964481,0.16333061297926535
+3,legacy_epa,TC::Disulfiram,disulfiram,True,True,True,False,False,False,1.0512142477452968,0.4852902276713531
+3,legacy_epa,TC::Disulfiram - ToxCast G-8,disulfiram,True,True,True,False,False,False,1.2766344699896182,0.12688165915801108
+3,legacy_epa,TC::Endosulfan,endosulfan,True,True,True,False,False,False,1.61158697953427,0.12556352311660865
+3,legacy_epa,TC::Esfenvalerate,esfenvalerate,True,True,True,False,False,False,0.8867768099859699,0.27162739542276537
+3,legacy_epa,TC::Tributyltin methylacrylate,tributyltin methylacrylate,True,True,True,False,False,True,0.5054615785643314,0.20827529460835903
+3,legacy_epa,TC::Triphenyl phosphite,triphenyl phosphite,True,True,True,False,True,False,0.8297350333463431,0.13331906570712804
+3,phase1_external,P1::DTXSID0032520::7126 G6,DTXSID0032520,True,True,True,False,False,False,0.960688657604508,0.3659156509303081
+3,phase1_external,P1::DTXSID1032482::7126 G4,DTXSID1032482,True,True,True,False,False,False,0.960688657604508,0.13945935958474973
+3,phase1_external,P1::DTXSID4032291::9163 A10,DTXSID4032291,True,True,True,False,False,False,0.9172211748777811,0.50534864517442
+3,phase1_external,P1::DTXSID4032291::9163 A3,DTXSID4032291,True,True,True,False,False,False,1.2559430046734452,0.2676305741271452
+3,phase1_external,P1::DTXSID4032291::9163 A8,DTXSID4032291,True,True,True,False,False,False,0.8427765437650203,0.16702725703361476
+3,phase1_external,P1::DTXSID4032291::9163 B6,DTXSID4032291,True,True,True,False,False,False,0.9480710515652471,0.2415940481728753
+3,phase1_external,P1::DTXSID4034869::7126 C8,DTXSID4034869,True,True,True,False,False,False,1.1361208320872864,0.1289795345363506
+3,phase1_external,P1::DTXSID5030030::7126 F10,DTXSID5030030,True,True,True,False,False,False,0.618376855405034,0.11441442682088877
+3,phase1_external,P1::DTXSID6042286::7126 E6,DTXSID6042286,False,False,False,False,False,False,0.34770804444353876,0.15080675571186583
+3,phase1_external,P1::DTXSID6042444::7126 C4,DTXSID6042444,True,True,True,False,True,False,0.5114360140916819,0.0812229433952821
+3,phase1_external,P1::DTXSID701334843::9163 A11,DTXSID701334843,True,True,True,False,False,False,0.9172211748777811,0.0982355489740941
+4,legacy_epa,NTP::Auramine O,auramine o,True,True,True,False,False,True,0.7977535562955933,0.1620539288793666
+4,legacy_epa,NTP::Benzo(a)pyrene,benzo(a)pyrene,False,False,False,False,False,False,0.35444764387021455,0.08421988205822117
+4,legacy_epa,NTP::Benzo(e)pyrene,benzo(e)pyrene,True,True,True,False,True,False,0.4763799162022761,0.20126102589484432
+4,legacy_epa,NTP::Benzo(k)fluoranthene,benzo(k)fluoranthene,False,False,False,False,False,False,0.2918634003501032,0.05668843010061722
+4,legacy_epa,"NTP::Dibenz(a,h)anthracene","dibenz(a,h)anthracene",False,False,False,False,False,False,0.38561928454184646,0.08170110069718409
+4,legacy_epa,NTP::Phenanthrene,phenanthrene,False,False,False,False,False,False,0.2509126020804022,0.07929828067576414
+4,legacy_epa,NTP::Phenol isopropylated phosphate,phenol isopropylated phosphate,True,True,True,False,False,False,0.7789494912150293,0.14896306463131984
+4,legacy_epa,TC::6-Propyl-2-thiouracil,6-propyl-2-thiouracil,True,True,True,False,False,False,0.40383142294336394,0.11092539294078164
+4,legacy_epa,TC::Carbofuran,carbofuran,True,True,True,False,False,False,1.0118809211994275,0.10539662221658086
+4,legacy_epa,TC::Cariporide mesylate,cariporide mesylate,True,True,True,False,True,True,0.4012492454904224,0.10267593309103815
+4,legacy_epa,TC::Chlordane,chlordane,True,True,True,False,False,False,0.9092726836830011,0.09934827674243024
+4,legacy_epa,TC::Clodinafop-propargyl,clodinafop-propargyl,False,False,False,False,False,False,0.31848815599241453,0.09882676819043482
+4,legacy_epa,TC::EPTC,eptc,False,False,False,False,False,False,0.16385591392786764,0.06236839273631738
+4,legacy_epa,TC::Endrin,endrin,True,True,True,False,False,False,0.8135278076106814,0.13611589005518143
+4,legacy_epa,TC::Erythromycin,erythromycin,True,True,True,False,True,True,0.5237554331303955,0.19639232420111843
+4,legacy_epa,TC::Kepone,kepone,True,True,True,False,False,False,1.3271541794923651,0.17295970427570723
+4,legacy_epa,TC::Mancozeb,mancozeb,True,True,True,False,True,False,0.47668640686087094,0.17698662999494472
+4,legacy_epa,TC::Methadone hydrochloride,methadone hydrochloride,True,True,True,False,False,True,0.9803549970701533,0.04368867355790321
+4,legacy_epa,TC::Phenanthrene,phenanthrene,True,True,True,False,False,True,0.4050666491693078,0.06639691215911349
+4,phase1_external,P1::DTXSID2033736::7126 A3,DTXSID2033736,True,True,True,False,False,False,1.0351263257522867,0.5780289370780072
+4,phase1_external,P1::DTXSID4058104::7126 A10,DTXSID4058104,True,True,True,False,False,False,1.0564184348290178,0.14166235842466918
+4,phase1_external,P1::DTXSID801336159::9163 A2,DTXSID801336159,False,False,False,False,False,False,0.23221839420467516,0.05640463467725666
+4,phase1_external,P1::DTXSID8023892::7126 B11,DTXSID8023892,True,True,True,False,False,False,0.953894547013622,0.5035525317235471

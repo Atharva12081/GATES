@@ -1,0 +1,515 @@
+{
+  "schema": "gates-act-defense-replay-v1",
+  "generated_for": "2026-10-30 final defense",
+  "boundary": {
+    "mode": "offline evaluation replay",
+    "canonical_policy": "cost-aware conditional maximum variance",
+    "early_stopping": "disabled",
+    "released_action": "COMPLETE_OR_ABSTAIN",
+    "actual_session_savings": 0.0,
+    "independent_confirmation": "NO ELIGIBLE INDEPENDENT DATA FOUND"
+  },
+  "headline": {
+    "schema": "gates-act-canonical-core-v1",
+    "canonical_acquisition": "cost-aware conditional maximum variance",
+    "selection_basis": "adopt the strongest frozen acquisition baseline; no external outcomes were used to tune a new acquisition score",
+    "evaluation_groups": 76,
+    "pooled_group_weighted": {
+      "effect_recall": 0.9786829582838932,
+      "effect_precision": 0.3204025262340859,
+      "nrmse": 0.3344825508064703,
+      "direct_effect_capture": 0.42679245156236184
+    },
+    "largest_independent_confirmation": {
+      "dataset": "tipping",
+      "groups": 53,
+      "effect_recall": 0.980089049894164,
+      "nrmse": 0.40564915395677914,
+      "direct_effect_capture": 0.4327532051202684
+    },
+    "stopping": {
+      "candidate_validation_stops": 3,
+      "candidate_unsafe_stops": 2,
+      "one_sided_95pct_unsafe_rate_upper_bound": 0.9830475724915585,
+      "authorized": false,
+      "minimum_zero_failure_validation_stops_for_5pct_limit": 59,
+      "released_action": "COMPLETE_OR_ABSTAIN",
+      "actual_session_savings": 0.0
+    },
+    "source_hashes": {
+      "artifacts/act_v3/fresh_acquisition_traces.csv": "059f16b1a75c8e1526ed1a2bb89685aaf1909f54e807feb523d201cc34bf95d3",
+      "artifacts/act_v3/brown_fresh_traces.csv": "8157ebdff9ae616c0836124c13b26ccd53f4d52eec44ba191f0cd0a02430abee",
+      "artifacts/act_v3/tipping_fresh_traces.csv": "0a8cfa159ce197e6158a9132641d28eb01d39c367310bbf4e2f066b41d9ed6a1",
+      "artifacts/act_v3/fresh_decisions.csv": "7946b9266073d80a09e66e06182ebca6089a028dc74477a1d21dc6575737c4e0",
+      "artifacts/act_v3/brown_fresh_decisions.csv": "e2c7cb21466df3e3443d35271a1ff6b7fd95d76b3bebdd19c8b8150786d6a459",
+      "artifacts/act_v3/tipping_fresh_decisions.csv": "b91afc4f9a5027b74a294ce6bd2428bec643867f1b0257ef31ebfcd1d5f51d8f"
+    },
+    "limitations": [
+      "No current evidence authorizes early stopping at a 5% unsafe-stop risk limit.",
+      "Protected effect recall is conservative and has low precision under group shift.",
+      "Measurement-count efficiency is not equivalent to saved physical wells or sessions.",
+      "The Vassallo public archive lacks phase-resolved processed responses needed for a compatible sequential replay."
+    ]
+  },
+  "policy_summary": [
+    {
+      "policy": "max_variance",
+      "groups": 76,
+      "effect_recall": 0.9786829582838932,
+      "effect_precision": 0.3204025262340858,
+      "nrmse": 0.3344825508064704,
+      "direct_effect_capture": 0.42679245156236184
+    },
+    {
+      "policy": "risk_sensitive",
+      "groups": 76,
+      "effect_recall": 0.97469381872677,
+      "effect_precision": 0.31973693714696033,
+      "nrmse": 0.34198436508762403,
+      "direct_effect_capture": 0.44164041058038067
+    },
+    {
+      "policy": "maximin",
+      "groups": 76,
+      "effect_recall": 0.973600994957048,
+      "effect_precision": 0.33555082380353274,
+      "nrmse": 0.3531063723503466,
+      "direct_effect_capture": 0.4143028079060841
+    },
+    {
+      "policy": "random",
+      "groups": 76,
+      "effect_recall": 0.9620222836929487,
+      "effect_precision": 0.3596215779512026,
+      "nrmse": 0.36150270078819896,
+      "direct_effect_capture": 0.395046179882194
+    },
+    {
+      "policy": "fixed_sentinel",
+      "groups": 76,
+      "effect_recall": 0.9540971782598414,
+      "effect_precision": 0.3544128208142333,
+      "nrmse": 0.34827091597921944,
+      "direct_effect_capture": 0.3908800382391216
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "baseline": "risk_sensitive",
+      "metric": "effect_recall",
+      "difference": 0.003989139557123186,
+      "ci_low": -0.006000550877864841,
+      "ci_high": 0.01315542526445306,
+      "paired_sign_flip_p": 0.42721572784272155,
+      "groups": 76
+    },
+    {
+      "baseline": "risk_sensitive",
+      "metric": "nrmse",
+      "difference": -0.007501814281153675,
+      "ci_low": -0.015198178884214058,
+      "ci_high": -0.0006607440090451326,
+      "paired_sign_flip_p": 0.046359536404635956,
+      "groups": 76
+    },
+    {
+      "baseline": "risk_sensitive",
+      "metric": "direct_effect_capture",
+      "difference": -0.014847959018018919,
+      "ci_low": -0.03120435954464954,
+      "ci_high": -0.0006620030550624459,
+      "paired_sign_flip_p": 0.05998940010599894,
+      "groups": 76
+    },
+    {
+      "baseline": "maximin",
+      "metric": "effect_recall",
+      "difference": 0.005081963326845289,
+      "ci_low": -0.004419434939120533,
+      "ci_high": 0.015069652104155888,
+      "paired_sign_flip_p": 0.34577654223457766,
+      "groups": 76
+    },
+    {
+      "baseline": "maximin",
+      "metric": "nrmse",
+      "difference": -0.01862382154387616,
+      "ci_low": -0.03611433594438333,
+      "ci_high": -0.004708699235707134,
+      "paired_sign_flip_p": 0.01058989410105899,
+      "groups": 76
+    },
+    {
+      "baseline": "maximin",
+      "metric": "direct_effect_capture",
+      "difference": 0.012489643656277718,
+      "ci_low": -0.0049933487667379334,
+      "ci_high": 0.029305773679316353,
+      "paired_sign_flip_p": 0.16884831151688484,
+      "groups": 76
+    },
+    {
+      "baseline": "fixed_sentinel",
+      "metric": "effect_recall",
+      "difference": 0.024585780024051804,
+      "ci_low": 0.009395093484227858,
+      "ci_high": 0.040780167712866564,
+      "paired_sign_flip_p": 0.001869981300186998,
+      "groups": 76
+    },
+    {
+      "baseline": "fixed_sentinel",
+      "metric": "nrmse",
+      "difference": -0.013788365172749083,
+      "ci_low": -0.025084046306109154,
+      "ci_high": -0.00334155507380961,
+      "paired_sign_flip_p": 0.011989880101198988,
+      "groups": 76
+    },
+    {
+      "baseline": "fixed_sentinel",
+      "metric": "direct_effect_capture",
+      "difference": 0.03591241332324021,
+      "ci_low": 0.021737604095903293,
+      "ci_high": 0.05027949178137185,
+      "paired_sign_flip_p": 1.999980000199998e-05,
+      "groups": 76
+    },
+    {
+      "baseline": "random",
+      "metric": "effect_recall",
+      "difference": 0.016660674590944453,
+      "ci_low": 0.004768703373067285,
+      "ci_high": 0.028582917672469236,
+      "paired_sign_flip_p": 0.003179968200317997,
+      "groups": 76
+    },
+    {
+      "baseline": "random",
+      "metric": "nrmse",
+      "difference": -0.027020149981728595,
+      "ci_low": -0.044711289290691,
+      "ci_high": -0.012888839184506713,
+      "paired_sign_flip_p": 6.999930000699993e-05,
+      "groups": 76
+    },
+    {
+      "baseline": "random",
+      "metric": "direct_effect_capture",
+      "difference": 0.03174627168016784,
+      "ci_low": 0.009132229748299091,
+      "ci_high": 0.05188406212648533,
+      "paired_sign_flip_p": 0.0033699663003369964,
+      "groups": 76
+    }
+  ],
+  "cases": [
+    {
+      "id": "success",
+      "label": "Acquisition success",
+      "selection_rule": "Largest positive round-2 recall difference between CMV and fixed sentinel in the Tipping held-out cohort; ties resolved by run_id. Descriptive case, not the headline estimate.",
+      "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+      "compound": "TCEP",
+      "n_doses": 8,
+      "times": [
+        5,
+        7,
+        9,
+        12
+      ],
+      "traces": [
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "fixed_sentinel",
+          "round": 1,
+          "div": 5,
+          "selected_cells": 8,
+          "selected_indices": "0;1;2;3;4;5;6;7",
+          "uncertainty": 0.17704648513379934,
+          "effect_recall": 1,
+          "effect_precision": 0.09523809523809523,
+          "nrmse": 0.2776164364069472,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 1.5675356781101883,
+          "risk_score": 0.3810299371051051
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "fixed_sentinel",
+          "round": 2,
+          "div": 7,
+          "selected_cells": 12,
+          "selected_indices": "0;1;2;3;4;5;6;7;8;10;13;15",
+          "uncertainty": 0.1380907476163383,
+          "effect_recall": 0,
+          "effect_precision": 0,
+          "nrmse": 0.22412636804067718,
+          "missed_effect_cells": 2,
+          "max_effect_upper": 1.0595908985734683,
+          "risk_score": 0.30143820186468345
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "fixed_sentinel",
+          "round": 3,
+          "div": 9,
+          "selected_cells": 16,
+          "selected_indices": "0;1;2;3;4;5;6;7;8;10;13;15;16;18;21;23",
+          "uncertainty": 0.13045776695982858,
+          "effect_recall": 0,
+          "effect_precision": 0,
+          "nrmse": 0.23778358632925362,
+          "missed_effect_cells": 2,
+          "max_effect_upper": 0.909526181756005,
+          "risk_score": 0.2778541176431004
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "fixed_sentinel",
+          "round": 4,
+          "div": 12,
+          "selected_cells": 20,
+          "selected_indices": "0;1;2;3;4;5;6;7;8;10;13;15;16;18;21;23;24;26;29;31",
+          "uncertainty": 0.1334422799306082,
+          "effect_recall": 1,
+          "effect_precision": 0.09090909090909091,
+          "nrmse": 0.20874532127039092,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.6766486472051146,
+          "risk_score": 0.3213458680708873
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "max_variance",
+          "round": 1,
+          "div": 5,
+          "selected_cells": 8,
+          "selected_indices": "0;1;2;3;4;5;6;7",
+          "uncertainty": 0.17704648513379934,
+          "effect_recall": 1,
+          "effect_precision": 0.09523809523809523,
+          "nrmse": 0.2776164364069472,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 1.6893478232942356,
+          "risk_score": 0.3951255451716187
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "max_variance",
+          "round": 2,
+          "div": 7,
+          "selected_cells": 12,
+          "selected_indices": "0;1;2;3;4;5;6;7;8;11;14;9",
+          "uncertainty": 0.15085978756081433,
+          "effect_recall": 1,
+          "effect_precision": 0.1111111111111111,
+          "nrmse": 0.2626893961566085,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 1.5556300260840312,
+          "risk_score": 0.354017627053478
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "max_variance",
+          "round": 3,
+          "div": 9,
+          "selected_cells": 16,
+          "selected_indices": "0;1;2;3;4;5;6;7;8;11;14;9;16;23;22;18",
+          "uncertainty": 0.13140235033411968,
+          "effect_recall": 0.5,
+          "effect_precision": 0.07692307692307693,
+          "nrmse": 0.21658648637798356,
+          "missed_effect_cells": 1,
+          "max_effect_upper": 1.0242386435455344,
+          "risk_score": 0.31046566369197914
+        },
+        {
+          "run_id": "TIP::AllData_SA3_NoDNTRef.csv::MW1008-42::TCEP",
+          "compound": "TCEP",
+          "policy": "max_variance",
+          "round": 4,
+          "div": 12,
+          "selected_cells": 20,
+          "selected_indices": "0;1;2;3;4;5;6;7;8;11;14;9;16;23;22;18;24;31;29;25",
+          "uncertainty": 0.1377396106834468,
+          "effect_recall": 1,
+          "effect_precision": 0.09090909090909091,
+          "nrmse": 0.15131230857009698,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.7772710976993533,
+          "risk_score": 0.3550330255317823
+        }
+      ],
+      "candidate_decision": null
+    },
+    {
+      "id": "failure",
+      "label": "Stopping failure",
+      "selection_rule": "Earliest unsafe max-variance STOP candidate in the Brown held-out cohort; ties resolved by run_id. This retained failure is why early stopping is disabled.",
+      "run_id": "BROWN::MW1007-38::Domoic Acid",
+      "compound": "Domoic Acid",
+      "n_doses": 7,
+      "times": [
+        5,
+        7,
+        9,
+        12
+      ],
+      "traces": [
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "fixed_sentinel",
+          "round": 1,
+          "div": 5,
+          "selected_cells": 7,
+          "selected_indices": "0;1;2;3;4;5;6",
+          "uncertainty": 0.15929662253047658,
+          "effect_recall": 1,
+          "effect_precision": 0.14285714285714285,
+          "nrmse": 0.19820236285015644,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.9920559740368604,
+          "risk_score": 0.3083345235509653
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "fixed_sentinel",
+          "round": 2,
+          "div": 7,
+          "selected_cells": 11,
+          "selected_indices": "0;1;2;3;4;5;6;7;9;11;13",
+          "uncertainty": 0.15523284506722235,
+          "effect_recall": 1,
+          "effect_precision": 0.07142857142857142,
+          "nrmse": 0.21577324079953084,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 1.0416604871839459,
+          "risk_score": 0.3026894477781886
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "fixed_sentinel",
+          "round": 3,
+          "div": 9,
+          "selected_cells": 15,
+          "selected_indices": "0;1;2;3;4;5;6;7;9;11;13;14;16;18;20",
+          "uncertainty": 0.13805695797708975,
+          "effect_recall": 1,
+          "effect_precision": 0.125,
+          "nrmse": 0.21746249955420396,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.8833901872837684,
+          "risk_score": 0.2738112666809875
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "fixed_sentinel",
+          "round": 4,
+          "div": 12,
+          "selected_cells": 19,
+          "selected_indices": "0;1;2;3;4;5;6;7;9;11;13;14;16;18;20;21;23;25;27",
+          "uncertainty": 0.1368698763814223,
+          "effect_recall": 1,
+          "effect_precision": 0.14285714285714285,
+          "nrmse": 0.2314977960375372,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.6023264037397653,
+          "risk_score": 0.2691111027550554
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "max_variance",
+          "round": 1,
+          "div": 5,
+          "selected_cells": 7,
+          "selected_indices": "0;1;2;3;4;5;6",
+          "uncertainty": 0.15929662253047658,
+          "effect_recall": 1,
+          "effect_precision": 0.2,
+          "nrmse": 0.19820236285015644,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.9313344284782716,
+          "risk_score": 0.3042595809411037
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "max_variance",
+          "round": 2,
+          "div": 7,
+          "selected_cells": 11,
+          "selected_indices": "0;1;2;3;4;5;6;7;13;8;12",
+          "uncertainty": 0.1601731696193836,
+          "effect_recall": 1,
+          "effect_precision": 0,
+          "nrmse": 0.25087473662611304,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 1.3280810471176974,
+          "risk_score": 0.3227843808944939
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "max_variance",
+          "round": 3,
+          "div": 9,
+          "selected_cells": 15,
+          "selected_indices": "0;1;2;3;4;5;6;7;13;8;12;14;20;18;19",
+          "uncertainty": 0.14173309414867238,
+          "effect_recall": 1,
+          "effect_precision": 0,
+          "nrmse": 0.19936238774870713,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.8100601398536669,
+          "risk_score": 0.2870993872800949
+        },
+        {
+          "run_id": "BROWN::MW1007-38::Domoic Acid",
+          "compound": "Domoic Acid",
+          "policy": "max_variance",
+          "round": 4,
+          "div": 12,
+          "selected_cells": 19,
+          "selected_indices": "0;1;2;3;4;5;6;7;13;8;12;14;20;18;19;21;26;27;25",
+          "uncertainty": 0.1259317505882368,
+          "effect_recall": 1,
+          "effect_precision": 0,
+          "nrmse": 0.20112827001433448,
+          "missed_effect_cells": 0,
+          "max_effect_upper": 0.41733606573328297,
+          "risk_score": 0.2513834819305389
+        }
+      ],
+      "candidate_decision": {
+        "decision": "STOP",
+        "decision_round": 2,
+        "decision_div": 7,
+        "terminal_nrmse": 0.25087473662611304,
+        "effect_recall": 1,
+        "missed_effect_cells": 0,
+        "stop_safe": false
+      }
+    }
+  ],
+  "sources": {
+    "artifacts/act/canonical/core_evidence.json": "a81ad40bc43342170d39b57b84699ce6375f4b11ae71f6484c68aa49288c54e3",
+    "artifacts/act/canonical/policy_summary.csv": "de8d792dc57d39966e543c4b801a75d7d9ff685802c753af104d56a9149b1aeb",
+    "artifacts/act/canonical/paired_comparisons.csv": "d46b366c9fae79e56fdc2fabaf6a66a2136597e8ef81c30b1e7b1a1a4605310e",
+    "artifacts/act_v3/tipping_fresh_traces.csv": "0a8cfa159ce197e6158a9132641d28eb01d39c367310bbf4e2f066b41d9ed6a1",
+    "artifacts/act_v3/tipping_fresh_decisions.csv": "b91afc4f9a5027b74a294ce6bd2428bec643867f1b0257ef31ebfcd1d5f51d8f",
+    "artifacts/act_v3/brown_fresh_traces.csv": "8157ebdff9ae616c0836124c13b26ccd53f4d52eec44ba191f0cd0a02430abee",
+    "artifacts/act_v3/brown_fresh_decisions.csv": "e2c7cb21466df3e3443d35271a1ff6b7fd95d76b3bebdd19c8b8150786d6a459"
+  }
+}

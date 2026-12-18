@@ -1,0 +1,62 @@
+{
+  "schema": "gates-act-final-release-readiness-v1",
+  "status": "GO_WITH_OPERATIONAL_GUARDRAILS",
+  "frozen_date": "2026-10-28",
+  "canonical_policy": "cost-aware conditional maximum variance",
+  "early_stopping": "disabled",
+  "actual_session_savings": 0.0,
+  "canonical_artifacts": {
+    "technical_report": {
+      "path": "output/pdf/GATES_ACT_Technical_Report.pdf",
+      "sha256": "80f20713cda158a46641ec16d4a9642b76ef1d674a38501cfb795249252f81c2"
+    },
+    "defense_deck": {
+      "path": "output/presentation/GATES_ACT_Five_Minute_Defense.pptx",
+      "sha256": "f92bd06843fff1c5a0495a2078c508a4a7dd99b0a89d1212ec7679fdc2a39cc5"
+    },
+    "submitted_qa": {
+      "path": "docs/act/DEFENSE_QA.md",
+      "sha256": "2d0131840e31bb98754d2da605249e3894ba98e8d5ad76cc432feeb9cd4324c2"
+    },
+    "canonical_app": {
+      "path": "app/streamlit_app.py",
+      "sha256": "b2cca5dcc527a993f1892e672795091900ea7d609bba2e37f53477998e185cc9"
+    },
+    "canonical_evidence": {
+      "path": "artifacts/act/canonical/core_evidence.json",
+      "sha256": "a81ad40bc43342170d39b57b84699ce6375f4b11ae71f6484c68aa49288c54e3"
+    }
+  },
+  "noncanonical_defense_artifacts": {
+    "research_demo": {
+      "path": "app/gates_act_research_demo.py",
+      "sha256": "94a929c44cba949ff5a2dd7784db29e08cd829b515bfd2a8c9b04ab859cba762"
+    },
+    "readiness_and_rehearsal": {
+      "path": "artifacts/act/research/scientific_opportunity/FINAL_DEFENSE_BRIEF.md",
+      "sha256": "6ddea0425eef05923e7500cc2f012b9e1fac52db1db0fdd0cd09f3f81a7acea3"
+    }
+  },
+  "external_validation_bundle": {
+    "human_readable": {
+      "path": "protocols/gates_act_external_confirmation_bundle.md",
+      "sha256": "de3bbd2fc12a3875bc211a193c60f7a7328a697957fb6cbf5b38f0e298a30de5"
+    },
+    "machine_readable": {
+      "path": "protocols/gates_act_external_confirmation_v1.json",
+      "sha256": "21b6f893cdaeb385e1dee0510a95668584141bb0d78aa804f4deb5db22e2b88d"
+    },
+    "outcome_access": "no new eligible HESI or BrainSphere row-level outcomes possessed"
+  },
+  "do_not_present_as_gates_act_report": [
+    "GATES_Technical_report.pdf",
+    "docs/final/GATES_Technical_Report.pdf",
+    "output/pdf/GATES_Paper.pdf"
+  ],
+  "launch": {
+    "install": "uv sync --frozen --extra dev",
+    "canonical_app": "uv run streamlit run app/streamlit_app.py",
+    "research_demo": "uv run streamlit run app/gates_act_research_demo.py",
+    "verify": "uv run python scripts/verify_gates_act_v3_sources.py && uv run python scripts/audit_gates_act_core.py && uv run python scripts/verify_gates_act_core.py && uv run pytest -q"
+  }
+}

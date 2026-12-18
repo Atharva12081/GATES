@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "analysis_quarantined": true,
+    "audit_reproduces_exactly": true,
+    "audit_status_fail": true,
+    "confirmation_gate_rejected": true,
+    "cross_concentration_identity_absent": true,
+    "extracted_rows_nonempty": true,
+    "no_longitudinal_claim": true,
+    "official_bytes_match": true,
+    "plate_or_well_identifiers_absent": true,
+    "replicate_count_claim_fails": true
+  },
+  "disposition": "Preserve the numerical files as rejected preliminary evidence; exclude them from independent confirmation, model selection, and canonical claims.",
+  "schema": "gates-act-saavedra-acute-independent-audit-v1",
+  "status": "PASS"
+}

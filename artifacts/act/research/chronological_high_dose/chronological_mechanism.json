@@ -1,0 +1,18 @@
+{
+  "eligible_future_batches": 318,
+  "evidence_class": "post hoc diagnosis on development groups; not a tuning target",
+  "interpretation": "The temporal trigger is useful only if newly observed rank-4 effects exceed effects lost by omitting rank 5; this accounting is descriptive and was not used to revise the frozen policy.",
+  "rank4_substitutions": 193,
+  "schema": "gates-act-chronological-mechanism-v1",
+  "substitution_effect_accounting": {
+    "both_are_effects": 20,
+    "gained_rank4_only_effects": 5,
+    "lost_omitted_rank5_only_effects": 28,
+    "neither_is_effect": 140,
+    "net_direct_effect_change": -23
+  },
+  "trigger_counts": {
+    "prior_effect": 141,
+    "prior_temporal_change": 52
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "gates-act-decision-utility-audit-v1",
+  "checks": {
+    "no_sealed_group_overlap": true,
+    "outer_groups_equal_99": true,
+    "all_policies_present": true,
+    "three_rounds_per_group_policy": true,
+    "chronological_budgets": true,
+    "stopping_disabled": true,
+    "go_gate_failed": true,
+    "canonical_action_preserved": true,
+    "presentation_untouched_during_study": true
+  },
+  "evidence_boundary": {
+    "evaluation_groups": 99,
+    "sealed_group_overlap": [],
+    "claim_level": "nested development only"
+  },
+  "hashes": {
+    "protocols/gates_act_decision_utility.md": "9a171f912a9b6601a9d7cf8252edebe6cb55127c45523960b20a739962e61ebb",
+    "src/gates/act/decision_utility.py": "b2b13a519e87b77d02e1459d2a8baed9b6f6c2736123bc694a74d0765acb0880",
+    "scripts/run_gates_act_decision_utility.py": "1da13224b1bc3ea471b60aec59d17aa3eba453bb2a58ebd41db2b8c86db2cfa9",
+    "artifacts/act/research/decision_utility/summary.json": "4f9522a5c8a200efc08e53eedd62bdfeb4990f30a703abc9f5df25ce073ab62a",
+    "artifacts/act/research/decision_utility/out_of_fold_predictions.csv": "7b92a2563d57715e8c81405839a6118889209369b369900753f13f58b3fb17e8",
+    "artifacts/act/research/decision_utility/matched_budget_metrics.csv": "f1aa6c4e441504695bef0465a6555c766555fe68172fd64ab5480e883d8d7351",
+    "artifacts/act/research/decision_utility/metric_intervals.csv": "ae9c177e81ee3b9d50ced3245649c3f7bc0291ebb9eedb4c6007aa58407d24a5",
+    "artifacts/act/research/decision_utility/paired_loss_comparisons.csv": "a7920f9b3a1a0ae0d684bff75a5ac1897e0d2289f9990fbfa868e649f75b86e1",
+    "data/neural_mea_raw/All_Compound_Summary.xlsx": "39fa16a7d6a60c4b4e8a3345867090df5840f5981241918d36c4599d27794ef1",
+    "data/neural_mea_phase1_raw/DNT_NTP2021_EPA_MEA_NFA_2022-08-16_Output.xlsx": "5b7c0ae5b5e0eb1991be49dd1fcbe081a59e2f5441fe0dc2cded3f6dc14557d7"
+  }
+}

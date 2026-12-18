@@ -1,0 +1,23 @@
+{
+  "checks": {
+    "algorithmic_search_stopped": true,
+    "canonical_unchanged": true,
+    "early_stopping_disabled": true,
+    "eighty_three_active_run_groups": true,
+    "exactly_two_lower_dose_only_groups": true,
+    "legal_scores_are_finite": true,
+    "legal_table_is_high_dose_negative_only": true,
+    "missed_effect_cells_are_hidden_rank4": true,
+    "ninety_nine_compound_groups": true,
+    "one_row_per_run_group": true,
+    "oracle_direct_effect_count_recomputes": true
+  },
+  "schema": "gates-act-scientific-opportunity-independent-audit-v1",
+  "sha256": {
+    "opportunity_group_patterns.csv": "856ff2cb213cd04239b50401d50d34b9bb210ba1138ba5340894064efcb3c956",
+    "opportunity_legal_identifiability.csv": "b43fc3f977f2a238885cc340ab08d6d6d0b8aaa59d13b1b54b7695a0b3105a02",
+    "opportunity_missed_effect_cells.csv": "fa4bda20711b0b6290087905edbfbe78d548bbed61a747c6dff53b4822489b60",
+    "opportunity_summary.json": "fe3ecd39e374ddec70802472768fca5617b393f1e8bd8bde087f1a3e6b5a7bc8"
+  },
+  "status": "PASS"
+}

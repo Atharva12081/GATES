@@ -1,0 +1,1192 @@
+{
+  "agreement_minus_gates_precision_bootstrap": {
+    "ci95": [
+      0.02394577679936801,
+      0.055580592332210556
+    ],
+    "difference": 0.038559590902447635,
+    "groups": 99,
+    "replicates": 10000,
+    "seed": 20261027
+  },
+  "all_context_scenarios": {
+    "agreement": {
+      "aggregate": {
+        "confirmed_effect": 5282,
+        "decision_accuracy": 0.9183472984686507,
+        "decisive_coverage": 0.2915262803234501,
+        "effect_precision": 0.7923135176069671,
+        "missed_effects": 316,
+        "no_effect": 12023,
+        "protected_recall": 0.968958742632613,
+        "rows": 59360,
+        "unresolved": 42055,
+        "wrong_decisions": 1413
+      },
+      "folds": [
+        {
+          "confirmed_effect": 994,
+          "decision_accuracy": 0.9170687575392038,
+          "decisive_coverage": 0.2960714285714286,
+          "effect_precision": 0.7645875251509054,
+          "fold": 0,
+          "missed_effects": 41,
+          "no_effect": 2322,
+          "protected_recall": 0.9764367816091954,
+          "rows": 11200,
+          "unresolved": 7884,
+          "wrong_decisions": 275
+        },
+        {
+          "confirmed_effect": 1133,
+          "decision_accuracy": 0.932984635501798,
+          "decisive_coverage": 0.3034722222222222,
+          "effect_precision": 0.8967343336275375,
+          "fold": 1,
+          "missed_effects": 88,
+          "no_effect": 1926,
+          "protected_recall": 0.9620689655172414,
+          "rows": 10080,
+          "unresolved": 7021,
+          "wrong_decisions": 205
+        },
+        {
+          "confirmed_effect": 948,
+          "decision_accuracy": 0.915576694411415,
+          "decisive_coverage": 0.34131493506493504,
+          "effect_precision": 0.7383966244725738,
+          "fold": 2,
+          "missed_effects": 107,
+          "no_effect": 3257,
+          "protected_recall": 0.9430851063829787,
+          "rows": 12320,
+          "unresolved": 8115,
+          "wrong_decisions": 355
+        },
+        {
+          "confirmed_effect": 1279,
+          "decision_accuracy": 0.9178772605988734,
+          "decisive_coverage": 0.26187888198757764,
+          "effect_precision": 0.8225175918686474,
+          "fold": 3,
+          "missed_effects": 50,
+          "no_effect": 2094,
+          "protected_recall": 0.9807692307692307,
+          "rows": 12880,
+          "unresolved": 9507,
+          "wrong_decisions": 277
+        },
+        {
+          "confirmed_effect": 928,
+          "decision_accuracy": 0.9102028639618138,
+          "decisive_coverage": 0.2602484472049689,
+          "effect_precision": 0.7079741379310345,
+          "fold": 4,
+          "missed_effects": 30,
+          "no_effect": 2424,
+          "protected_recall": 0.9817073170731707,
+          "rows": 12880,
+          "unresolved": 9528,
+          "wrong_decisions": 301
+        }
+      ],
+      "margins": {
+        "0": 0.045,
+        "1": 0.049,
+        "2": 0.054,
+        "3": 0.043000000000000003,
+        "4": 0.043000000000000003
+      }
+    },
+    "gates": {
+      "aggregate": {
+        "confirmed_effect": 6040,
+        "decision_accuracy": 0.900081499592502,
+        "decisive_coverage": 0.31005727762803237,
+        "effect_precision": 0.7538079470198675,
+        "missed_effects": 352,
+        "no_effect": 12365,
+        "protected_recall": 0.9654223968565815,
+        "rows": 59360,
+        "unresolved": 40955,
+        "wrong_decisions": 1839
+      },
+      "folds": [
+        {
+          "confirmed_effect": 1105,
+          "decision_accuracy": 0.9006703229737965,
+          "decisive_coverage": 0.2930357142857143,
+          "effect_precision": 0.7366515837104073,
+          "fold": 0,
+          "missed_effects": 35,
+          "no_effect": 2177,
+          "protected_recall": 0.9798850574712644,
+          "rows": 11200,
+          "unresolved": 7918,
+          "wrong_decisions": 326
+        },
+        {
+          "confirmed_effect": 1360,
+          "decision_accuracy": 0.9081723625557206,
+          "decisive_coverage": 0.33382936507936506,
+          "effect_precision": 0.8411764705882353,
+          "fold": 1,
+          "missed_effects": 93,
+          "no_effect": 2005,
+          "protected_recall": 0.9599137931034483,
+          "rows": 10080,
+          "unresolved": 6715,
+          "wrong_decisions": 309
+        },
+        {
+          "confirmed_effect": 1055,
+          "decision_accuracy": 0.9025537634408602,
+          "decisive_coverage": 0.36233766233766235,
+          "effect_precision": 0.7061611374407583,
+          "fold": 2,
+          "missed_effects": 125,
+          "no_effect": 3409,
+          "protected_recall": 0.9335106382978724,
+          "rows": 12320,
+          "unresolved": 7856,
+          "wrong_decisions": 435
+        },
+        {
+          "confirmed_effect": 1388,
+          "decision_accuracy": 0.9081282198053806,
+          "decisive_coverage": 0.27127329192546584,
+          "effect_precision": 0.8090778097982709,
+          "fold": 3,
+          "missed_effects": 56,
+          "no_effect": 2106,
+          "protected_recall": 0.9784615384615385,
+          "rows": 12880,
+          "unresolved": 9386,
+          "wrong_decisions": 321
+        },
+        {
+          "confirmed_effect": 1132,
+          "decision_accuracy": 0.8821052631578947,
+          "decisive_coverage": 0.2950310559006211,
+          "effect_precision": 0.642226148409894,
+          "fold": 4,
+          "missed_effects": 43,
+          "no_effect": 2668,
+          "protected_recall": 0.973780487804878,
+          "rows": 12880,
+          "unresolved": 9080,
+          "wrong_decisions": 448
+        }
+      ],
+      "margins": {
+        "0": 0.025,
+        "1": 0.031,
+        "2": 0.035,
+        "3": 0.025,
+        "4": 0.026000000000000002
+      }
+    },
+    "interpolation": {
+      "aggregate": {
+        "confirmed_effect": 7553,
+        "decision_accuracy": 0.8492815153494448,
+        "decisive_coverage": 0.30950134770889487,
+        "effect_precision": 0.6851582152786972,
+        "missed_effects": 391,
+        "no_effect": 10819,
+        "protected_recall": 0.9615913555992142,
+        "rows": 59360,
+        "unresolved": 40988,
+        "wrong_decisions": 2769
+      },
+      "folds": [
+        {
+          "confirmed_effect": 1244,
+          "decision_accuracy": 0.863458310016788,
+          "decisive_coverage": 0.31910714285714287,
+          "effect_precision": 0.6647909967845659,
+          "fold": 0,
+          "missed_effects": 71,
+          "no_effect": 2330,
+          "protected_recall": 0.9591954022988506,
+          "rows": 11200,
+          "unresolved": 7626,
+          "wrong_decisions": 488
+        },
+        {
+          "confirmed_effect": 1979,
+          "decision_accuracy": 0.8166485310119695,
+          "decisive_coverage": 0.36468253968253966,
+          "effect_precision": 0.7094492167761496,
+          "fold": 1,
+          "missed_effects": 99,
+          "no_effect": 1697,
+          "protected_recall": 0.9573275862068965,
+          "rows": 10080,
+          "unresolved": 6404,
+          "wrong_decisions": 674
+        },
+        {
+          "confirmed_effect": 1180,
+          "decision_accuracy": 0.8706311945748565,
+          "decisive_coverage": 0.3112012987012987,
+          "effect_precision": 0.6491525423728813,
+          "fold": 2,
+          "missed_effects": 82,
+          "no_effect": 2654,
+          "protected_recall": 0.9563829787234043,
+          "rows": 12320,
+          "unresolved": 8486,
+          "wrong_decisions": 496
+        },
+        {
+          "confirmed_effect": 1897,
+          "decision_accuracy": 0.8440391943385955,
+          "decisive_coverage": 0.28524844720496895,
+          "effect_precision": 0.7374802319451766,
+          "fold": 3,
+          "missed_effects": 75,
+          "no_effect": 1777,
+          "protected_recall": 0.9711538461538461,
+          "rows": 12880,
+          "unresolved": 9206,
+          "wrong_decisions": 573
+        },
+        {
+          "confirmed_effect": 1253,
+          "decision_accuracy": 0.8511344770337577,
+          "decisive_coverage": 0.28059006211180126,
+          "effect_precision": 0.62170790103751,
+          "fold": 4,
+          "missed_effects": 64,
+          "no_effect": 2361,
+          "protected_recall": 0.9609756097560975,
+          "rows": 12880,
+          "unresolved": 9266,
+          "wrong_decisions": 538
+        }
+      ],
+      "margins": {
+        "0": 0.033,
+        "1": 0.032,
+        "2": 0.033,
+        "3": 0.029,
+        "4": 0.029
+      }
+    },
+    "selected_residual": {
+      "aggregate": {
+        "confirmed_effect": 7347,
+        "decision_accuracy": 0.854956439839887,
+        "decisive_coverage": 0.2861859838274933,
+        "effect_precision": 0.7130801687763713,
+        "missed_effects": 356,
+        "no_effect": 9641,
+        "protected_recall": 0.9650294695481336,
+        "rows": 59360,
+        "unresolved": 42372,
+        "wrong_decisions": 2464
+      },
+      "folds": [
+        {
+          "confirmed_effect": 1397,
+          "decision_accuracy": 0.8474078904466906,
+          "decisive_coverage": 0.27383928571428573,
+          "effect_precision": 0.6936292054402291,
+          "fold": 0,
+          "missed_effects": 40,
+          "no_effect": 1670,
+          "protected_recall": 0.9770114942528736,
+          "rows": 11200,
+          "unresolved": 8133,
+          "wrong_decisions": 468
+        },
+        {
+          "confirmed_effect": 1525,
+          "decision_accuracy": 0.8782718385367392,
+          "decisive_coverage": 0.3145833333333333,
+          "effect_precision": 0.8059016393442623,
+          "fold": 1,
+          "missed_effects": 90,
+          "no_effect": 1646,
+          "protected_recall": 0.9612068965517241,
+          "rows": 10080,
+          "unresolved": 6909,
+          "wrong_decisions": 386
+        },
+        {
+          "confirmed_effect": 1347,
+          "decision_accuracy": 0.8587350959046138,
+          "decisive_coverage": 0.3131493506493506,
+          "effect_precision": 0.6614699331848553,
+          "fold": 2,
+          "missed_effects": 89,
+          "no_effect": 2511,
+          "protected_recall": 0.9526595744680851,
+          "rows": 12320,
+          "unresolved": 8462,
+          "wrong_decisions": 545
+        },
+        {
+          "confirmed_effect": 1760,
+          "decision_accuracy": 0.8476269775187344,
+          "decisive_coverage": 0.2797360248447205,
+          "effect_precision": 0.7420454545454546,
+          "fold": 3,
+          "missed_effects": 95,
+          "no_effect": 1843,
+          "protected_recall": 0.9634615384615385,
+          "rows": 12880,
+          "unresolved": 9277,
+          "wrong_decisions": 549
+        },
+        {
+          "confirmed_effect": 1318,
+          "decision_accuracy": 0.8431134083307996,
+          "decisive_coverage": 0.25535714285714284,
+          "effect_precision": 0.6403641881638846,
+          "fold": 4,
+          "missed_effects": 42,
+          "no_effect": 1971,
+          "protected_recall": 0.974390243902439,
+          "rows": 12880,
+          "unresolved": 9591,
+          "wrong_decisions": 516
+        }
+      ],
+      "margins": {
+        "0": 0.021,
+        "1": 0.024,
+        "2": 0.027,
+        "3": 0.024,
+        "4": 0.023
+      }
+    }
+  },
+  "conditional_max_variance_policy": {
+    "agreement_minus_gates_precision_bootstrap": {
+      "ci95": [
+        0.009019819657454643,
+        0.08443473818302817
+      ],
+      "difference": 0.043087260868119474,
+      "groups": 99,
+      "replicates": 10000,
+      "seed": 20261027
+    },
+    "canonical_integration": "not authorized without independent confirmation",
+    "contexts_by_fold": {
+      "0": [
+        3,
+        5,
+        6
+      ],
+      "1": [
+        3,
+        5,
+        6
+      ],
+      "2": [
+        3,
+        5,
+        6
+      ],
+      "3": [
+        2,
+        5,
+        6
+      ],
+      "4": [
+        3,
+        5,
+        6
+      ]
+    },
+    "exploratory_gate": "GO",
+    "methods": {
+      "agreement": {
+        "aggregate": {
+          "confirmed_effect": 166,
+          "decision_accuracy": 0.9398496240601504,
+          "decisive_coverage": 0.3136792452830189,
+          "effect_precision": 0.8734939759036144,
+          "missed_effects": 11,
+          "no_effect": 366,
+          "protected_recall": 0.9591078066914498,
+          "rows": 1696,
+          "unresolved": 1164,
+          "wrong_decisions": 32
+        },
+        "folds": [
+          {
+            "confirmed_effect": 28,
+            "decision_accuracy": 0.9347826086956522,
+            "decisive_coverage": 0.2875,
+            "effect_precision": 0.8214285714285714,
+            "fold": 0,
+            "missed_effects": 1,
+            "no_effect": 64,
+            "protected_recall": 0.9791666666666666,
+            "rows": 320,
+            "unresolved": 228,
+            "wrong_decisions": 6
+          },
+          {
+            "confirmed_effect": 38,
+            "decision_accuracy": 0.925,
+            "decisive_coverage": 0.2777777777777778,
+            "effect_precision": 0.8947368421052632,
+            "fold": 1,
+            "missed_effects": 2,
+            "no_effect": 42,
+            "protected_recall": 0.9649122807017544,
+            "rows": 288,
+            "unresolved": 208,
+            "wrong_decisions": 6
+          },
+          {
+            "confirmed_effect": 30,
+            "decision_accuracy": 0.9401197604790419,
+            "decisive_coverage": 0.4744318181818182,
+            "effect_precision": 0.8666666666666667,
+            "fold": 2,
+            "missed_effects": 6,
+            "no_effect": 137,
+            "protected_recall": 0.8867924528301887,
+            "rows": 352,
+            "unresolved": 185,
+            "wrong_decisions": 10
+          },
+          {
+            "confirmed_effect": 43,
+            "decision_accuracy": 0.954954954954955,
+            "decisive_coverage": 0.3016304347826087,
+            "effect_precision": 0.9302325581395349,
+            "fold": 3,
+            "missed_effects": 2,
+            "no_effect": 68,
+            "protected_recall": 0.9705882352941176,
+            "rows": 368,
+            "unresolved": 257,
+            "wrong_decisions": 5
+          },
+          {
+            "confirmed_effect": 27,
+            "decision_accuracy": 0.9390243902439024,
+            "decisive_coverage": 0.22282608695652173,
+            "effect_precision": 0.8148148148148148,
+            "fold": 4,
+            "missed_effects": 0,
+            "no_effect": 55,
+            "protected_recall": 1.0,
+            "rows": 368,
+            "unresolved": 286,
+            "wrong_decisions": 5
+          }
+        ],
+        "margins": {
+          "0": 0.036000000000000004,
+          "1": 0.04,
+          "2": 0.066,
+          "3": 0.04,
+          "4": 0.036000000000000004
+        }
+      },
+      "gates": {
+        "aggregate": {
+          "confirmed_effect": 183,
+          "decision_accuracy": 0.9137577002053389,
+          "decisive_coverage": 0.28714622641509435,
+          "effect_precision": 0.8306010928961749,
+          "missed_effects": 11,
+          "no_effect": 304,
+          "protected_recall": 0.9591078066914498,
+          "rows": 1696,
+          "unresolved": 1209,
+          "wrong_decisions": 42
+        },
+        "folds": [
+          {
+            "confirmed_effect": 32,
+            "decision_accuracy": 0.881578947368421,
+            "decisive_coverage": 0.2375,
+            "effect_precision": 0.75,
+            "fold": 0,
+            "missed_effects": 1,
+            "no_effect": 44,
+            "protected_recall": 0.9791666666666666,
+            "rows": 320,
+            "unresolved": 244,
+            "wrong_decisions": 9
+          },
+          {
+            "confirmed_effect": 43,
+            "decision_accuracy": 0.9,
+            "decisive_coverage": 0.3819444444444444,
+            "effect_precision": 0.8372093023255814,
+            "fold": 1,
+            "missed_effects": 4,
+            "no_effect": 67,
+            "protected_recall": 0.9298245614035088,
+            "rows": 288,
+            "unresolved": 178,
+            "wrong_decisions": 11
+          },
+          {
+            "confirmed_effect": 30,
+            "decision_accuracy": 0.9492753623188406,
+            "decisive_coverage": 0.39204545454545453,
+            "effect_precision": 0.8666666666666667,
+            "fold": 2,
+            "missed_effects": 3,
+            "no_effect": 108,
+            "protected_recall": 0.9433962264150944,
+            "rows": 352,
+            "unresolved": 214,
+            "wrong_decisions": 7
+          },
+          {
+            "confirmed_effect": 46,
+            "decision_accuracy": 0.9382716049382716,
+            "decisive_coverage": 0.22010869565217392,
+            "effect_precision": 0.9347826086956522,
+            "fold": 3,
+            "missed_effects": 2,
+            "no_effect": 35,
+            "protected_recall": 0.9705882352941176,
+            "rows": 368,
+            "unresolved": 287,
+            "wrong_decisions": 5
+          },
+          {
+            "confirmed_effect": 32,
+            "decision_accuracy": 0.8780487804878049,
+            "decisive_coverage": 0.22282608695652173,
+            "effect_precision": 0.71875,
+            "fold": 4,
+            "missed_effects": 1,
+            "no_effect": 50,
+            "protected_recall": 0.9767441860465116,
+            "rows": 368,
+            "unresolved": 286,
+            "wrong_decisions": 10
+          }
+        ],
+        "margins": {
+          "0": 0.013000000000000001,
+          "1": 0.036000000000000004,
+          "2": 0.033,
+          "3": 0.016,
+          "4": 0.013000000000000001
+        }
+      },
+      "interpolation": {
+        "aggregate": {
+          "confirmed_effect": 196,
+          "decision_accuracy": 0.9153439153439153,
+          "decisive_coverage": 0.33431603773584906,
+          "effect_precision": 0.826530612244898,
+          "missed_effects": 14,
+          "no_effect": 371,
+          "protected_recall": 0.9479553903345725,
+          "rows": 1696,
+          "unresolved": 1129,
+          "wrong_decisions": 48
+        },
+        "folds": [
+          {
+            "confirmed_effect": 30,
+            "decision_accuracy": 0.9142857142857143,
+            "decisive_coverage": 0.328125,
+            "effect_precision": 0.8,
+            "fold": 0,
+            "missed_effects": 3,
+            "no_effect": 75,
+            "protected_recall": 0.9375,
+            "rows": 320,
+            "unresolved": 215,
+            "wrong_decisions": 9
+          },
+          {
+            "confirmed_effect": 52,
+            "decision_accuracy": 0.8737864077669902,
+            "decisive_coverage": 0.3576388888888889,
+            "effect_precision": 0.8076923076923077,
+            "fold": 1,
+            "missed_effects": 3,
+            "no_effect": 51,
+            "protected_recall": 0.9473684210526316,
+            "rows": 288,
+            "unresolved": 185,
+            "wrong_decisions": 13
+          },
+          {
+            "confirmed_effect": 30,
+            "decision_accuracy": 0.944954128440367,
+            "decisive_coverage": 0.3096590909090909,
+            "effect_precision": 0.8333333333333334,
+            "fold": 2,
+            "missed_effects": 1,
+            "no_effect": 79,
+            "protected_recall": 0.9811320754716981,
+            "rows": 352,
+            "unresolved": 243,
+            "wrong_decisions": 6
+          },
+          {
+            "confirmed_effect": 49,
+            "decision_accuracy": 0.9017857142857143,
+            "decisive_coverage": 0.30434782608695654,
+            "effect_precision": 0.8775510204081632,
+            "fold": 3,
+            "missed_effects": 5,
+            "no_effect": 63,
+            "protected_recall": 0.9264705882352942,
+            "rows": 368,
+            "unresolved": 256,
+            "wrong_decisions": 11
+          },
+          {
+            "confirmed_effect": 35,
+            "decision_accuracy": 0.9347826086956522,
+            "decisive_coverage": 0.375,
+            "effect_precision": 0.8,
+            "fold": 4,
+            "missed_effects": 2,
+            "no_effect": 103,
+            "protected_recall": 0.9534883720930233,
+            "rows": 368,
+            "unresolved": 230,
+            "wrong_decisions": 9
+          }
+        ],
+        "margins": {
+          "0": 0.035,
+          "1": 0.034,
+          "2": 0.033,
+          "3": 0.035,
+          "4": 0.034
+        }
+      },
+      "selected_residual": {
+        "aggregate": {
+          "confirmed_effect": 200,
+          "decision_accuracy": 0.9101338432122371,
+          "decisive_coverage": 0.30837264150943394,
+          "effect_precision": 0.825,
+          "missed_effects": 12,
+          "no_effect": 323,
+          "protected_recall": 0.9553903345724907,
+          "rows": 1696,
+          "unresolved": 1173,
+          "wrong_decisions": 47
+        },
+        "folds": [
+          {
+            "confirmed_effect": 34,
+            "decision_accuracy": 0.9078947368421053,
+            "decisive_coverage": 0.2375,
+            "effect_precision": 0.8235294117647058,
+            "fold": 0,
+            "missed_effects": 1,
+            "no_effect": 42,
+            "protected_recall": 0.9791666666666666,
+            "rows": 320,
+            "unresolved": 244,
+            "wrong_decisions": 7
+          },
+          {
+            "confirmed_effect": 45,
+            "decision_accuracy": 0.8981481481481481,
+            "decisive_coverage": 0.375,
+            "effect_precision": 0.8222222222222222,
+            "fold": 1,
+            "missed_effects": 3,
+            "no_effect": 63,
+            "protected_recall": 0.9473684210526316,
+            "rows": 288,
+            "unresolved": 180,
+            "wrong_decisions": 11
+          },
+          {
+            "confirmed_effect": 37,
+            "decision_accuracy": 0.9096045197740112,
+            "decisive_coverage": 0.5028409090909091,
+            "effect_precision": 0.7837837837837838,
+            "fold": 2,
+            "missed_effects": 8,
+            "no_effect": 140,
+            "protected_recall": 0.8490566037735849,
+            "rows": 352,
+            "unresolved": 175,
+            "wrong_decisions": 16
+          },
+          {
+            "confirmed_effect": 53,
+            "decision_accuracy": 0.9120879120879121,
+            "decisive_coverage": 0.24728260869565216,
+            "effect_precision": 0.8490566037735849,
+            "fold": 3,
+            "missed_effects": 0,
+            "no_effect": 38,
+            "protected_recall": 1.0,
+            "rows": 368,
+            "unresolved": 277,
+            "wrong_decisions": 8
+          },
+          {
+            "confirmed_effect": 31,
+            "decision_accuracy": 0.9295774647887324,
+            "decisive_coverage": 0.19293478260869565,
+            "effect_precision": 0.8387096774193549,
+            "fold": 4,
+            "missed_effects": 0,
+            "no_effect": 40,
+            "protected_recall": 1.0,
+            "rows": 368,
+            "unresolved": 297,
+            "wrong_decisions": 5
+          }
+        ],
+        "margins": {
+          "0": 0.016,
+          "1": 0.029,
+          "2": 0.056,
+          "3": 0.016,
+          "4": 0.016
+        }
+      }
+    }
+  },
+  "early_stopping": "disabled",
+  "evidence_class": "exploratory nested-development; not independent confirmation",
+  "maximin_design_1_4_7": {
+    "agreement": {
+      "aggregate": {
+        "confirmed_effect": 150,
+        "decision_accuracy": 0.9249448123620309,
+        "decisive_coverage": 0.2670990566037736,
+        "effect_precision": 0.8133333333333334,
+        "missed_effects": 6,
+        "no_effect": 303,
+        "protected_recall": 0.9769230769230769,
+        "rows": 1696,
+        "unresolved": 1243,
+        "wrong_decisions": 34
+      },
+      "folds": [
+        {
+          "confirmed_effect": 22,
+          "decision_accuracy": 0.9072164948453608,
+          "decisive_coverage": 0.303125,
+          "effect_precision": 0.7272727272727273,
+          "fold": 0,
+          "missed_effects": 3,
+          "no_effect": 75,
+          "protected_recall": 0.9285714285714286,
+          "rows": 320,
+          "unresolved": 223,
+          "wrong_decisions": 9
+        },
+        {
+          "confirmed_effect": 32,
+          "decision_accuracy": 0.9850746268656716,
+          "decisive_coverage": 0.2326388888888889,
+          "effect_precision": 0.96875,
+          "fold": 1,
+          "missed_effects": 0,
+          "no_effect": 35,
+          "protected_recall": 1.0,
+          "rows": 288,
+          "unresolved": 221,
+          "wrong_decisions": 1
+        },
+        {
+          "confirmed_effect": 25,
+          "decision_accuracy": 0.9176470588235294,
+          "decisive_coverage": 0.24147727272727273,
+          "effect_precision": 0.76,
+          "fold": 2,
+          "missed_effects": 1,
+          "no_effect": 60,
+          "protected_recall": 0.9782608695652174,
+          "rows": 352,
+          "unresolved": 267,
+          "wrong_decisions": 7
+        },
+        {
+          "confirmed_effect": 46,
+          "decision_accuracy": 0.8764044943820225,
+          "decisive_coverage": 0.2418478260869565,
+          "effect_precision": 0.7608695652173914,
+          "fold": 3,
+          "missed_effects": 0,
+          "no_effect": 43,
+          "protected_recall": 1.0,
+          "rows": 368,
+          "unresolved": 279,
+          "wrong_decisions": 11
+        },
+        {
+          "confirmed_effect": 25,
+          "decision_accuracy": 0.9478260869565217,
+          "decisive_coverage": 0.3125,
+          "effect_precision": 0.84,
+          "fold": 4,
+          "missed_effects": 2,
+          "no_effect": 90,
+          "protected_recall": 0.9523809523809523,
+          "rows": 368,
+          "unresolved": 253,
+          "wrong_decisions": 6
+        }
+      ],
+      "margins": {
+        "0": 0.051000000000000004,
+        "1": 0.037,
+        "2": 0.037,
+        "3": 0.037,
+        "4": 0.051000000000000004
+      }
+    },
+    "gates": {
+      "aggregate": {
+        "confirmed_effect": 158,
+        "decision_accuracy": 0.903485254691689,
+        "decisive_coverage": 0.21992924528301888,
+        "effect_precision": 0.8164556962025317,
+        "missed_effects": 7,
+        "no_effect": 215,
+        "protected_recall": 0.9730769230769231,
+        "rows": 1696,
+        "unresolved": 1323,
+        "wrong_decisions": 36
+      },
+      "folds": [
+        {
+          "confirmed_effect": 25,
+          "decision_accuracy": 0.8620689655172413,
+          "decisive_coverage": 0.18125,
+          "effect_precision": 0.76,
+          "fold": 0,
+          "missed_effects": 2,
+          "no_effect": 33,
+          "protected_recall": 0.9523809523809523,
+          "rows": 320,
+          "unresolved": 262,
+          "wrong_decisions": 8
+        },
+        {
+          "confirmed_effect": 36,
+          "decision_accuracy": 0.9545454545454546,
+          "decisive_coverage": 0.1527777777777778,
+          "effect_precision": 0.9444444444444444,
+          "fold": 1,
+          "missed_effects": 0,
+          "no_effect": 8,
+          "protected_recall": 1.0,
+          "rows": 288,
+          "unresolved": 244,
+          "wrong_decisions": 2
+        },
+        {
+          "confirmed_effect": 25,
+          "decision_accuracy": 0.9207920792079208,
+          "decisive_coverage": 0.2869318181818182,
+          "effect_precision": 0.76,
+          "fold": 2,
+          "missed_effects": 2,
+          "no_effect": 76,
+          "protected_recall": 0.9565217391304348,
+          "rows": 352,
+          "unresolved": 251,
+          "wrong_decisions": 8
+        },
+        {
+          "confirmed_effect": 46,
+          "decision_accuracy": 0.8,
+          "decisive_coverage": 0.14945652173913043,
+          "effect_precision": 0.7608695652173914,
+          "fold": 3,
+          "missed_effects": 0,
+          "no_effect": 9,
+          "protected_recall": 1.0,
+          "rows": 368,
+          "unresolved": 313,
+          "wrong_decisions": 11
+        },
+        {
+          "confirmed_effect": 26,
+          "decision_accuracy": 0.9391304347826087,
+          "decisive_coverage": 0.3125,
+          "effect_precision": 0.8461538461538461,
+          "fold": 4,
+          "missed_effects": 3,
+          "no_effect": 89,
+          "protected_recall": 0.9285714285714286,
+          "rows": 368,
+          "unresolved": 253,
+          "wrong_decisions": 7
+        }
+      ],
+      "margins": {
+        "0": 0.014,
+        "1": 0.006,
+        "2": 0.025,
+        "3": 0.006,
+        "4": 0.037
+      }
+    },
+    "interpolation": {
+      "aggregate": {
+        "confirmed_effect": 273,
+        "decision_accuracy": 0.8753280839895013,
+        "decisive_coverage": 0.4492924528301887,
+        "effect_precision": 0.673992673992674,
+        "missed_effects": 6,
+        "no_effect": 489,
+        "protected_recall": 0.9769230769230769,
+        "rows": 1696,
+        "unresolved": 934,
+        "wrong_decisions": 95
+      },
+      "folds": [
+        {
+          "confirmed_effect": 47,
+          "decision_accuracy": 0.8829787234042553,
+          "decisive_coverage": 0.5875,
+          "effect_precision": 0.5957446808510638,
+          "fold": 0,
+          "missed_effects": 3,
+          "no_effect": 141,
+          "protected_recall": 0.9285714285714286,
+          "rows": 320,
+          "unresolved": 132,
+          "wrong_decisions": 22
+        },
+        {
+          "confirmed_effect": 63,
+          "decision_accuracy": 0.8813559322033898,
+          "decisive_coverage": 0.4097222222222222,
+          "effect_precision": 0.7777777777777778,
+          "fold": 1,
+          "missed_effects": 0,
+          "no_effect": 55,
+          "protected_recall": 1.0,
+          "rows": 288,
+          "unresolved": 170,
+          "wrong_decisions": 14
+        },
+        {
+          "confirmed_effect": 47,
+          "decision_accuracy": 0.8883248730964467,
+          "decisive_coverage": 0.5596590909090909,
+          "effect_precision": 0.574468085106383,
+          "fold": 2,
+          "missed_effects": 2,
+          "no_effect": 150,
+          "protected_recall": 0.9565217391304348,
+          "rows": 352,
+          "unresolved": 155,
+          "wrong_decisions": 22
+        },
+        {
+          "confirmed_effect": 71,
+          "decision_accuracy": 0.8346456692913385,
+          "decisive_coverage": 0.3451086956521739,
+          "effect_precision": 0.704225352112676,
+          "fold": 3,
+          "missed_effects": 0,
+          "no_effect": 56,
+          "protected_recall": 1.0,
+          "rows": 368,
+          "unresolved": 241,
+          "wrong_decisions": 21
+        },
+        {
+          "confirmed_effect": 45,
+          "decision_accuracy": 0.8787878787878788,
+          "decisive_coverage": 0.358695652173913,
+          "effect_precision": 0.6666666666666666,
+          "fold": 4,
+          "missed_effects": 1,
+          "no_effect": 87,
+          "protected_recall": 0.9761904761904762,
+          "rows": 368,
+          "unresolved": 236,
+          "wrong_decisions": 16
+        }
+      ],
+      "margins": {
+        "0": 0.10300000000000001,
+        "1": 0.048,
+        "2": 0.08700000000000001,
+        "3": 0.048,
+        "4": 0.059000000000000004
+      }
+    },
+    "selected_residual": {
+      "aggregate": {
+        "confirmed_effect": 202,
+        "decision_accuracy": 0.8671023965141612,
+        "decisive_coverage": 0.2706367924528302,
+        "effect_precision": 0.7425742574257426,
+        "missed_effects": 9,
+        "no_effect": 257,
+        "protected_recall": 0.9653846153846154,
+        "rows": 1696,
+        "unresolved": 1237,
+        "wrong_decisions": 61
+      },
+      "folds": [
+        {
+          "confirmed_effect": 33,
+          "decision_accuracy": 0.8351648351648352,
+          "decisive_coverage": 0.284375,
+          "effect_precision": 0.6666666666666666,
+          "fold": 0,
+          "missed_effects": 4,
+          "no_effect": 58,
+          "protected_recall": 0.9047619047619048,
+          "rows": 320,
+          "unresolved": 229,
+          "wrong_decisions": 15
+        },
+        {
+          "confirmed_effect": 39,
+          "decision_accuracy": 0.9558823529411765,
+          "decisive_coverage": 0.2361111111111111,
+          "effect_precision": 0.9230769230769231,
+          "fold": 1,
+          "missed_effects": 0,
+          "no_effect": 29,
+          "protected_recall": 1.0,
+          "rows": 288,
+          "unresolved": 220,
+          "wrong_decisions": 3
+        },
+        {
+          "confirmed_effect": 31,
+          "decision_accuracy": 0.8787878787878788,
+          "decisive_coverage": 0.28125,
+          "effect_precision": 0.7419354838709677,
+          "fold": 2,
+          "missed_effects": 4,
+          "no_effect": 68,
+          "protected_recall": 0.9130434782608696,
+          "rows": 352,
+          "unresolved": 253,
+          "wrong_decisions": 12
+        },
+        {
+          "confirmed_effect": 61,
+          "decision_accuracy": 0.8173076923076923,
+          "decisive_coverage": 0.2826086956521739,
+          "effect_precision": 0.7049180327868853,
+          "fold": 3,
+          "missed_effects": 1,
+          "no_effect": 43,
+          "protected_recall": 0.9850746268656716,
+          "rows": 368,
+          "unresolved": 264,
+          "wrong_decisions": 19
+        },
+        {
+          "confirmed_effect": 38,
+          "decision_accuracy": 0.8762886597938144,
+          "decisive_coverage": 0.26358695652173914,
+          "effect_precision": 0.6842105263157895,
+          "fold": 4,
+          "missed_effects": 0,
+          "no_effect": 59,
+          "protected_recall": 1.0,
+          "rows": 368,
+          "unresolved": 271,
+          "wrong_decisions": 12
+        }
+      ],
+      "margins": {
+        "0": 0.027,
+        "1": 0.022,
+        "2": 0.022,
+        "3": 0.022,
+        "4": 0.022
+      }
+    }
+  },
+  "measurement_budget": "16 of 32 dose-time response cells per scenario",
+  "source_shift": {
+    "agreement": {
+      "legacy_epa": {
+        "decision_accuracy": 0.9087503344929088,
+        "decisive_coverage": 0.28599489795918365,
+        "effect_precision": 0.704512893982808,
+        "groups": 66,
+        "protected_recall": 0.9625,
+        "wrong_decisions": 1023
+      },
+      "phase1_external": {
+        "decision_accuracy": 0.9360026255333115,
+        "decisive_coverage": 0.302281746031746,
+        "effect_precision": 0.8907630522088353,
+        "groups": 33,
+        "protected_recall": 0.9759183673469388,
+        "wrong_decisions": 390
+      }
+    },
+    "gates": {
+      "legacy_epa": {
+        "decision_accuracy": 0.8895138947191672,
+        "decisive_coverage": 0.30385204081632655,
+        "effect_precision": 0.6631064998474214,
+        "groups": 66,
+        "protected_recall": 0.9598484848484848,
+        "wrong_decisions": 1316
+      },
+      "phase1_external": {
+        "decision_accuracy": 0.9194641207268247,
+        "decisive_coverage": 0.3221230158730159,
+        "effect_precision": 0.8613825551936302,
+        "groups": 33,
+        "protected_recall": 0.9714285714285714,
+        "wrong_decisions": 523
+      }
+    },
+    "interpolation": {
+      "legacy_epa": {
+        "decision_accuracy": 0.8648552969289318,
+        "decisive_coverage": 0.28823979591836735,
+        "effect_precision": 0.6505464480874317,
+        "groups": 66,
+        "protected_recall": 0.953030303030303,
+        "wrong_decisions": 1527
+      },
+      "phase1_external": {
+        "decision_accuracy": 0.824402657995193,
+        "decisive_coverage": 0.35084325396825394,
+        "effect_precision": 0.7176984330850245,
+        "groups": 33,
+        "protected_recall": 0.9708163265306122,
+        "wrong_decisions": 1242
+      }
+    },
+    "selected_residual": {
+      "legacy_epa": {
+        "decision_accuracy": 0.8427844762622456,
+        "decisive_coverage": 0.2708163265306123,
+        "effect_precision": 0.6305555555555555,
+        "groups": 66,
+        "protected_recall": 0.9609848484848484,
+        "wrong_decisions": 1669
+      },
+      "phase1_external": {
+        "decision_accuracy": 0.8752354048964218,
+        "decisive_coverage": 0.31607142857142856,
+        "effect_precision": 0.8095659875996457,
+        "groups": 33,
+        "protected_recall": 0.9693877551020408,
+        "wrong_decisions": 795
+      }
+    }
+  }
+}

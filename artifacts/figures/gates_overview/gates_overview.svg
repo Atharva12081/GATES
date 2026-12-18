@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="82mm" viewBox="0 0 1800 820" role="img" aria-labelledby="title desc">
+  <title id="title">Overview of the GATES sequential decision framework</title>
+  <desc id="desc">Five-stage scientific figure showing partial longitudinal trajectories, endpoint prediction, group calibration and refusal, the GATES stop-continue-abstain decision, and the measured risk-savings operating point.</desc>
+
+  <defs>
+    <marker id="arrow-navy" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#243746"/>
+    </marker>
+    <marker id="arrow-amber" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1 L11,6 L1,11 Z" fill="#B7791F"/>
+    </marker>
+    <style>
+      .text { font-family: Arial, Helvetica, sans-serif; fill: #243746; }
+      .stage { font-size: 31px; font-weight: 700; letter-spacing: 0.4px; }
+      .label { font-size: 30px; }
+      .small { font-size: 30px; fill: #53636F; }
+      .strong { font-size: 34px; font-weight: 700; }
+      .hairline { fill: none; stroke: #AAB4BC; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .pipeline { fill: none; stroke: #243746; stroke-width: 3; stroke-linecap: round; marker-end: url(#arrow-navy); }
+    </style>
+  </defs>
+
+  <g id="background">
+    <rect width="1800" height="820" fill="#FFFFFF"/>
+  </g>
+
+  <g id="labels" class="text">
+    <text class="stage" x="60" y="62">1  Longitudinal experiment</text>
+    <text class="stage" x="455" y="62">2  Prefix prediction</text>
+    <text class="stage" x="760" y="62">3  Trust + calibration</text>
+    <text class="stage" x="1150" y="62">4  Sequential decision</text>
+    <text class="stage" x="1480" y="62">5  Risk–savings outcome</text>
+  </g>
+
+  <g id="dataset" class="text">
+    <text class="small" x="60" y="108">measurements available up to time t</text>
+
+    <path d="M78 160 H62 V338 H78" class="hairline"/>
+
+    <g id="trajectory-1">
+      <path d="M92 205 C130 183 165 215 205 190 C250 160 305 170 365 132" fill="none" stroke="#4C78A8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M365 132 C392 118 420 110 438 99" fill="none" stroke="#B8C2CA" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>
+    </g>
+    <g id="trajectory-2">
+      <path d="M92 245 C135 255 170 225 210 243 C255 263 305 230 365 238" fill="none" stroke="#4C78A8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M365 238 C395 230 420 248 438 226" fill="none" stroke="#B8C2CA" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>
+    </g>
+    <g id="trajectory-3">
+      <path d="M92 286 C135 268 174 304 215 276 C258 247 310 276 365 257" fill="none" stroke="#4C78A8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M365 257 C393 246 417 222 438 205" fill="none" stroke="#B8C2CA" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>
+    </g>
+    <g id="trajectory-4">
+      <path d="M92 325 C140 310 176 330 220 312 C264 293 315 309 365 291" fill="none" stroke="#4C78A8" stroke-width="5" stroke-linecap="round"/>
+      <path d="M365 291 C396 279 418 294 438 278" fill="none" stroke="#B8C2CA" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round"/>
+    </g>
+
+    <line x1="92" y1="375" x2="438" y2="375" stroke="#AAB4BC" stroke-width="2.5"/>
+    <line x1="92" y1="366" x2="92" y2="384" stroke="#243746" stroke-width="2.5"/>
+    <line x1="365" y1="362" x2="365" y2="388" stroke="#4C78A8" stroke-width="4"/>
+    <line x1="438" y1="366" x2="438" y2="384" stroke="#243746" stroke-width="2.5"/>
+    <text class="label" x="82" y="419">0 h</text>
+    <text class="label" x="414" y="419">72 h</text>
+    <text class="strong" x="60" y="474">988 medaka organoids · 11 experiments</text>
+  </g>
+
+  <g id="prediction" class="text">
+    <path d="M390 260 H448" class="pipeline"/>
+    <text class="label" x="463" y="181">X(1:t)</text>
+    <rect x="455" y="205" width="255" height="145" rx="10" fill="#F5F8FA" stroke="#4C78A8" stroke-width="3"/>
+    <text class="strong" x="582.5" y="260" text-anchor="middle">Endpoint</text>
+    <text class="strong" x="582.5" y="303" text-anchor="middle">predictor</text>
+    <path d="M710 276 H757" class="pipeline"/>
+
+    <text class="label" x="470" y="400">P(RPE)</text>
+    <line x1="585" y1="392" x2="690" y2="392" stroke="#CCD4DA" stroke-width="12" stroke-linecap="round"/>
+    <line x1="585" y1="392" x2="652" y2="392" stroke="#4C78A8" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="652" cy="392" r="11" fill="#4C78A8"/>
+  </g>
+
+  <g id="calibration" class="text">
+    <g id="calibrated-confidence">
+      <rect x="760" y="145" width="330" height="105" rx="8" fill="#FFFFFF" stroke="#5B8F71" stroke-width="3"/>
+      <circle cx="790" cy="181" r="10" fill="#5B8F71"/>
+      <text class="strong" x="815" y="191">Group-calibrated</text>
+      <text class="label" x="815" y="229">confidence</text>
+    </g>
+    <g id="refusal-check">
+      <rect x="760" y="290" width="330" height="105" rx="8" fill="#FFFFFF" stroke="#B65353" stroke-width="3"/>
+      <circle cx="790" cy="326" r="10" fill="#B65353"/>
+      <text class="strong" x="815" y="336">Familiarity /</text>
+      <text class="label" x="815" y="374">refusal check</text>
+    </g>
+    <path d="M1090 198 H1115 V270 H1142" fill="none" stroke="#5B8F71" stroke-width="3" marker-end="url(#arrow-navy)"/>
+    <path d="M1090 343 H1115 V290 H1142" fill="none" stroke="#B65353" stroke-width="3" marker-end="url(#arrow-navy)"/>
+    <text class="small" x="760" y="444">calibrated on independent experiments</text>
+
+    <g id="group-split">
+      <path d="M660 500 H1115" class="hairline"/>
+      <rect x="660" y="486" width="150" height="28" fill="#243746"/>
+      <rect x="825" y="486" width="190" height="28" fill="#5B8F71"/>
+      <line x1="1034" y1="466" x2="1034" y2="584" stroke="#B65353" stroke-width="3" stroke-dasharray="8 8"/>
+      <rect x="1055" y="486" width="110" height="28" fill="#FFFFFF" stroke="#B65353" stroke-width="3"/>
+
+      <text class="strong" x="735" y="554" text-anchor="middle">TRAIN</text>
+      <text class="label" x="735" y="590" text-anchor="middle">8 experiments</text>
+      <text class="strong" x="920" y="554" text-anchor="middle">CALIBRATION</text>
+      <text class="label" x="920" y="590" text-anchor="middle">2 experiments</text>
+      <text class="strong" x="1110" y="554" text-anchor="middle" fill="#B65353">TEST</text>
+      <text class="label" x="1110" y="590" text-anchor="middle">1 held-out experiment</text>
+      <text class="strong" x="912" y="645" text-anchor="middle">experiment-disjoint evaluation</text>
+    </g>
+  </g>
+
+  <g id="decision" class="text">
+    <rect x="1145" y="185" width="285" height="170" rx="12" fill="#243746"/>
+    <text x="1287.5" y="245" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" letter-spacing="2" fill="#FFFFFF">GATES</text>
+    <text x="1287.5" y="295" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">Do we know enough</text>
+    <text x="1287.5" y="331" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#FFFFFF">to stop measuring?</text>
+
+    <path d="M1287 355 V398 M1287 398 H1180 V427 M1287 398 V427 M1287 398 H1395 V427" fill="none" stroke="#243746" stroke-width="3" stroke-linejoin="round"/>
+
+    <g id="stop-branch">
+      <rect x="1090" y="427" width="180" height="132" rx="8" fill="#FFFFFF" stroke="#5B8F71" stroke-width="4"/>
+      <text x="1180" y="478" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#3F7D5A">STOP</text>
+      <text class="label" x="1180" y="526" text-anchor="middle">endpoint call</text>
+    </g>
+    <g id="continue-branch">
+      <rect x="1282" y="427" width="225" height="132" rx="8" fill="#FFFFFF" stroke="#B7791F" stroke-width="4"/>
+      <text x="1394.5" y="478" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#B7791F">CONTINUE</text>
+      <text class="label" x="1394.5" y="516" text-anchor="middle">observe next</text>
+      <text class="label" x="1394.5" y="550" text-anchor="middle">time point</text>
+    </g>
+    <g id="abstain-branch">
+      <rect x="1305" y="595" width="265" height="118" rx="8" fill="#FFFFFF" stroke="#B65353" stroke-width="4"/>
+      <text x="1437.5" y="646" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#B65353">ABSTAIN</text>
+      <text class="label" x="1437.5" y="688" text-anchor="middle">disable early automation</text>
+    </g>
+    <path d="M1395 559 V580 H1438 V595" fill="none" stroke="#B65353" stroke-width="3" marker-end="url(#arrow-navy)"/>
+
+    <path id="continue-loop" d="M1345 559 C1345 746 960 750 630 750 C370 750 215 686 215 505" fill="none" stroke="#B7791F" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow-amber)"/>
+  </g>
+
+  <g id="outcome" class="text">
+    <g id="risk-savings-plot">
+      <line x1="1510" y1="430" x2="1745" y2="430" stroke="#243746" stroke-width="3"/>
+      <line x1="1510" y1="430" x2="1510" y2="170" stroke="#243746" stroke-width="3"/>
+      <text class="label" x="1628" y="474" text-anchor="middle">observation savings</text>
+      <text class="label" x="1475" y="306" text-anchor="middle" transform="rotate(-90 1475 306)">EESR</text>
+
+      <path d="M1536 410 C1543 402 1548 394 1555 388 C1574 372 1584 344 1597 333 C1612 320 1627 317 1640 309 C1653 299 1660 283 1672 267 C1690 244 1714 215 1730 202" fill="none" stroke="#4C78A8" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="1536" cy="410" r="5" fill="#4C78A8"/>
+      <circle cx="1597" cy="333" r="5" fill="#4C78A8"/>
+      <circle cx="1640" cy="309" r="5" fill="#4C78A8"/>
+      <circle cx="1672" cy="267" r="5" fill="#4C78A8"/>
+      <circle cx="1730" cy="202" r="5" fill="#4C78A8"/>
+
+      <circle cx="1555" cy="388" r="13" fill="#FFFFFF" stroke="#5B8F71" stroke-width="6"/>
+      <path d="M1567 380 L1610 343" fill="none" stroke="#5B8F71" stroke-width="3"/>
+      <text class="strong" x="1620" y="330" fill="#3F7D5A">GATES</text>
+      <text class="label" x="1620" y="367">5.69% EESR</text>
+    </g>
+
+    <text class="strong" x="1480" y="528">44.43% coverage</text>
+    <text class="strong" x="1480" y="570">12.26% estimated observation savings</text>
+
+    <line x1="1480" y1="606" x2="1765" y2="606" stroke="#D7DDE2" stroke-width="2.5"/>
+    <text class="strong" x="1480" y="649">Refusal</text>
+    <text class="label" x="1480" y="688">8.60% → 5.69% EESR</text>
+    <text class="label" x="1480" y="726">for 1.39 pp less savings</text>
+  </g>
+
+  <g id="failure_annotation" class="text">
+    <line x1="1480" y1="765" x2="1765" y2="765" stroke="#B65353" stroke-width="3"/>
+    <text class="strong" x="1480" y="805" fill="#B65353">Held-out failure: E007 = 30.61% EESR</text>
+    <text class="label" x="930" y="805" fill="#7A5555">experiment heterogeneity remains</text>
+  </g>
+</svg>

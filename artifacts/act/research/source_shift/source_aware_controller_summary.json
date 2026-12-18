@@ -1,0 +1,171 @@
+{
+  "baseline": {
+    "calibration_mode": "recall",
+    "confirmed_effects": 183,
+    "decisive_coverage": 0.28714622641509435,
+    "decisive_specificity": 0.904320987654321,
+    "effect_call_recall": 0.5650557620817844,
+    "effect_precision": 0.8306010928961749,
+    "missed_effects": 11,
+    "no_effect_decisions": 304,
+    "protected_recall": 0.9591078066914498,
+    "rows": 1696,
+    "selective_risk": 0.08624229979466119,
+    "unresolved": 1209,
+    "wrong_decisions": 42
+  },
+  "baseline_worst_source": {
+    "protected_recall": 0.9507042253521126,
+    "selective_risk": 0.08841463414634146
+  },
+  "bootstrap_comparisons": {
+    "agreement_global_minus_gates_global": {
+      "groups": 99,
+      "precision": {
+        "ci95": [
+          0.008712545315889886,
+          0.08419077023373674
+        ],
+        "difference": 0.04305254343190273
+      },
+      "replicates": 10000,
+      "seed": 20261029,
+      "selective_risk": {
+        "ci95": [
+          -0.04752159591314013,
+          -0.006954709774548736
+        ],
+        "difference": -0.02641256396393702
+      },
+      "wrong_decisions": {
+        "ci95": [
+          -21.0,
+          0.0
+        ],
+        "difference": -10.137
+      }
+    },
+    "agreement_source_calibrated_minus_agreement_global": {
+      "groups": 99,
+      "precision": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "difference": 0.0
+      },
+      "replicates": 10000,
+      "seed": 20261029,
+      "selective_risk": {
+        "ci95": [
+          -0.011260330729978271,
+          0.003080573022488155
+        ],
+        "difference": -0.003968472785340167
+      },
+      "wrong_decisions": {
+        "ci95": [
+          -4.0,
+          4.0
+        ],
+        "difference": 0.0235
+      }
+    },
+    "agreement_source_calibrated_minus_gates_global": {
+      "groups": 99,
+      "precision": {
+        "ci95": [
+          0.008712545315889886,
+          0.08419077023373674
+        ],
+        "difference": 0.04305254343190273
+      },
+      "replicates": 10000,
+      "seed": 20261029,
+      "selective_risk": {
+        "ci95": [
+          -0.05097901041042856,
+          -0.012331237567063245
+        ],
+        "difference": -0.03038103674927719
+      },
+      "wrong_decisions": {
+        "ci95": [
+          -20.0,
+          -1.0
+        ],
+        "difference": -10.1135
+      }
+    },
+    "source_aware_controller_minus_gates_global": {
+      "groups": 99,
+      "precision": {
+        "ci95": [
+          -0.009683593118306577,
+          0.026855284391821242
+        ],
+        "difference": 0.0038841032508686573
+      },
+      "replicates": 10000,
+      "seed": 20261029,
+      "selective_risk": {
+        "ci95": [
+          -0.027833169237694612,
+          -0.003925478524140286
+        ],
+        "difference": -0.014889945711110074
+      },
+      "wrong_decisions": {
+        "ci95": [
+          -7.0,
+          4.0
+        ],
+        "difference": -1.0719
+      }
+    }
+  },
+  "budget": "16 of 32 response cells",
+  "candidate": {
+    "calibration_mode": "recall",
+    "confirmed_effects": 175,
+    "decisive_coverage": 0.33785377358490565,
+    "decisive_specificity": 0.9301204819277108,
+    "effect_call_recall": 0.5427509293680297,
+    "effect_precision": 0.8342857142857143,
+    "missed_effects": 12,
+    "no_effect_decisions": 398,
+    "protected_recall": 0.9553903345724907,
+    "rows": 1696,
+    "selective_risk": 0.07155322862129145,
+    "unresolved": 1123,
+    "wrong_decisions": 41
+  },
+  "candidate_worst_source": {
+    "protected_recall": 0.9507042253521126,
+    "selective_risk": 0.07179487179487179
+  },
+  "canonical_integration": "not authorized without independent confirmation",
+  "early_stopping": "disabled",
+  "evidence_class": "nested development; not independent confirmation",
+  "groups": 99,
+  "incremental_controller_judgment": "NO-GO: source-aware activation is inferior to always-on agreement on precision, selective risk, and wrong decisions in the locked comparison",
+  "primary_gate": "GO",
+  "rows_per_policy": 1696,
+  "schema": "gates-act-source-aware-controller-v1",
+  "strongest_observed_metrics": {
+    "calibration_mode": "recall",
+    "confirmed_effects": 166,
+    "decisive_coverage": 0.33608490566037735,
+    "decisive_specificity": 0.9492753623188406,
+    "effect_call_recall": 0.5390334572490706,
+    "effect_precision": 0.8734939759036144,
+    "missed_effects": 11,
+    "no_effect_decisions": 404,
+    "protected_recall": 0.9591078066914498,
+    "rows": 1696,
+    "selective_risk": 0.056140350877192984,
+    "unresolved": 1126,
+    "wrong_decisions": 32
+  },
+  "strongest_observed_policy": "agreement_source_calibrated"
+}

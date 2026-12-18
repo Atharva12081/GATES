@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "1696_rows_per_policy_and_calibration_mode": true,
+    "aggregate_metrics_recomputed_exactly": true,
+    "calibration_excludes_held_out_outer_fold": true,
+    "canonical_integration_remains_disabled": true,
+    "decision_rows_match_locked_prediction_input": true,
+    "early_stopping_remains_disabled": true,
+    "effect_and_no_effect_calls_never_overlap": true,
+    "identical_held_out_rows_for_every_policy": true,
+    "source_metrics_recomputed_exactly": true,
+    "strongest_policy_summary_matches_table": true
+  },
+  "evidence_class": "nested development; not independent confirmation",
+  "groups": 99,
+  "rows_per_policy": 1696,
+  "schema": "gates-act-source-aware-controller-audit-v1",
+  "status": "PASS"
+}

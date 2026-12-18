@@ -1,0 +1,143 @@
+{
+  "checks": {
+    "five_named_mea_endpoints": true,
+    "official_file_hash_matches": true,
+    "plate_or_well_identifiers_present": false,
+    "same_compounds_in_both_species": true,
+    "seven_concentrations_per_unit": true,
+    "stable_cross_concentration_replicate_identity": false,
+    "treatment_rows_have_five_or_six_values": false,
+    "twelve_compounds_per_species": true
+  },
+  "compound_species_units": 24,
+  "eligibility": "REJECTED: the public workbook lacks plate/well identities and stable cross-concentration replicate identities, and its treatment replicate counts do not match the reported six-per-concentration design. Any numerical policy comparison is quarantined as preliminary descriptive analysis and is ineligible for independent confirmation.",
+  "extracted_rows": 823,
+  "schema": "gates-act-saavedra-acute-audit-v1",
+  "source": {
+    "dataset_doi": "10.23719/1518437",
+    "download_url": "https://pasteur.epa.gov/uploads/10.23719/1518437/MEA%20data_figures_normalized.xlsx",
+    "paper_doi": "10.1093/toxsci/kfab008",
+    "sha256": "b8eb6ede15a195ab59a81610623df7c836101a40c738431065be8e32ace30cfa"
+  },
+  "species_profiles": [
+    {
+      "columns": 97,
+      "compounds": [
+        "Salicylic Acid",
+        "Amoxicillin",
+        "Glyphosate",
+        "Tributyltin",
+        "Picrotoxin (PTX)",
+        "Lindane",
+        "Bicuculline (BIC)",
+        "Dieldrin",
+        "Permethrin",
+        "Deltamethrin",
+        "Cypermethrin",
+        "Esfenvalerate"
+      ],
+      "endpoint_headers": [
+        {
+          "column": 3,
+          "label": "wMFR"
+        },
+        {
+          "column": 22,
+          "label": "Burst duration"
+        },
+        {
+          "column": 42,
+          "label": "Burst Frequency"
+        },
+        {
+          "column": 61,
+          "label": "Network Burst Frequency"
+        },
+        {
+          "column": 80,
+          "label": "Synchrony Index"
+        }
+      ],
+      "rows": 108,
+      "sheet": "Figure4_rat",
+      "species": "rat",
+      "treatment_replicate_count_distribution": {
+        "2": 6,
+        "3": 36,
+        "4": 1,
+        "5": 7,
+        "6": 34
+      },
+      "unique_vehicle_vectors": 7,
+      "vehicle_replicates_per_reused_row": [
+        2,
+        3,
+        6,
+        10,
+        18
+      ]
+    },
+    {
+      "columns": 97,
+      "compounds": [
+        "Salicylic Acid",
+        "Amoxicillin",
+        "Glyphosate",
+        "Tributyltin",
+        "Picrotoxin (PTX)",
+        "Lindane",
+        "Bicuculline (BIC)",
+        "Dieldrin",
+        "Permethrin",
+        "Deltamethrin",
+        "Cypermethrin",
+        "Esfenvalerate"
+      ],
+      "endpoint_headers": [
+        {
+          "column": 3,
+          "label": "wMFR"
+        },
+        {
+          "column": 22,
+          "label": "Burst duration"
+        },
+        {
+          "column": 41,
+          "label": "Burst Frequency"
+        },
+        {
+          "column": 60,
+          "label": "Network Burst Frequency"
+        },
+        {
+          "column": 80,
+          "label": "Synchrony Index"
+        }
+      ],
+      "rows": 108,
+      "sheet": "Figure4_human",
+      "species": "human",
+      "treatment_replicate_count_distribution": {
+        "3": 1,
+        "4": 10,
+        "5": 21,
+        "6": 52
+      },
+      "unique_vehicle_vectors": 6,
+      "vehicle_replicates_per_reused_row": [
+        6,
+        12,
+        18
+      ]
+    }
+  ],
+  "status": "FAIL",
+  "structure": {
+    "assay_type": "acute baseline-normalized concentration response",
+    "longitudinal_dose_time_eligible": false,
+    "plate_or_well_identifiers_present": false,
+    "stable_cross_concentration_replicate_identity": false,
+    "vehicle_rows_are_reused_within_species": false
+  }
+}

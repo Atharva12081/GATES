@@ -1,0 +1,84 @@
+{
+  "biological_patterns": {
+    "delayed_active_groups": 10,
+    "fixed_high_dose_direct_missed_active_groups": 2,
+    "full_gates_missed_active_groups": 2,
+    "lower_dose_only_active_groups": 2,
+    "transient_active_groups": 20
+  },
+  "canonical_change": "NONE",
+  "early_stopping": "disabled",
+  "evidence_class": "descriptive development audit on previously examined groups",
+  "legal_identifiability_among_high_dose_negative_groups": {
+    "groups": 25,
+    "hidden_active_groups": 2,
+    "metrics": {
+      "observed_high_dose_score": {
+        "auroc": 0.4347826086956522,
+        "average_precision": 0.12681159420289856
+      },
+      "saved_oof_agreement_score": {
+        "auroc": 0.2173913043478261,
+        "average_precision": 0.0748663101604278
+      }
+    },
+    "warning": "Only two positives are present; scores are descriptive and no threshold was tuned."
+  },
+  "missed_active_groups": [
+    {
+      "compound_group": "thiacloprid",
+      "delayed": false,
+      "direct_high_dose_active": false,
+      "fold": 0,
+      "gates_called_active": false,
+      "hidden_agreement_score": 0.07257959862927615,
+      "lower_dose_only": true,
+      "observed_max_absolute_response": 0.2156611630239882,
+      "reference_active": true,
+      "run_id": "TC::Thiacloprid",
+      "source": "legacy_epa",
+      "transient": true
+    },
+    {
+      "compound_group": "piperonyl butoxide",
+      "delayed": true,
+      "direct_high_dose_active": false,
+      "fold": 2,
+      "gates_called_active": false,
+      "hidden_agreement_score": 0.05804392305400081,
+      "lower_dose_only": true,
+      "observed_max_absolute_response": 0.3633890842026244,
+      "reference_active": true,
+      "run_id": "TC::Piperonyl butoxide",
+      "source": "legacy_epa",
+      "transient": true
+    }
+  ],
+  "new_method_gate": {
+    "conditions": {
+      "at_least_five_percent_or_five_missed_active_groups": false,
+      "legal_identifiability_clears_prespecified_gate": false,
+      "opportunity_is_not_only_cell_mapping": true,
+      "oracle_adds_at_least_five_group_sensitivity_points": false
+    },
+    "decision": "STOP_ALGORITHMIC_SEARCH"
+  },
+  "oracle_upper_bound": {
+    "additional_discoverable_active_groups": 2,
+    "diagnostic_only": true,
+    "direct_cell_capture": 0.8762278978388998,
+    "direct_effect_cells": 446,
+    "fixed_high_dose_direct_run_group_sensitivity": 0.9759036144578314,
+    "gain_over_fixed_direct_capture_points": 0.08447937131630648,
+    "gain_over_full_fixed_gates_recall_points": 0.068762278978389,
+    "run_group_sensitivity": 1.0,
+    "run_group_sensitivity_opportunity_points": 0.024096385542168676
+  },
+  "population": {
+    "active_run_groups": 83,
+    "compound_groups": 99,
+    "reference_effect_cells": 509,
+    "run_groups": 106
+  },
+  "schema": "gates-act-scientific-opportunity-audit-v1"
+}

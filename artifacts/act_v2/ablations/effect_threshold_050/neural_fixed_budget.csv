@@ -1,0 +1,5 @@
+policy,round,selected_cells,instrument_well_recordings,mean_nrmse,mean_effect_recall,compound_effect_miss_rate
+fixed_ACT_path_through_DIV5,1,8,24,0.10084549526311794,0.619047619047619,0.35714285714285715
+fixed_ACT_path_through_DIV7,2,12,48,0.09543177265427691,0.7217687074829932,0.10714285714285714
+fixed_ACT_path_through_DIV9,3,16,72,0.09040155138656748,0.7359126984126982,0.03571428571428571
+fixed_ACT_path_through_DIV12,4,20,96,0.08016004449077645,0.8214285714285714,0.0

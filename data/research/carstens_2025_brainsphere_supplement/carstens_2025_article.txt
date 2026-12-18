@@ -1,0 +1,1084 @@
+Archives of Toxicology (2025) 99:2917–2935
+https://doi.org/10.1007/s00204-025-04043-x
+
+    IN VITRO SYSTEMS
+
+
+
+Application of a high‑density microelectrode array assay using
+a 3D human iPSC‑derived brain microphysiological system model
+for in vitro neurotoxicity screening of environmental compounds
+Kelly E. Carstens1 · Elena Gronskaya2 · David Jäckel2 · Jessica Bertoli3 · Kelvin Ramirez Cuevas3 · Julien Dorier4,5 ·
+Shan Wang3 · David Lopez‑Rodriguez3,6,7 · Timothy J. Shafer1 · Marie‑Gabrielle Zurich3,6 · David Pamies3,6,8
+
+Received: 19 November 2024 / Accepted: 27 March 2025 / Published online: 28 April 2025
+© The Author(s) 2025
+
+
+Abstract
+Unraveling the associations between human exposure to environmental chemicals and potential neurotoxicity presents
+significant challenges. Evaluation of neurotoxicity potential using animal testing is resource-intensive (financial, labor, and
+animal use) and faces uncertainties regarding biological relevance to human health outcomes. Therefore, there is a need
+to develop efficient and human-relevant in vitro new approach methodologies (NAMs) to screen and evaluate chemicals
+for neurotoxicity potential. Recording of neural network activity using microelectrode array (MEA) technology has been
+identified as a reliable and reproducible method for evaluating neurotoxicity. Much of this research has been performed in
+2D rodent-derived cell models. The ‘BrainSpheres MEA assay’ described in this study offers a promising functional human
+induced pluripotent stem cell (iPSC)-derived 3D brain model comprising neurons, astrocytes, and oligodendrocytes. We
+demonstrate consistent spontaneous neuronal firing and network bursting parameters from 7-week-old BrainSpheres using
+a high-density MEA technology. The performance of this model as a human-relevant NAM was evaluated by conducting a
+multi-concentration, 13 day exposure study with a set of ten chemicals. Neural activity metrics were assessed and compared
+to results from a 2D-MEA assay using rodent cells. Loperamide and domoic acid (two assay positive controls) demonstrated
+similar bioactivity profiles in the BrainSphere MEA assay to the 2D-MEA assay, while acetaminophen (assay negative
+control) was inactive in both assays. The 2D-MEA model demonstrated more potent bioactivity for 4/7 chemicals that were
+active in both assays. In the future, reducing replicate variability and testing a larger set of chemicals will likely improve the
+accuracy and reliability of the assay. These preliminary findings suggest that the BrainSphere assay could be used alongside
+the rat network formation assay (rNFA) as part of a tiered strategy, where hits in the rNFA are confirmed and further
+characterized in the BrainSphere model, helping move toward animal-free toxicological testing.
+
+Keywords Neurotoxicology · Neuronal electrical activity · Microelectrode array · MEA · High-density electrode array ·
+iPSC · MPS · 3D cultures · BrainSphere
+
+
+
+
+                                                                           5
+* David Pamies                                                                  Bioinformatics Competence Center, Ecole Polytechnique
+  David.pamies@unil.ch                                                          Fédérale de Lausanne, CH‑ 1015 Lausanne, Switzerland
+                                                                           6
+1                                                                               Swiss Centre for Applied Human Toxicology (SCAHT),
+     Center for Computational Toxicology and Exposure, USA
+                                                                                Basel, Switzerland
+     Environmental Protection Agency, Research Triangle Park,
+                                                                           7
+     North Carolina, NC 27707, USA                                              Institute of Earth Surface Dynamics, University of Lausanne,
+2                                                                               Canton de Vaud, Lausanne, Switzerland
+     MaxWell Biosystems AG, Zurich, Switzerland
+                                                                           8
+3                                                                               Stem Cells and Organoid Facility, University of Lausanne,
+     Department of Biomedical Sciences, University of Lausanne,
+                                                                                Rue du Bugnon 9, CH‑1005 Lausanne, Switzerland
+     Lausanne, Switzerland
+4
+     Bioinformatics Competence Center, University of Lausanne,
+     CH‑ 1015 Lausanne, Switzerland
+
+
+                                                                                                                               Vol.:(0123456789)
+2918                                                                                     Archives of Toxicology (2025) 99:2917–2935
+
+
+Abbreviations                                                    emphasized the growing necessity for New Approach
+DOE	Day of exposure                                             Methodologies (NAMs) to facilitate hazard identification
+DNT	Developmental neurotoxicity                                 and risk assessment for the vast number of compounds
+EFSA	European Food Safety Authority                             lacking toxicological data, marking a pivotal call for a
+EPA	Environmental Protection Agency                             paradigm shift in toxicology. Building on this initiative,
+FDA	Food and Drug Administration                                several regulatory frameworks have incorporated NAMs
+HD-MEA	High-density microelectrode array                        to reduce reliance on animal testing. For instance, the
+HTS	High-throughput screening                                   EU Cosmetics Directive (2013) implemented a complete
+iPSC	Induced pluripotent stem cell                              ban on animal testing for cosmetics and their ingredients,
+MEA	Microelectrode array                                        mandating the exclusive use of alternative methods (EU
+MFR	Mean firing rate                                            2013). Similarly, the U.S. FDA Modernization Act 2.0
+NAM	New approach methodologies                                  (2022) (Adashi et al. 2023), recently signed into law, enables
+NEM	Neural expansion medium                                     the FDA to accept NAMs as alternatives to animal testing
+NIEHS	National Institute of Environmental Health                for drug and biologics approval processes.
+           Sciences                                                 NAMs can include structure–activity relationship
+NDM	Neuronal differentiation medium                             modeling, high-throughput screening (HTS) assays,
+NPC	Neural progenitor cell                                      in vitro models providing human relevance, and methods
+NFA	Network formation assay                                     to extrapolate between in vitro and in vivo exposures.
+OECD	Organisation for Economic Cooperation and                  The concept of utilizing NAMs has garnered support and
+           Development                                           endorsement from various governmental institutions,
+rNFA	Rat network formation assay                                including the European Food Safety Authority (EFSA)
+ROI	Region of interest                                          (Cattaneo et al. 2023, 2022), Interagency Coordinating
+                                                                 Committee on the Validation of Alternative Methods
+                                                                 (ICCVAM) (ICCVAM 2024), Organization for Economic
+Introduction                                                     Cooperation and Development (OECD), U.S. Environmental
+                                                                 Protection Agency (EPA), National Institutes for
+Environmental exposure to chemicals has been                     Environmental Health Sciences (NIEHS), and Food and
+associated with many chronic, neurodevelopmental and             Drug Administration (FDA).
+neurodegenerative diseases (Sears and Genuis, 2012,                 Recently, the OECD issued the ‘Initial Recommendations
+Landrigan et al., 2016). Identifying links between human         on the Evaluation of Data from the Developmental
+exposure and chemical toxicity remains challenging due to        Neurotoxicity In Vitro Testing Battery’, founded upon
+limitations such as exposure uncertainties, study covariates,    NAMs principles (OECD 2023). To date, 17 in vitro
+and human variability. Considering the tremendous                NAMs have been developed to measure complex functional
+social and economic impacts of neurodevelopmental and            changes in bioactivity, which is critical for evaluating
+neurodegenerative diseases, the public and regulatory            neurotoxicity potential (Sachana et al. 2021; van Vliet et al.
+communities are concerned about potential chemical               2007). Moreover, perturbations of neuronal activity can
+impacts on nervous system health (Aschner et al. 2017;           occur prior to, or in the absence of, obvious biochemical
+Costa et al. 2008). Regulatory assessment of neurotoxicity       or morphological changes (Johnstone et al. 2010). Thus,
+hazards faces several challenges: (1) thousands of chemicals     efficient screening assays that detect functional changes
+lack toxicological hazard characterization, especially for       from complex neurobiological systems are needed. Neuronal
+neurotoxicity and developmental neurotoxicity (DNT)              cultures grown on microelectrode arrays (MEAs) were
+(Judson et al. 2009), (2) current test guidelines are            proposed as an in vitro neurotoxicity screening method over
+expensive, time-consuming, and recommend arduous and             a decade ago (Johnstone et al. 2010) and have demonstrated
+resource-intensive animal studies (Bal-Price et al. 2018), and   high reproducibility and reliability across multiple
+(3) in vivo studies present uncertainties such as variability,   laboratories (Novellino et al. 2011; Vassallo et al. 2017).
+reproducibility, and interspecies translation of findings        Since then, MEAs have been increasingly utilized for the
+(Matthews 2008; Paparella et al. 2020; Tsuji and Crofton         evaluation of both acute and developmental neurotoxicity
+2012).                                                           hazards (Gerber et al. 2021; Shafer et al. 2019).
+   Considering these limitations, the National Academy              Rodent and human neural networks grown on MEAs can
+of Sciences Report on “Toxicity testing in the twenty-           be used to screen compounds for neurotoxic effects mediated
+first century” outlined the need for efficient and more          by a variety of mechanisms (Gerber et al. 2021; McConnell
+human-relevant in vitro methods to screen chemicals for          et al. 2012; Shafer 2019). To date, the vast majority of this
+their potential to cause toxicity (NRC 2007). This report        work has been conducted in 2D cultures. In recent years,
+Archives of Toxicology (2025) 99:2917–2935                                                                                2919
+
+evidence has emerged to suggest that 3D neural models may        2015) incorporating on-chip signal amplification circuitry
+offer added value compared to 2D neural models, as the           provide low-noise readouts with electrodes arranged at
+latter cannot mimic the intricate tissue microenvironment        densities of ~ 500–3200 electrodes/mm2. This technology
+(Haycock 2011). 3D cultures enable cells to develop under        allows for detection of electrical signals from virtually
+more physiologically relevant conditions, demonstrating          every cell on top of the array and are, therefore, highly
+increased cell–cell interaction, cell–environment interaction    suited for measuring high-content neuronal activity from
+and neuro-relevant cytoarchitecture. For instance, 3D            BrainSpheres.
+organotypic cultures have demonstrated structures such              In the present study, we combined the iPSC-derived
+as ventricle formation, cortical layer organization, myelin,     human 3D BrainSpheres with multi-well, HD-MEA
+and neuronal migration, which are either absent or less          technology to develop an in vitro assay system with the
+abundant in 2D neural models (Jo et al. 2016; Lancaster          potential to detect chemically induced changes in neural
+et al. 2013; Muguruma et al. 2015; Pasca et al. 2015). In        activity using a complex tissue model. The large electrode
+addition, oligodendrocytes, which have traditionally been        area and high spatial resolution of the HD-MEAs allowed
+challenging to culture in 2D models (Chesnut et al. 2021),       simultaneous recording of up to 70 BrainSpheres on a single
+have been successfully differentiated in 3D cultures. The        6-well HD-MEA plate. A ‘training set’ of 10 chemicals was
+presence of glia cells such oligodendrocytes, astrocytes and     tested in a multi-concentration screening approach, including
+microglia have shown to be playing and important role in         chemicals that were previously reported to be active (or
+neurotoxicity responses (Eskes et al. 2003; Zurich et al.        inactive) in an established MEA DNT assay using a 2D rat
+2002, 2004). Human models comprising heterogenous cell           cortical model (Brown et al. 2016; Crofton et al. 2011; Frank
+populations that mirror the complexity of the human brain        et al. 2017b; Hogberg et al. 2011). Concentration–response
+are important for enhancing the biological relevance of the      modeling was performed to estimate bioactivity changes and
+model, and 3D models may provide more complete coverage          potency estimates across a set of MEA endpoints and results
+of complex biology than 2D models for neurotoxicity              from this human 3D BrainSphere model were compared to
+screening (Centeno et al. 2018; Zhang et al. 2014).              results from a comparable 2D-MEA assay using rat cortical
+   A promising 3D brain model, referred to as ‘Brain-            cells. This work serves to evaluate the utility and relevance
+Spheres’, derived from human induced pluripotent stem cells      of the human 3D BrainSpheres model for neurotoxicity
+(iPSCs) was previously developed and described in (Pamies        chemical screening, supporting the call for better coverage
+et al. 2017). BrainSpheres comprise a heterogenous popula-       of human biology and mechanisms of toxicity in NAMs.
+tion of neurons (such as glutamatergic, GABAergic, dopa-
+minergic and serotonergic), astrocytes and oligodendrocytes
+(Fig. 1D, E), forming a multicellular tissue with neural–glial   Methods
+interactions (e.g., myelination). In addition, recent studies
+demonstrate that spike sorting in BrainSpheres can differ-       Neural progenitor cell (NPC) differentiation
+entiate between glutamatergic, GABAergic, dopaminergic,
+serotonergic, and cholinergic responses, highlighting the        Neural progenitor cells (NPCs) were generated from iPSCs
+potential to detect complex functional activity (Hartmann        derived from human CCD- 1079Sk fibroblasts (ATCC​®
+et al. 2023). Furthermore, BrainSpheres show consistent          CRL- 2097) using Epstein–Barr virus-based vectors and
+morphological characteristics, such as shape, size (300 µm       embryoid body formation as previously described (Chiang
+in diameter), and proportion of the different cell types from    et al. 2011; Wen et al. 2014). NPCs were then grown
+batch to batch, making them ideal for screening (Chesnut         and amplified in cell culture flasks coated with ­Geltrex®
+et al. 2021; Nunes et al. 2022; Pamies et al. 2018a; Plummer     (ThermoFisher). The medium for NPCs was the Neural
+et al. 2019; Zhong 2020).                                        Expansion Medium (NEM) and consisted of ­Neurobasal®
+   Traditional multi-well MEA systems typically incorporate      Medium, ­Advanced™ DMEM/F- 12 Medium and Neural
+16–64 electrodes per well, arranged at distances of 200–350      Induction Supplement. NPCs were kept at 37 °C with 5%
+µm which are recorded using external amplification circuitry.    ­CO2. The medium was replaced every 2 or 3 days. At 90%
+Recording neuronal activity from the BrainSpheres using           of confluency, cells were passaged in new culture flasks.
+such MEA systems would be limiting, considering factors
+such as large inter-electrode distances, limited number          BrainSpheres differentiation
+of electrodes contacting a single BrainSphere, and high
+inter-BrainSphere variability introduced by differences in       At 95% NPC confluency, cells were washed with Dulbecco’s
+positioning of the electrodes relative to the BrainSphere. In    phosphate-buffered saline (DPBS). StemPro Accutase Cell
+contrast, emerging high-density MEA (HD-MEA) systems             Dissociation Reagent (GIBCO, A1110501) was used to
+(Berdondini et al. 2009; Bertotti et al. 2014; Muller et al.     detach the cells from the flask after an incubation of 2–3 min
+2920                                                                                              Archives of Toxicology (2025) 99:2917–2935
+
+
+
+
+Fig. 1  Experimental procedure and BrainSpheres characterization.     receptor 1 marker (NMDAr1), neuronal markers (NF200 and BTUB),
+The BrainSpheres underwent a 7-week differentiation process before    oligodendrocyte marker (O4), and astrocyte marker (GFAP) from
+being attached to HD-MEAs and fixed for immunohistochemistry. At      7-week-old BrainSpheres. (D) UMAP representation of scRNA-seq
+7 weeks, cells were treated with the different compounds from the     cell type distribution of BrainSpheres for 8516 cells, colored per clus-
+training set. A) A diagram of the experimental procedure. B) A dia-   ter annotated according to known cell types. (E) Stacked bar graph
+gram of the electrical activity measurements and treatment. C) Rep-   displaying cell type proportion distribution across the whole dataset
+resentative immunohistochemical confocal images (max projections)     (top) and the proportion of neuronal subtypes. NPCs: neuronal pro-
+of synaptic markers (SYP), postsynaptic markers (PSD95), NMDA         genitor cells
+
+
+(min). Cells were placed in a 50 ml falcon tube, counted with         (Kuhner orbital plate shaker, 88 rpm). After 2 days, medium
+a cell counter (Countess, Invitrogen) and centrifugated at            was changed to neuronal differentiation medium (NDM).
+300×g for 4 min. After removing the supernatant, cells were           This medium consisted of neurobasal electro medium, 2%
+suspended in NEM and seeded at 2 × ­106 cells in 2 ml/well in         B27/Neurobasal Electro, 0.01 μg/mL BDNF (PeproTech),
+a non-treated 6-well plate. The plates were placed in an incu-        0.01 μg/mL GDNF (PeproTech) and 1% Penicillin–Strep-
+bator at 37 °C and 5% ­CO2 under constant gyratory shaking            tomycin (10,000 U/mL). Half-medium changes with NDM
+Archives of Toxicology (2025) 99:2917–2935                                                                                  2921
+
+were completed three times a week and cultures were kept         × PBS + 0.02% BSA + 0.2 U/ul RNase inhibitor and counted
+until 7 weeks (Fig. 1A). Immunohistochemistry followed           with LUNA FX7 (Logos Biosystems).
+by confocal analysis was performed at 7 weeks as a routine          Fixed cells profiling was then run using the Single Cell
+check for the presence of neuronal markers (NF200, Beta-III      Gene Expression Flex kit from 10X Genomics, strictly
+Tubulin), astrocyte markers (GFAP), oligodendrocyte mark-        following the official protocol CG000527 (Revision E).
+ers (O4), a synaptic marker (SYP), a postsynaptic marker         For each sample, 500′000 cells were hybridized using the
+(PSD95), and the NMDA receptor 1 marker (NMDAr1) as              Chromium Human Transcriptome Probe Set v1.0.1 (PN-
+shown in Fig. 1C. For immunostaining method, see below.          1000456). The total number of cells per sample was then
+                                                                 pooled and washed 3 times using the Post-Hyb Buffer
+Immunohistochemistry                                             as recommended by 10X Genomics. The pool was then
+                                                                 resuspended in the Post-Hyb Resuspension Buffer, counted
+BrainSpheres were fixed for 1 h (h) with 4%                      with the LUNA FX7, loaded onto a Chip Q and processed
+paraformaldehyde, followed by three washes with 1 × PBS          with the Chromium X (10X Genomics).
+for 5 min each. Next, they were incubated in a blocking             The sequencing library was then prepared, still
+solution (5% normal goat serum (NGS) and 4% 1 × Triton           following the manufacturer’s recommendations. Pre-
+in 1 × PBS) for 2 h on a shaker at room temperature.             amplification was run for 8 PCR cycles, and final
+Afterwards, BrainSpheres were incubated with primary             amplification for 10 cycles. The library was quantified
+antibodies (Table 1), diluted in PBS containing 5% NGS and       by a fluorometric method (QubIT, Life Technologies)
+1% 1 × Triton, at 4 °C for 24 h. Subsequently, BrainSpheres      and its quality assessed on a Fragment Analyzer (Agilent
+underwent three 5 min washes with PBS and were then              Technologies). Sequencing was performed on an Aviti
+incubated for 1 h with secondary antibodies (goat anti-mouse     instrument (Element Biosciences) using the CloudBreak
+Alexa Fluor 488 IgG from Invitrogen or goat anti-rabbit          FreeStyle chemistry. Small RNA primers were added
+Alexa Fluor 568 IgG from Invitrogen, Waltham, MA, USA),          for read 2 and index1 reads, according to Element
+at a 1:200 dilution in PBS containing 5% NGS, on a shaker        Biosciences’ recommendations. Sequencing settings were
+at room temperature. Following this, BrainSpheres were           28 - 10-10–90 cycles (read1-index i7-index i5-read2) with
+washed with PBS three times, with each wash lasting 5 min.       2% PhiX spike in. Base calling and demultiplexing was
+Nuclei were stained with Hoechst 33,342 trihydrochloride         done with bases2fastq (version1.6.0) with the filter mask
+trihydrate from Invitrogen, at a 1:10,000 dilution in PBS,       R1:N15Y* and the legacy-fastq option for fastq format
+for 10 min on a shaker. Finally, BrainSpheres were mounted       compatibility with Illumina.
+on glass slides using a mounting medium (Immu-Mount                 The expression matrix was used for downstream analysis
+from Thermo Scientific, Waltham, MA, USA). The images            in Seurat (version 5.0.1). Data were further filtered to con-
+were captured using a confocal microscope (Zeiss LSM 780         tain cells with a minimum of 1,000 UMI/cell and a fraction
+GaAsP) and visualized using ZEN Imaging software from            of mitochondrial genes of > 0.1. Following filtering, data
+Zeiss, and ImageJ (Fig. 1C).                                     were normalized using scTransform(), followed by PCA
+                                                                 decomposition with default parameters. Then, non-linear
+Single‑cell RNA sequencing                                       dimensionality reduction was done using RunUMAP() with
+                                                                 the first 30 components. Based on UMAP representation,
+BrainSpheres at 8 weeks old were incubated in 10 U/mL            clustering was done by computing the Share Nearest Neigh-
+Papain enzyme solution for 3 h at 37 °C and dissociated into     bor graph (with the function FindNeighbors) and applying a
+single cells. Cell fixation was performed according to the       modularity-based cluster detection FindClusters with default
+protocols from 10X Genomics (Manual CG000478, Revi-              parameters (Fig. 1D, E). Finally, cell type definition per clus-
+sion D). Cryopreserved cells were then resuspended in 0.5        ter was done by extracting markers per cluster (using the
+
+
+Table 1  List of antibodies          Gene name   Company                Reference number         Dilution       Marker
+
+                                     SYP         Sigma                  S5768                    1: 200         Synapses
+                                     NF200       Sigma                  N4142                    1:100          Neurons
+                                     BTUBIII     Sigma                  T8660                    1:200          Neurons
+                                     PSD95       Life Technologies      700,902                  1:200          Post synaptic
+                                     O4          R&D systems            MAB1326                  1:200          Oligodendrocytes
+                                     GFAP        Sigma                  G9269                    1:200          Astrocytes
+                                     NMDAr1      Invitrogen             32–0500                  1:200          NMDA receptor
+2922                                                                                             Archives of Toxicology (2025) 99:2917–2935
+
+function FindAllMarkers and comparing these makers with                aliquoted and diluted in NDM in a concentration series of
+current knowledge and literature revision (Fig. 1D, E).                0.1 µM, 1.0 µM, 10 µM, 30 µM, and 90 µM for each chemi-
+                                                                       cal, with the exception of domoic acid, which was tested at
+Chemical selection                                                     0.1 µM, 0.3 µM, 1.0 µM, 10 µM, and 30 µM in the MEA
+                                                                       BrainSphere assay. These concentrations were selected
+Different terminologies have been used to describe the                 based on the concentration tested in the rNFA. DMSO was
+compounds involved in developing NAMs, particularly in                 added to the final dilution to achieve a consistent solvent
+the area of DNT. We adopted the terminology outlined by                concentration of 0.3%.
+(Crofton et al. 2011) and (OECD 2023). Here, ‘endpoint-
+selective compounds’ are defined as chemicals known to
+                                                                       BrainSphere MEAs plating and chemical screening
+reliably and consistently alter the endpoint at a mechanis-
+tic level in the absence of cytotoxicity. This study included
+                                                                       A volume of 1 ml of Tergazyme (1% solution in deionized
+two endpoint-selective control positives (loperamide and
+                                                                       water) was added to each well of the MaxTwo 6-Well Plate
+domoic acid) and one endpoint-selective negative (acetami-
+                                                                       (MaxWell Biosystems) and incubated overnight under con-
+nophen) (Table 2) because they were shown to alter multi-
+                                                                       stant gyratory shaking (88 RPM) at 37 °C and 5% ­CO2. The
+ple parameters of network formation (the “endpoint”) in a
+                                                                       next day, Tergazyme solution was removed, and plates were
+rat network formation assay (rNFA), while acetaminophen
+                                                                       washed with distilled water and ethanol. After remaining
+did not (Brown et al. 2016). Loperamide is a mu-opioid
+                                                                       ethanol was evaporated, wells were washed with PBS. Then,
+agonist available over the counter (in the US) as an anti-
+                                                                       200 µl of Poly-D-Lysine (Gibco, A38904 - 01) was added
+diarrheal treatment. Despite being an opioid, it does not
+                                                                       on top of the electrodes and incubated at 37 °C and 5% ­CO2
+cause CNS sedation or induce developmental neurotoxicity
+                                                                       for 3 h (humidified). Poly-D-Lysine was then removed, and
+(DNT) in vivo, as it is rapidly eliminated from the CNS by
+                                                                       wells were coated with 100 µl of 0.1 mg/ml laminin coat-
+p-glycoprotein transporters. However, since these models
+                                                                       ing solution (Sigma-Aldrich, L2020 - 1 mg) and incubated
+lack a blood–brain barrier, loperamide does exhibit effects
+                                                                       for 2 h at 37 ℃ and 5% ­CO2 (humidified). The laminin was
+in these systems. In addition, ‘training set chemicals’ refer to
+                                                                       removed after incubation. Using a 1 ml micropipette, 1 ml of
+a collection of chemicals used for proof-of-concept method
+                                                                       medium containing BrainSpheres (7 weeks differentiated),
+testing. Seven training set chemicals were selected based on
+                                                                       approximately 25 BrainSpheres per ml, was plated on top
+previously published work on the rNFA, demonstrating the
+                                                                       of the HD-MEA chip (Fig. 1A). Afterwards, the plate was
+capacity of MEAs to screen compounds for effects on net-
+                                                                       placed in an incubator at 37 °C and 5% ­CO2 and moved in
+work formation (Brown et al. 2016; Frank et al. 2017b). Six
+                                                                       circles to accumulate the BrainSpheres on top of the elec-
+chemicals disrupted neural activity in the rNFA (Frank et al.
+                                                                       trode area (Fig. 1A). The plate was kept in an incubator
+2017b; Shafer et al. 2019) and one chemical (amoxicillin)
+                                                                       (humidified) for 2 days to allow attachment of the Brain-
+was negative in the rNFA and was identified as a favorable
+                                                                       Spheres with no gyratory shaking of the plates.
+DNT negative chemical (Martin et al. 2022). Every chemical
+was prepared as a 10, 30 or 100 mM stock solution dissolved
+in DMSO and stored at − 20 °C. The stock solutions were
+
+Table 2  List of compounds        Name                CAS number         Concentration     Solvent     Category
+tested in the BrainSphere MEA                                            range (µM)
+assay
+                                  Acetaminophen       103 - 90- 02       0.1–90            DMSO        Endpoint-selective control negative
+                                  Loperamide          53,179 - 11- 6     0.1–90            DMSO        Endpoint-selective control positive
+                                  Domoic acid         14,277 - 97- 5     0.1–30            DMSO        Endpoint-selective control positive
+                                  Deltamethrin        52,918 - 63- 5     0.1–90            DMSO        Training set positive
+                                  Dieldrin            60 - 57- 1         0.1–90            DMSO        Training set positive
+                                  Methylmercury       22,967 - 92- 6     0.1–90            DMSO        Training set positive
+                                  BDE- 47             5436 - 43- 1       0.1–90            DMSO        Training set positive
+                                  Bisphenol A         80 - 5- 7          0.1–90            DMSO        Training set positive
+                                  Valproic acid       1069 - 66- 5       0.1–90            DMSO        Training set positive
+                                  Amoxicillin         26,787 - 78- 0     0.1–90            DMSO        Training set negative
+
+                                  Table of chemicals tested in the BrainSphere MEA assay indicating the chemical name, CAS number,
+                                  concentration range tested, and chemical category (assay performance control versus training set), which
+                                  were based on results from the rNFA (Brown et al. 2016)
+Archives of Toxicology (2025) 99:2917–2935                                                                                              2923
+
+
+Microelectrode array recordings                                        Live Network Assay (600 s recording time). In this study,
+                                                                       the total number of BrainSpheres per well ranged from 15
+ActivityScan assay and network assay recordings for                    to 40; considering the 1020 simultaneously recorded elec-
+BrainSphere selection.                                                 trodes per well, an average of 15 BrainSpheres (ROIs) per
+   The MaxTwo high-density microelectrode array sys-                   well were selected for measurement, with typically 50–150
+tem (MaxWell Biosystems AG, Zurich, Switzerland) was                   electrodes underneath one BrainSphere for recording. We
+used to measure neural activity with MaxTwo 6-well                     selected the BrainSpheres that exhibited a qualitative
+plates, where every well includes an integrated chip with              higher spike rate during the initial ActivityScan Assay.
+26,400 platinum electrodes arranged in an area of 3.85                    A custom analysis framework was used to extract the
+× 2.10 ­mm2 (3150 electrodes/mm2) (Muller et al. 2015).                MaxLab Live neuronal metrics for the individual Brain-
+The data were recorded and analyzed with the MaxLab                    Spheres. For this, electrodes comprising a single ROI (i.e.,
+Live Software (version 22.2.22). First, the MaxLab live                individual BrainSphere; Fig. 2D) were grouped using dis-
+ActivityScan Assay was used to identify the activity and               tance-based clustering (fcluster method of Scipy library,
+positioning of the BrainSpheres on the array by scanning               Python 3.7) and neural metrics were calculated for the clus-
+all the 26,400 electrodes in 29 configurations in a well               tered electrodes for every ROI separately. Figure 2E presents
+(Assay Parameters: Configuration = Full; Recording time                a raster plot illustrating the activity associated with indi-
+per configuration = 60 s (s)). The settings gain = 512,                vidual Regions of Interest (ROIs). For enhanced visualiza-
+high-pass-filter (HPF): ̴ 1 Hz and spike threshold = 5 X               tion, bar plots corresponding to this example are provided
+root-mean square (RMS) noise were used for all HD-MEA                  in Fig. 2F, G and H. To examine the data in greater detail,
+recordings. Circular regions of interest (ROI) were manu-              a 5 s close-up raster plot for two selected ROIs (Numbers 5
+ally selected in the Activity Map where neuronal activ-                and 12) is shown in Fig. 2F, and the recorded HD-MEA sig-
+ity was apparent by an increased activity (Fig. 2). Over               nals from two selected electrodes are displayed in Fig. 2H.
+the course of the 13-day experiment, the same selected                 Supplemental Fig. 2 shows and example of individual ROI
+regions and electrodes were measured using the MaxLab                  mean firing rate of time. Ten MaxLab Live neural metrics
+
+
+
+
+Fig. 2  Spontaneous BrainSphere Electrical Activity recorded with      detected events (represented by individual dots) for 120 s recorded
+MaxTwo HD-MEA. (A) Firing Rate Map of an individual MaxTwo             with the Network Assay. Events were colored and grouped accord-
+HD-MEA well with plated BrainSpheres, where each pixel repre-          ing to the ROIs shown in B. (F) Close-up raster plot (30 s) for two
+sents the Firing Rate of an individual electrode recorded dur-         selected ROIs (no. 6 and 14, see B), displaying distinct types of
+ing a high-density ActivityScan Assay. Increased levels of activ-      BrainSphere firing dynamics. (G) Illustration of the electrodes under-
+ity can be seen at the electrodes underneath the BrainSpheres. (B)     neath ROI 6 (39 electrodes) and ROI 14 (104 electrodes). Three
+Circular regions at the BrainSpheres were selected based on the        representative electrodes were chosen per ROI. (H) Left: recorded
+Firing Rate Map shown in A. The electrodes were grouped into           HD-MEA signals on the electrodes indicated in H; Right: close-up
+regions of interest (ROIs) reflecting the individual BrainSpheres.     visualizing individual recorded action potentials. (I) Bar plots dis-
+Scale bar: 400 μm. (C)-(D) Spike Amplitude and Firing Rate Maps,       playing Mean Firing Rate and (J) Spike Amplitude, respectively,
+respectively, recorded during a Network Assay with the electrodes of   calculated for the individual ROIs shown in B
+the ROIs shown in B. Scale bars: 400 μm. (E) Raster plot showing
+2924                                                                                                   Archives of Toxicology (2025) 99:2917–2935
+
+Table 3  MaxLab Live neural metric endpoints
+MaxWell Live neural metric endpoints                Endpoint description                                                     Activity type
+
+Mean. Spheroid. Firing. Rate                       The firing rate averaged over all active electrodes of the spheroid. An   General
+                                                    electrode is considered active if it shows a spike amplitude (90 th
+                                                    percentile) > 20 µV
+Spheroid. Spike. Amplitude. 90 th. Percentile      Average amplitude value over all active electrodes of the spheroid.       General
+                                                    Per electrode, the 90 th percentile of the spike amplitude
+                                                    distribution is considered
+Spheroid. Burst. Frequency                         The frequency of detected network bursts of the BrainSpheres.             Network connectivity
+                                                    A ‘network burst’ was defined by the network burst detection
+                                                    algorithm, involving three steps: (1) spike times from all recorded
+                                                    electrodes are binned into a histogram with a fixed bin size of 10
+                                                    ms. (2) The resulting histogram is smoothed by convolution using
+                                                    a Gaussian kernel and normalized by the total number of recorded
+                                                    electrodes. (3) Bursts are detected by identifying all local maxima
+                                                    that have a peak Firing Rate above the “Burst Detection Threshold”
+                                                    (default 1.2 Hz) and that are spaced further apart (in time) from
+                                                    a previously detected network burst than the “Minimum Peak
+                                                    Distance”. Only the parameter “Burst Detection Threshold” is
+                                                    considered for the first network burst
+Mean. Spheroid. Nonburst. ISI                      The average interspike intervals (ISI) for all spikes outside network     General
+                                                    bursts of the spheroid
+Mean. Spheroid. IBI                                The average time between consecutive detected network bursts of the       Network connectivity
+                                                    spheroid
+Mean. Spheroid. Burst. ISI                         The average interspike intervals (ISI) for all spikes within network      Network connectivity
+                                                    bursts of the spheroid
+Mean. Spheroid. Burst. Duration                    The network burst duration averaged over all detected bursts of the       Network connectivity
+                                                    spheroid
+Mean. Spheroid. Burst. Peak. Firing. Rate          The network burst peaks averaged over all detected bursts of the          Network connectivity
+                                                    brain spheroid. The peaks are derived by binning all detected spikes
+                                                    at the spheroid into 10 ms bins and convolving the resulting curve
+                                                    with a Gaussian Kernel (0.5 s window)
+Mean. Spheroid. Spikes. per. Burst                 The average number of spikes per network burst of the spheroid            Network connectivity
+Mean. Spheroid. Spikes. per. Burst. per. Electrode The average number of spikes per network burst of the spheroid,           Network connectivity
+                                                    normalized by the total number of recorded electrodes in the ROI
+
+Table listing the 10 neural metric endpoints measured using the ActivityScan and Network Assay, including a description of each endpoint and
+the type of neural activity (general or network connectivity)
+
+
+(endpoints) were evaluated from the MaxLab live Activi-                    MaxLab live network assay. After the baseline recording,
+tyScan and Network Assay in this study. See Table 3 for                    the treatment was added to each well (one control well per
+the endpoint definitions, tuned parameters, and activity type              plate was treated with DMSO). Recordings were measured
+(general versus network connectivity).                                     every other day starting on DOE 1 and ending on DOE 13
+                                                                           (Fig. 1B). Media changes occurred every other day starting
+BrainSphere MEA assay                                                      48 h before the initiation of the experiment (DOE 0) and
+                                                                           termination on DOE 13. Chemical treatment was replenished
+The BrainSphere MEA assay measured changes in neu-                         with each media change.
+ral activity during a 13-day chemical exposure. The first
+recording day of the concentration–response screening pro-
+tocol (day of exposure (DOE) 0) occurred after 7 weeks of                  Cytotoxicity evaluation.
+BrainSphere differentiation, 48 h after plating on HD-MEA
+plates (Fig. 1B). The study included at least three biological             For the resazurin assay, BrainSpheres were cultured for
+replicates (one well per plate) from separate experiments                  7 weeks in non-treated 6-well plates under gyratory shaking.
+(e.g., three different plates on three different days) and each            Subsequently, the cells were exposed in the same manner as
+well included multiple BrainSpheres which were consid-                     the HD-MEA plates. This assay was used to determine cell
+ered technical replicates. In each well, baseline activity                 viability after exposure for 13 days to the different compounds.
+was recorded from the selected ROIs for 10 min using the                   After exposure, resazurin diluted in PBS was added directly
+Archives of Toxicology (2025) 99:2917–2935                                                                                   2925
+
+to the 6-well plates to a final concentration of 0.1 mg/ml. The                rval − bval
+                                                                   resp.pc =               × 100
+plates were then put in an incubator for 3 h at 37 °C, 5% ­CO2.                   bval
+Then, 100 µl of the media was collected and transferred in
+                                                                   where resp.pc is the percent of control value, rval is the
+a 96-well plate for fluorescence analysis, which was done at
+                                                                   response value, and bval is the baseline value (defined
+ex:530 nm/em:590 nm in a multi-well fluorometric reader
+                                                                   as the mean of the vehicle control and the lowest tested
+CytoFluor series 4000 (PerSeptive Biosystems, Inc).
+                                                                   concentration). Concentration–response modeling was
+                                                                   performed using bi-directional curve-fitting of nine
+Assay performance evaluation
+                                                                   parametric models in tcplfit2 (‘cnst’, ‘hill’, ‘gnls’, ‘poly1’,
+                                                                   ‘pow’, ‘exp2’, ‘exp3’, ‘exp4’, and ‘exp5’), and the winning
+Assay performance metrics commonly used for quality
+                                                                   model and bioactivity hit calls (active or inactive) were
+control of high-throughput bioactivity screening assays
+                                                                   determined for each curve. The activity cutoff was defined
+were evaluated. The coefficient of variation (CV) of control
+                                                                   as 3 times the median absolute deviation (bmad) of baseline
+wells was computed as the standard deviation (SD) of
+                                                                   values. A curve was defined as ‘active’ if the continuous
+controls divided by the mean of controls. A Z’ statistic was
+                                                                   hit call was ≥ 0.9. See Supplemental Table 1 for the bmad,
+computed to evaluate the degree of separation between the
+                                                                   activity cutoff threshold, SD, and benchmark response for
+assay performance controls and the vehicle control values per
+                                                                   each endpoint in the BrainSphere MEA. Potency was defined
+endpoint with the equation:
+                                                                   as the concentration at 50% maximal activity ­(AC50 log10
+                                                                   µM).
+          (                             )
+               3 × (sd.pos + sd.ctrl)
+Z� = 1 −
+            abs(mean.pos − mean.ctrl)
+                                                                   Comparison between BrainSpheres and rNFA
+where sd.pos is the SD of the endpoint-selective control
+positive, sd.ctrl is the SD of vehicle controls, mean.pos is the   Data extraction, analyses, and figures were performed using
+mean of the endpoint-selective control positive, and mean.         the R statistical programming language (version 4.4.1),
+ctrl is the mean of vehicle controls. The strictly standardized    with the exception of plots in Fig. 3 and Supplemental
+mean difference (SSMD) was computed to distinguish                 Fig. 1 which were performed using Prism 9.0. The heat-
+positive responses from control responses on the basis of          maps were made with the R package ‘pheatmap’ (v 1.0.12),
+effect size (Bray et al. 2004) and is calculated as                the scatter plots were made with R package ‘ggplot2’ (v
+                                                                   3.5.1) and the correlation plot was made with the R pack-
+            mean.po − mean.ctrl
+SSMD =                                 )                           age ‘corrplot’ (v 0.92). Concentration–response modeling
+           sqrt(sd.pos2 + sd.ctrl2 )                               results from the BrainSphere MEA assay were compared
+                                                                   to the rNFA using previously published data (Brown et al.
+Concentration–response data analysis                               2016; Carstens et al. 2022; Frank et al. 2017b; Shafer et al.
+                                                                   2019) and extracted from ToxCast invitrodb (v4.2) (Feshuk
+Ten metrics were measured to evaluate changes in neural            et al. 2023) (Supplemental Table 2 for tcpl analysis meth-
+activity in the BrainSphere MEA assay (Table 3). Considering       ods and Supplemental Table 3 for bioactivity results from
+the complexity of the data which includes seven recording          tcpl ‘level 5’ data). rNFA endpoints were labeled with the
+days for each single ROI in a well, an area under the curve        assay name ‘CCTE_Shafer_MEA_dev’, which included 17
+(AUC) metric was used to reduce activity across time as            endpoints measuring changes in general activity, bursting
+described in previous publications (Brown et al. 2016;             activity, network connectivity. The rNFA includes a cytotox-
+Frank et al. 2017b; Shafer et al. 2019). Briefly, the AUC was      icity measurement using a resazurin dye-based assay similar
+calculated using trapezoidal integration of responses from         to the BrainSphere MEA (AlamarBlue assay), labeled as
+days 1, 3, 5, 7, 9, 11 and 13 for each chemical treatment and      the ‘CCTE_Shafer_MEA_dev_AB’ endpoint. The rNFA
+control wells. For concentration–response modeling, the mean       endpoints were mapped to the ‘equivalent’ endpoint in the
+AUC values across all the BrainSpheres per well (technical         BrainSphere MEA (Supplemental Table 4). Four pairs of
+replicates) was computed for each endpoint, such that each         equivalent endpoints were identified and subsequently used
+concentration included biological replicates from at least         for the comparison of concentration–response results.
+three separate wells on three separate plates, representing each
+individual experiment. The mean AUC values were used for
+concentration–response modeling using the R package tcplfit2
+(version 0.1.6) (Sheffield et al. 2022). Data were normalized as
+a percent of vehicle control wells by plate using the equation:
+2926                                                                                                Archives of Toxicology (2025) 99:2917–2935
+
+
+
+
+Fig. 3  Three example MEA endpoints for acetaminophen, lopera-          chemical) during the 13-day exposure. Line colors indicate the con-
+mide, and methylmercury. Graphs represent the mean firing rate (Hz),    centration tested (µM). Data were normalized to vehicle control (con-
+mean spike amplitude (µV), and burst frequency (Hz) for acetami-        centration 0) on DIV 0 and data represent the mean across biological
+nophen (endpoint-selective control negative), loperamide (endpoint-     and technical replicates. The error bars indicate the standard error of
+selective control positive), and methylmercury (positive evaluation     the mean (SEM)
+
+
+
+Table 4  Baseline neural activity   Activity metric                                    Mean      SD         CV    Median P10         P90
+metrics from BrainSpheres in a
+single well                         Mean. Spheroid. Firing. Rate [Hz]                     0.17    0.18      1.07   0.08       0.05    0.43
+                                    Spheroid. Spike. Amplitude. 90 th. Percentile [Hz]   38.05    5.63      0.15 36.06       32.6    42.64
+                                    Spheroid. Burst. Frequency [Hz]                       0.16    0.19      1.22   0.11       0.04    0.21
+                                    Mean. Spheroid. Spikes. per. Burst                   51.98   63.36      1.22 30.2        17.26   92.18
+                                    Mean. Spheroid. Spikes. per. Burst. per. Electrode    0.68    0.75      1.1    0.37       0.16    2.08
+                                    Mean. Spheroid. Burst. Duration [s]                   0.54    0.21      0.39   0.52       0.31    0.76
+                                    Mean. Spheroid. Burst. Peak. Firing. Rate [Hz]        1.13    0.86      0.76   0.8        0.52    2.53
+                                    Mean. Spheroid. IBI [s]                              12.71    9.36      0.74   8.67       5.64   25.72
+                                    Mean. Spheroid. Burst. ISI [ms]                     102.8    35.6       0.35 100.22      66.59 154.01
+                                    Mean. Spheroid. Nonburst. ISI [ms]                 1795.76 1741.82      0.97 789.6      527.52 3593.24
+
+                                    MEA neural activity metrics from a representative well (untreated) comprising 12 BrainSpheres,
+                                    measuring features such as general activity and network connectivity. The mean, standard deviation (SD),
+                                    coefficient of variation (CV = SD/mean), median, 10 th percentile (P10) and 90 th percentile (P90) of each
+                                    endpoint were computed across the 12 BrainSpheres in the well
+Archives of Toxicology (2025) 99:2917–2935                                                                              2927
+
+
+Results                                                       controls (loperamide and domoic acid), one endpoint-
+                                                              selective negative (acetaminophen), and seven evaluation
+BrainSphere baseline neural activity                          chemicals (Table 2). In Fig. 3, bioactivity trends over time
+characterization                                              (DOE 0–13) are shown for loperamide, acetaminophen,
+                                                              and methylmercury (training set positive) for three
+The morphology and molecular expression profile of            MEA endpoints. The mean vehicle control responses
+the BrainSphere model used in this study have been            (concentration 0) were relatively consistent over time
+extensively characterized (Chesnut et al. 2021; Pamies        but exhibited considerable variability across biological
+et al. 2017, 2022). Here, we show that the BrainSphere        replicates, noting larger variability in the burst frequency
+model in this study contained astrocytes (GFAP-positive),     endpoint relative to MFR and mean spike amplitude (data
+oligodendrocytes (O4-positive) and expressed synapses         were normalized to the mean across all controls on DOE 0
+(synaptophysin and PSD95-positive) (Fig. 1C) (Chesnut         (both technical and biological replicates); error bars indicate
+et al. 2021; Pamies et al. 2017, 2018b, 2022). Single-cell    the standard error of the mean (SEM) across all technical
+RNA seq have shown that the majority of cells presented       and biological replicates). Qualitatively, the highest tested
+in the BrainSpheres are neurons (Fig. 1D, E), followed        concentrations of loperamide and methylmercury appeared
+by astrocytes, neuroprogenitor cells (NPC), immune cells      to decrease activity for the MFR, mean spike amplitude,
+and oligodendrocytes. In terms of neuronal population,        and burst frequency endpoints throughout the 13-day
+we identified distinct neuronal populations, including        exposure, while no clear chemical-dependent effects were
+GABAergic and glutamatergic neurons, migrating neurons,       observed from acetaminophen. Cytotoxicity, which was
+GADD45 A-specific neurons, immature neurons, and              measured on the last day of the experiment (Day 13), may
+serotonergic neurons (Fig. 1E). Markers characteristic        have played a role in decreasing neural activity effects
+of GABAergic neurons were detected, including GAD1,           (Supplemental Fig. 1), particularly for loperamide which
+GABRB3, and GABBR1, while glutamatergic neurons               appeared to demonstrate cytotoxic effects at 30 and 90 µM.
+expressed SLC17 A7, SLC17 A8, and GRIN1. Notably,             These results suggest that activity from vehicle controls
+despite the presence of excitatory and inhibitory neuronal    on average was relatively consistent across the 13-day
+markers, the majority of neuronal populations remained in     exposure in the BrainSphere MEA assay, and that chemical-
+an immature state, as indicated by the expression of DCX, a   dependent effects can be observed, noting some endpoints
+marker associated with neuronal immaturity and migration.     may demonstrate more variability in responses compared to
+   A preliminary scan of neural activity using the MaxLab     others (quantified below).
+Live ActivityScan Assay was performed to measure baseline
+spontaneous activity of the BrainSpheres in a single well     Concentration–response modeling
+of the HD-MEA plates. Spontaneous neuronal activity was
+recorded for 10 min from a representative well (untreated)    An area under the curve (AUC) approach was applied
+that contained 12 BrainSpheres and ten different metrics      to summarize activity changes over time for concentra-
+of activity were measured (Table 4). The mean firing rate     tion–response modeling, which was previously established
+(MFR) across the 12 spheroids was 0.17 Hz (± 0.18 SD),        and described in (Frank et al. 2017a; Martin et al. 2024;
+with a mean spike amplitude of 38.5 µV (± 5.63 SD).           Shafer et al. 2019). The distribution of AUC values by
+Network bursting activity demonstrated a 0.16 Hz burst        treatment and plate (one biological replicate) are shown in
+rate (± 0.19 SD), 51.98 spikes per burst (± 63.98 SD),        Supplemental PDF 1, where data points represent technical
+and a 0.54 s burst duration (± 0.21 SD), indicating that      replicates. Several assay performance metrics were evalu-
+the BrainSpheres formed functional neural activity that       ated to determine the separation of the endpoint-selective
+demonstrates network connectivity and bursting activity.      controls relative to baseline for each endpoint. For the end-
+                                                              point-selective controls loperamide and domoic acid, Z’ and
+BrainSphere MEA assay                                         SSMD did not exceed 0 suggesting weak separation between
+                                                              positive controls and baseline (Supplemental Table 5). The
+The BrainSphere MEA assay was developed to measure            CVs of controls ranged from 0.12 (spike amplitude) to 0.85
+chemically induced changes in neural activity during a        (MFR) across endpoints indicating some endpoints demon-
+13-day exposure of 7-week-old BrainSpheres (Fig. 1B).         strate high baseline variability across biological replicates.
+Neural activity was measured on seven recording days          We compared these results to the rNFA, a similar MEA
+after chemical exposure (DOE 1, 3, 5, 7, 9, 11, and 13). A    assay using 2D rat cortical cultures, and found that the CVs
+set of ten chemicals were tested in a multi-concentration     ranged from 0.34 to 1.3 and the Z’ and SSMD did not exceed
+series, comprising two endpoint-selective positive            0 for loperamide and domoic acid (Supplemental Table 6),
+                                                              suggesting comparable assay performance metrics to the
+2928                                                                                                          Archives of Toxicology (2025) 99:2917–2935
+
+Table 5  Chemical screening            Chemical                Hits         Percent active       Cytotoxic-   Minimum           Mean         SD
+results of the BrainSphere MEA                                                                   ity hit      potency (µM)      potency (µM) potency
+assay                                                                                                                                        (µM)
+
+                                       Acetaminophen           0            0                    0            NA                NA              NA
+                                       Amoxicillin             0            0                    0            NA                NA              NA
+                                       BDE- 47                 8            80                   0            8.22              11.37           2.76
+                                       Bisphenol A             9            90                   0            29.14             36.29           8.27
+                                       Deltamethrin            10           100                  0            1.6               5.23            3.25
+                                       Dieldrin                9            90                   0            9.51              14.27           6.21
+                                       Domoic acid             9            90                   0            1.3               3.32            1.34
+                                       Loperamide              10           100                  1*           0.03              2.68            5.74
+                                       Methylmercury           10           100                  0            2.41              6.15            4.05
+                                       Sodium valproate        0            0                    0            NA                NA              NA
+
+                                       Table summarizing the hit call and potency results from the chemical screening of 10 chemicals in the
+                                       BrainSphere MEA assay. ‘Hits’ indicates the total number of active endpoints out of 10 activity metrics
+                                       evaluating MEA activity, ‘percent active’ indicates the number of metrics active out of the total number of
+                                       metrics screened, ‘cytotoxicity hit’ indicates whether the chemical was active in the cytotoxicity resazurin
+                                       assay (1) or inactive (0). The minimum, mean, and SD potency indicate the 5 th percentile, mean, and
+                                       standard deviation (SD) across active AC50 values per chemical. *The potency of the cytotoxic hit for
+                                       loperamide was 18.1 µM ­(AC50)
+
+
+
+
+Fig. 4  Concentration–response curve for the MFR endpoint. Con-                   The dotted line indicates the concentration at 50% maximal activity
+centration–response curves for the MFR endpoint indicate the hit call             ­(AC50). The gray box indicates the activity threshold cutoff as defined
+determination of 1 (active) or 0 (inactive) for the ten tested chemicals.         by baseline noise
+
+
+
+MEA BrainSphere assay. In the future, increasing the num-                            Concentration–response modeling was performed on the
+ber of biological replicates per plate and applying additional                    10 chemicals screened in the BrainSphere MEA assay for 10
+neural activity filters will likely improve the robustness of                     neural activity endpoints and a cytotoxicity metric measured
+the assay for chemical screening.                                                 on the last day of the experiment (13 days of exposure).
+                                                                                  Bioactivity results are shown in Supplemental Table 7 and
+Archives of Toxicology (2025) 99:2917–2935                                                                                 2929
+
+representative curves for the MFR endpoint are shown in          concentration tested. Bisphenol A was active in 9/10 end-
+Fig. 4 (see Supplemental PDF 2 for all endpoints and chemi-      points in the BrainSphere MEA assay, while the rNFA dem-
+ cals). Loperamide was the only chemical that demonstrated       onstrated activity in only two endpoints. Notably, the rNFA
+ a positive hit call for cytotoxicity at an ­AC50 of 18.1 µM.    detected more cytotoxicity effects in the resazurin assay with
+ Decreased cell viability in the resazurin assay was suggested   methylmercury, BDE- 47, and dieldrin demonstrating cyto-
+ for several chemicals (methylmercury, domoic acid, and del-     toxicity in the rNFA but not the BrainSphere MEA model.
+ tamethrin) at high concentrations, but the magnitude of the     Because of the dense cell mass of the BrainSpheres, the pos-
+ response was not sufficient to indicate a positive response.    sibility that resazurin might underestimate cytotoxicity, par-
+ Out of the 10 MEA endpoints, the endpoint-selective control     ticularly in the center of the cell mass, cannot be eliminated,
+ positives, loperamide and domoic acid, were active in 9 and     and future work may be necessary to confirm the accuracy
+ 10 endpoints, respectively, while the negative control aceta-   of this cytotoxicity metric for this model.
+ minophen was inactive across all endpoints (Table 5). Five         Minimum potency estimates were compared between
+evaluation chemicals were active in ≥ 8 endpoints, with the      the BrainSphere MEA assay and the rNFA. Of the seven
+exception of sodium valproate and amoxicillin, which were        chemicals that were active in at least one endpoint in each
+inactive across all metrics. Amoxicillin was selected as a       assay, we found that three chemicals estimated a minimum
+‘negative’ evaluation chemical based on previous findings        potency (5 th percentile of selective ­AC 50 values by
+that amoxicillin was inactive in the rNFA. The inactivity        chemical) that was within 0.5 log10 µM between models
+of sodium valproate, which was expected to be active, was        (loperamide, deltamethrin, and bisphenol A) (Fig. 5B).
+likely explained by the maximal concentration tested being       Four chemicals demonstrated minimum potency values that
+too low. Sodium valproate was active in the rNFA at concen-      were more potent in the rNFA by more than 0.5 log10-µM:
+trations exceeding 450 µM, while the maximum concentra-          domoic acid, methylmercury, dieldrin, and BDE- 47. No
+tion tested in the study herein was 100 µM. We might expect      chemicals were more potent in the BrainSphere MEA assay.
+to see activity in the BrainSphere MEA from sodium val-          Lastly, we evaluated the correlation of bioactivity (hit call)
+proate at higher concentrations. The compounds, ranked by        for endpoints that were considered comparable between
+increasing minimum potency (5 th percentile across active        the two assays (Fig. 5C). The ‘network burst duration’
+­AC50 values), are as follows: loperamide (0.03 µM), del-        endpoint was the most highly correlated, demonstrating
+ tamethrin (1.6 µM), domoic acid (1.3 µM), methylmercury         a correlation of 0.8, while the metric measuring network
+ (2.41 µM), dieldrin (9.51 µM), and bisphenol A (29.14 µM).      interburst interval was the least correlated (0.53) across the
+                                                                 four endpoints. These data indicate that bioactivity profiles
+Comparison of MEA assays using a 3D human model                  are similar between assays for 8/10 chemicals tested and
+versus 2D rat model                                              minimum potency estimates appear to be comparable or
+                                                                 more potent in the rNFA.
+We next compared the bioactivity results from the Brain-
+Sphere MEA assay to the rNFA (Fig. 5). The BrainSphere
+MEA assay measured 10 endpoints representing general and         Discussion
+network activity categories and the rNFA evaluated 17 MEA
+endpoints representing general, network and burst structure      The present proof-of-concept study sought to develop and
+categories. While each assay measured a distinct set of met-     optimize a novel assay using a 3D BrainSphere model on a
+rics, four metrics were considered comparable between the        HD-MEA plate and evaluate the performance of this assay
+two assays (MFR, network interburst interval, mean network       for concentration–response screening. We found that the
+burst duration, and network spike number) (Supplemental          BrainSphere MEA assay successfully exhibited spontaneous
+Table 4). We compared patterns of activity across all MEA        electrical activity across a 13-day recording window and
+endpoint measured in each model (Fig. 5A). Loperamide,           detected chemically induced changes in neural activity from
+domoic acid, methylmercury, deltamethrin, BDE- 47, and           a set of ten chemicals screened in multiple-concentration.
+dieldrin demonstrated similar bioactivity profiles in both       Two endpoint-selective control positives demonstrated
+models, decreasing endpoints that measured general and           perturbations in bioactivity occurring below the threshold
+network activity. Acetaminophen and amoxicillin demon-           of cytotoxicity in the BrainSphere MEA assay and an
+strated inactivity across all metrics in both models, indicat-   endpoint-selective control negative was inactive across all
+ing both assays demonstrate specificity, as these chemicals      ten MEA endpoints. Application of concentration–response
+were expected to be negative. As indicated above, sodium         modeling demonstrated the ability to derive bioactivity
+valproate was inactive in the BrainSphere MEA but was            and potency estimates using a 3D BrainSphere model on
+active in two network activity endpoints in the rNFA,            a HD-MEA, noting high baseline variability across most
+which was likely explained by differences in the maximum         endpoints. Bioactivity and potency results were compared
+2930                                                                                                Archives of Toxicology (2025) 99:2917–2935
+
+
+
+
+Fig. 5  Comparison of MEA BrainSphere assay and rNFA concen-            green/yellow indicating less potent values. Inactive curves are colored
+tration–response modeling results. A. Heatmap showing potency           yellow. B. Comparison of minimum potency (5 th percentile across
+results across the MEA endpoints (columns) for the ten tested chemi-    active hits) between the two assays. Solid line indicates the line of
+cals (rows) in the MEA BrainSphere (left) and the rNFA (right). The     unity and dotted lines indicate ± 0.5 log10 µM from the unity line.
+MEA BrainSphere comprised of 10 endpoints measuring general and         Upper left quadrant indicates chemicals that were more potent in the
+network activity (Categories) and the rNFA comprised of 17 end-         rNFA. C. Correlation matrix of bioactivity hit call determinations for
+points measuring general, network, and burst structure (Categories).    four endpoints that were measured in both assays with darker blue
+Color key values indicate the potency (­AC50 log10 µM) for each         indicating an increasing positive correlation coefficient
+active curve with dark blue indicating more potent values and lighter
+
+
+to an established MEA assay using a 2D rat cortical                     a valuable tool for evaluating neurotoxicity (Kosnik et al.
+cell model (rNFA), revealing relatively similar trends                  2020; McConnell et al. 2012; Strickland et al. 2018), and
+in bioactivity, with the rNFA estimating more potent                    developmental neurotoxicity (Brown et al. 2016; Frank
+minimum effects for 4/7 chemicals. These findings exhibit               et al. 2017b; Hogberg et al. 2011; Shafer 2019). During the
+a successful implementation of the HD-MEA technology                    development of these assays, human cells were not widely
+with a human iPSC-derived 3D BrainSpheres and inform                    available, expensive and did not exhibit consistent electrical
+the potential added value of a 3D human-relevant model                  activity on MEAs. More recently, the development of iPSCs
+to detect chemically induced changes in neural activity for             and new differentiation protocols have made human cells
+neurotoxicity hazard evaluation.                                        more attainable and have resulted in consistent performance
+   Primary cortical rat cultures, containing excitatory and             on MEAs (Tukker et al., 2016, 2018; Saavedra et al., 2021).
+inhibitory neurons as well as glial cells, have proven to be            It is hypothesized that NAMs using human-derived cell lines
+Archives of Toxicology (2025) 99:2917–2935                                                                                 2931
+
+hold greater potential in predicting human toxicological         concurrently in a single HD-MEA plate. Employing this
+effects compared to animal-based models. Human-relevant          novel approach allowed us to simultaneously record from
+NAMs, for instance, can inform human biology and provide         up to 25 BrainSpheres on a single well using MaxTwo 6-well
+mechanistic information that may be relevant to disease or       plates.
+sensitive populations, thereby offering a more comprehen-            Nevertheless, the methodology still faces challenges
+sive representation of human phenotypes. Here, we adapted        regarding the variability of the readout that need
+the MEA technology from traditional 2D rodent cultures to        addressing to improve the assay’s robustness for chemical
+3D human spheroids by employing a HD-MEA system and              screening. Indeed, some variability is expected due
+an analysis framework tailored for this application.             to the biological complexity of this model. However,
+   For years, in vitro studies have primarily relied on          variability may also be explained by some aspects of
+2D cultures; consequently, the development of various            the MEA recording. Although neural activity from the
+technologies and readouts has also been grounded in              BrainSphere model is relatively consistent across the
+monolayer cultures. Frequently, due to the complexity of         13-day recording window, high CVs of vehicle controls
+3D cultures, readouts are not always appropriately adapted.      suggest high variability across replicates. One contributing
+A notable example is the use of MEA systems, which have          factor to the variability may be the inclusion criteria
+primarily based their technology on the measurement              for neural activity. In this study, filtering criteria were
+of adherent brain tissue. Measuring 3D cultures presents         applied on an electrode level (MFR > 0.1 Hz and a spike
+challenges not encountered with 2D monolayers, as the wells      amplitude of > 20 µV), while no filters were applied to
+are not uniformly covered by a single layer of cells.            activity readouts from a whole BrainSphere. In the future,
+   In conventional MEA systems with fewer electrodes (e.g.,      applying filtering criteria at the level of the BrainSphere
+16–64 electrodes) per well, arranged at larger inter-electrode   may greatly improve replicate variability, such as setting
+distances (e.g., 100–200 µm), the positioned BrainSpheres        a minimum burst frequency threshold on day 0, prior
+might make contact with only one or two electrodes, which        to chemical exposure. Moreover, variability was likely
+drastically increase the variability between wells and           exacerbated by limitations from the assay plate format
+limits the functional readout for the analysis of network        with the 6-well HD-MEA. Typically, MEA chemical
+characteristics such as bursting and synchronous activity.       screening assays are performed on a 48-well plate that
+The HD-MEA system used in this study offers a solution to        allow for multiple controls wells per plate. Although wells
+this challenge due to the higher density of electrodes thereby   in this study contained ~ 15 technical replicates per well,
+facilitating greater numbers of electrodes in contact with the   each plate only had one vehicle control well, limiting the
+spheroids. This reduced spacing between electrodes in the        robustness of plate-by-plate normalization. Future work
+HD-MEA allowed for the sampling of individual spheroids          to decrease variability in controls, such as applying more
+with typically 50–150 tightly spaced electrodes, enhancing       stringent filtering criteria of BrainSphere baseline activity
+the study of network characteristics by recording multiple       or additional control wells per plate, may improve the
+neurons.                                                         robustness of this assay for chemical screening.
+   Another challenge with adapting the MEA system for                Comparative analysis of the BrainSphere MEA assay and
+a 3D cell model arises from the design of the standard           rNFA indicated that the rNFA was more sensitive to chemical
+MEA recording software. Typically, the recording software        perturbation for four out of seven chemicals active in both
+assumes that the cell model covers the entire electrode          assays and that the rNFA demonstrated more cytotoxic activity.
+array in the well, which includes the HD-MEA system              The differences in sensitivity could be due to both technical
+used in this study. However, in our experiments, which           and biological differences between the assays. Technically,
+involved plating multiple spheroids in each well, software       data from these two assays were collected on different MEA
+and analysis approaches geared towards 2D cultures do not        systems with known differences in electrode density, endpoint
+support the extraction of data from individual spheroids,        parameterization, and data acquisition and analysis workflows.
+thereby complicating the investigation of spheroid-specific      These differences likely have some impact on activity readouts;
+parameters. To address this, we used a ROI-based analysis        however, different MEA systems likely would not explain
+method capable of extracting metrics from up to 25               robust changes in neural activity. The BrainSphere MEA
+individual BrainSpheres per well, which allowed for the          assay demonstrated similar Z’ and SSMD values as the rNFA
+collection of data at the level of individual BrainSpheres.      assay, suggesting high variability may be common for neural
+This method is distinct from recent efforts to characterize      recordings and may not necessarily be explained by differences
+organoids on HD-MEAs (Cai et al. 2023; Schröter et al.           in the biological complexity of the model. We consider that the
+2022; Sharf et al. 2022) (Elliott et al. 2023) in that the       3D nature of the culture may be more adaptive to changes in
+analysis method described herein pioneers recording              neural activity due to its complex cytoarchitecture. Another
+from multiple organoids within well and between wells            possibility is that the BrainSphere model may be less sensitive
+2932                                                                                             Archives of Toxicology (2025) 99:2917–2935
+
+due to the inability of compounds to penetrate the center of the       and collaborators reported a mean potency of 3.53 µM, while we
+spheroid. However, BrainSpheres are ~ 300 µM in diameter, and,         observed 4.45 µM in our 3D cultures. In addition, the minimum
+nutrient diffusion issues have not been observed in spheroids          potency was 2.74 µM in the hNNF versus 1 µM in our assay,
+smaller than 500 µM in diameter (McMurtrey 2016; Takebe                indicating similar estimated potencies. Despite differences in the
+et al. 2014). Therefore, we believe that inadequate diffusion          cell models, plating time, exposure window and length, results
+of chemicals to the core of the BrainSpheres is an unlikely            from these two assays appear to be relatively comparable for this
+explanation for the lower sensitivity. Lower cytotoxicity              particular chemical. In the future, a more extensive comparison
+detection in the BrainSphere MEA assay compared to the rNFA            of human 2D vs 3D cultures on MEAs should be performed to
+may be explained by several factors, such as reduced uptake and        understand the relevance of using 3D cultures instead of classic
+reduction of resazurin dye due to cell compactness (Walzl et al.       monolayers for this assay. It could also be valuable to generate a
+2014) or perhaps due to differing number of BrainSpheres per           3D rat NNF model to study the contribution of the 3D structure
+well. Future work to evaluate cytotoxicity detection limits of the     to the assay itself.
+resazurin assay or alternative cytotoxicity detection methods for          Ongoing assay evaluation and refinement, such as
+the BrainSphere model should be considered.                            increasing number of replicates, implementation of baseline
+    Differences in sensitivity may also be explained by biological     activity filtering, improvement of BrainSphere adhesion
+differences between the assays. For example, the maturity of           to the HD-MEA plate, and continued optimization of
+the cells may play a role in functional differences, with the          neural metric data acquisition parameters, will continue to
+chemical exposure in the rNFA starting on postnatal day 0              improve the robustness of the assay for chemical screening.
+(the day the rat cortical neurons are harvested and plated)            Moreover, testing of a larger and diverse chemical set,
+compared in the BrainSphere MEA in which the chemical                  targeting neuro-relevant pathways, will permit comparisons
+exposure started on 7-week-old iPSCs. Moreover, although the           with other NAMs and further inform the added value of
+two models comprised mostly similar cell types, the functional         the BrainSphere MEA assays as a more complex, human-
+role of the cells may be different in each cell model due to           relevant biological system for neurotoxicity screening.
+differences in cell–cell or cell–environment interactions. The
+rNFA was observed to be more sensitive compared to another
+human MEA model, the human neural network formation assay
+                                                                       Conclusion
+(hNNF) (Bartmann et al. 2023), which comprised of a similar
+co-culture of iPSC-derived excitatory and inhibitory neurons,
+                                                                       In recent years, a consensus has emerged among scientists
+and primary human astrocytes (described in more detail below).
+                                                                       from academia, industry, and regulatory agencies worldwide
+These findings together indicate that species differences cannot
+                                                                       on the need for a standardized in vitro testing strategy.
+be ruled out as a contributing factor, suggesting that the human
+                                                                       The objective is to facilitate more cost-effective and swift
+cell model may be more resistant to chemical perturbation
+                                                                       generation of data for toxicological evaluations that also
+compared to a rat model. We also consider reproducibility of
+                                                                       incorporates biology that is relevant to humans. The data
+cellular composition and function between BrainSpheres. Our
+                                                                       presented herein demonstrate that the BrainSphere MEA
+findings indicate functional variability between biological
+                                                                       assay with further improvements could be developed into a
+replicates and minimal differences from immunohistochemical
+                                                                       viable screening assay that could either be used as a primary
+readouts (data not shown); however, additional work is needed
+                                                                       screen or in conjunction with the rNFA as part of a tiered
+to fully characterize reproducibility across experiments, cell line,
+                                                                       screening approach where hits in the rNFA are confirmed
+and laboratories. Improving variability in controls, screening of
+                                                                       and further characterized in the human BrainSphere assay
+additional compounds, and evaluation of model reproducibility
+                                                                       (e.g., measuring axonal conductance rates, and axon tracking
+will provide insight into whether these two MEA models may
+                                                                       and/or evaluation of brain regions outside the cortex through
+provide complementary readouts for neurotoxicity hazard
+                                                                       brain region specific differentiation). This model holds the
+evaluation.
+                                                                       potential to minimize interspecies differences and advance
+    In an effort to compare the 3D BrainSphere MEA assay
+                                                                       towards animal-free assays. The assay was able to detect
+to a 2D hNNF assay (Bartmann et al. 2023), we compared
+                                                                       activity in both positive assay control chemicals as well
+bioactivity results for deltamethrin (the only chemical that was
+                                                                       as in a small set of training compounds, while negative
+tested in both assays). In the hNNF, the 2D cultures matured on
+                                                                       assay control and some training compounds were without
+an MEA plate for 7 days prior to chemical exposure, at which
+                                                                       activity. While additional work needs to be done to improve
+time the chemical was added, and activity was recorded weekly
+                                                                       the variability of the assay and to test larger numbers of
+for 28 days (24 h prior to recordings a washout was performed).
+                                                                       chemicals, the results of this proof-of-concept study strongly
+The hNNF co-culture was similarly derived from a human iPSC-
+                                                                       support moving forward with development of this assay.
+based model but did not include oligodendrocytes. In comparing
+the mean potency of deltamethrin from both assays, Bartmann
+Archives of Toxicology (2025) 99:2917–2935                                                                                                          2933
+
+Supplementary Information The online version contains supplemen-                Ethical approval Experiments were conducted using an iPSC line
+tary material available at https://​doi.​org/​10.​1007/​s00204-​025-​04043-x.   derived from commercially obtained fibroblasts. This cell line is cov-
+                                                                                ered by the appropriate licensing for scientific research applications. As
+Author contributions Kelly E. Carstens performed data analysis and              a result, ethical approval, consent to participate, and consent to publish
+comparison with EPA data. She contributed significantly to the writing,         were not required for this study.
+revision, and figure generation for the manuscript. Elena Gronskaya
+developed the analysis framework specifically designed for this                 Consent to participate Not applicable.
+application. She also revised the manuscript and contributed to the
+creation of several figures. David Jaeckel assisted with the manuscript         Consent to publish Not applicable.
+revision and contributed to the development of the analysis framework.
+Jessica Bertoli contributed to conducting some of the electrical activity
+                                                                                Open Access This article is licensed under a Creative Commons
+recordings used in generating the manuscript figures. Kelvin Ramirez
+                                                                                Attribution 4.0 International License, which permits use, sharing,
+Cuevas was instrumental in establishing the protocol and performed
+                                                                                adaptation, distribution and reproduction in any medium or format,
+most of the cytotoxicity assays used in the manuscript. Julien Dorier
+                                                                                as long as you give appropriate credit to the original author(s) and the
+converted data obtained from the MaxWell system into a format
+                                                                                source, provide a link to the Creative Commons licence, and indicate
+compatible with the EPA data analysis pipeline, enabling comparison
+                                                                                if changes were made. The images or other third party material in this
+of UNIL data with EPA data. Shan Wang have contributed by
+                                                                                article are included in the article's Creative Commons licence, unless
+generating the cell cultures and sample preparation for the RNA single
+                                                                                indicated otherwise in a credit line to the material. If material is not
+cell seq. David Lopez-Rodriguez has performed the transcriptomic
+                                                                                included in the article's Creative Commons licence and your intended
+analysis and interpretation. Timothy J. Shafer contributed to the
+                                                                                use is not permitted by statutory regulation or exceeds the permitted
+project’s conceptualization, significantly supported manuscript writing,
+                                                                                use, you will need to obtain permission directly from the copyright
+and reviewed the work of other authors. Marie-Gabrielle Zurich was
+                                                                                holder. To view a copy of this licence, visit http://​creat​iveco​mmons.​
+involved in the conceptualization of the project and facilitated financial
+                                                                                org/​licen​ses/​by/4.​0/.
+support. David Pamies conceptualized the project, conducted most of
+the electrical activity measurements, supervised the work of Kelvin
+and Jessica, wrote the initial manuscript draft, and generated several
+figures.
+
+Funding Open access funding provided by University of Lausanne.
+                                                                                References
+This work was funded by the Swiss Centre for Applied Human
+Toxicology (SCAHT), under the AP20 - 4 additional grant: Evaluation             Adashi EY, O’Mahony DP, Cohen IG (2023) The FDA modernization
+of Multi-well Microelectrode Arrays (MEA) for Neurotoxicity                         act 2.0: drug testing in animals is rendered optional. Am J Med
+Screening in a 3D Human Brain iPSC-derived Model Using a Chemical                   136(9):853–854. https://​doi.​org/​10.​1016/j.​amjmed.​2023.​03.​033
+Training Set, and by the NOVARTIS Foundation for Medical-                       Aschner M, Ceccatelli S, Daneshian M et al (2017) Reference com-
+Biological Research grant: A 3D Human iPSC-derived Brain Model                      pounds for alternative test methods to indicate developmental
+Coupled to Multi-well Microelectrode Arrays (MEA) to Improve                        neurotoxicity (DNT) potential of chemicals: example lists and
+In Vitro Neurotoxicity Screening.                                                   criteria for their selection and use. Altex 34(1):49–74. https://​
+                                                                                    doi.​org/​10.​14573/​altex.​16042​01
+Data availability Supplementary tables containing key data are                  Bal-Price A, Hogberg HT, Crofton KM et al (2018) Recommen-
+provided with this publication. The full raw dataset is available from              dation on test readiness criteria for new approach methods in
+the authors upon reasonable request.                                                toxicology: exemplified for developmental neurotoxicity. Altex
+                                                                                    35(3):306–352. https://​doi.​org/​10.​14573/​altex.​17120​81
+                                                                                Bartmann K, Bendt F, Donmez A et al (2023) A human iPSC-based
+Declarations                                                                        in vitro neural network formation assay to investigate neurode-
+                                                                                    velopmental toxicity of pesticides. Altex 40(3):452–470. https://​
+Conflict of interest David Pamies is a named inventor on a patent held
+                                                                                    doi.​org/​10.​14573/​altex.​22060​31
+by Johns Hopkins University for the production of mini-brains (also
+                                                                                Berdondini L, Imfeld K, Maccione A et al (2009) Active pixel sensor
+known as BrainSpheres), which is licensed to AxoSim, New Orleans,
+                                                                                    array for high spatio-temporal resolution electrophysiological
+LA, USA. Elena Gronskaya and David Jaeckel were employed by
+                                                                                    recordings from single cell to large scale neuronal networks.
+MaxWell Biosystems at the time of this work. The company devel-
+                                                                                    Lab Chip 9(18):2644–2651. https://​doi.​org/​10.​1039/​b9073​94a
+oped the Microelectrode Array System used in the manuscript. The
+                                                                                Bertotti G, Velychko D, Dodel N, et al. (2014) A CMOS-based sen-
+US EPA authors declare no potential conflict of interest with respect to
+                                                                                    sor array for in-vitro neural tissue interfacing with 4225 record-
+research, authorship, and/or publication of this article. The authors de-
+                                                                                    ing sites and 1024 stimulation sites
+clare no known competing financial interests or personal relationships
+                                                                                Bray MA, Carpenter A, Imaging Platform BIoMIT, Harvard (2004)
+that could have appeared to influence the work reported in this article.
+                                                                                    Advanced Assay Development Guidelines for Image-Based
+The US EPA through its Office of Research and Development has sub-
+                                                                                    High Content Screening and Analysis. In: Markossian S, Gross-
+jected this article to agency administrative review and approved it for
+                                                                                    man A, Brimacombe K, et al. (eds) Assay Guidance Manual.
+publication. Mention of trade names or commercial products does not
+                                                                                    Eli Lilly & Company and the National Center for Advancing
+constitute endorsement for use. The views expressed in this article are
+                                                                                    Translational Sciences, Bethesda (MD)
+those of the authors and do not necessarily reflect the views or policies
+                                                                                Brown JP, Hall D, Frank CL, Wallace K, Mundy WR, Shafer TJ
+of the US EPA. Experiments were conducted using an iPSC line de-
+                                                                                    (2016) Editor’s highlight: evaluation of a microelectrode
+rived from commercially obtained fibroblasts. This cell line is covered
+                                                                                    array-based assay for neural network ontogeny using training
+by the appropriate licensing for scientific research applications. As a
+                                                                                    set chemicals. Toxicol Sci 154(1):126–139. https://​doi.​org/​10.​
+result, ethical approval, consent to participate, and consent to publish
+                                                                                    1093/​toxsci/​kfw147
+were not required for this study.
+2934                                                                                                          Archives of Toxicology (2025) 99:2917–2935
+
+Cai H, Ao Z, Tian C et al (2023) Brain organoid reservoir computing             Hogberg HT, Sobanski T, Novellino A, Whelan M, Weiss DG, Bal-
+     for artificial intelligence. Nature Electronics 6(12):1032–1039.                 Price AK (2011) Application of micro-electrode arrays (MEAs) as
+     https://​doi.​org/​10.​1038/​s41928-​023-​01069-w                                an emerging technology for developmental neurotoxicity: evalu-
+Carstens KE, Carpenter AF, Martin MM, Harrill JA, Shafer TJ, Paul                     ation of domoic acid-induced effects in primary cultures of rat
+     Friedman K (2022) Integrating data from in vitro new approach                    cortical neurons. Neurotoxicology 32(1):158–168. https://​doi.​org/​
+     methodologies for developmental neurotoxicity. Toxicol Sci                       10.​1016/j.​neuro.​2010.​10.​007
+     187(1):62–79. https://​doi.​org/​10.​1093/​toxsci/​kfac0​18                ICCVAM (2024) Validation, Qualification, and Regulatory Accept-
+Cattaneo I, Astuto MC, Liem D, Tarazona JV (2022) Integrating new                     ance of New Approach Methodologies. VWG_Report(VWG_
+     approach methodologies in food safety assessments. Ongoing                       Report_27Feb2024_FD_508) https://​doi.​org/​10.​22427/​NICEA​
+     EFSA Case Studies. Toxicol Lett 368:S288–S289. https://​doi.​                    TM-2
+     org/​10.​1016/j.​toxlet.​2022.​07.​757                                     Jo J, Xiao Y, Sun AX et al (2016) Midbrain-like organoids from human
+Cattaneo I, Astuto MC, Binaglia M et al (2023) Implementing new                       pluripotent stem cells contain functional dopaminergic and neu-
+     approach methodologies (NAMs) in food safety assessments:                        romelanin-producing neurons. Cell Stem Cell 19(2):248–257.
+     strategic objectives and actions taken by the European Food                      https://​doi.​org/​10.​1016/j.​stem.​2016.​07.​005
+     Safety Authority. Trends Food Sci Tech 133:277–290. https://​              Johnstone AFM, Gross GW, Weiss DG, Schroeder OHU, Gramowski
+     doi.​org/​10.​1016/j.​tifs.​2023.​02.​006                                        A, Shafer TJ (2010) Microelectrode arrays: a physiologically
+Centeno EGZ, Cimarosti H, Bithell A (2018) 2D versus 3D human                         based neurotoxicity testing platform for the 21st century. Neuro-
+     induced pluripotent stem cell-derived cultures for neurodegen-                   toxicology 31(4):331–350. https://​doi.​org/​10.​1016/j.​neuro.​2010.​
+     erative disease modelling. Mol Neurodegener 13(1):27. https://​                  04.​001
+     doi.​org/​10.​1186/​s13024-​018-​0258-4                                    Judson R, Richard A, Dix DJ et al (2009) The toxicity data land-
+Chesnut M, Paschoud H, Repond C et al (2021) Human IPSC-derived                       scape for environmental chemicals. Environ Health Perspect
+     model to study myelin disruption. Int J Mol Sci. https://​doi.​org/​             117(5):685–695. https://​doi.​org/​10.​1289/​ehp.​08001​68
+     10.​3390/​ijms2​21794​73                                                   Kosnik MB, Strickland JD, Marvel SW et al (2020) Concentration-
+Chiang CH, Su Y, Wen Z et al (2011) Integration-free induced pluri-                   response evaluation of ToxCast compounds for multivariate activ-
+     potent stem cells derived from schizophrenia patients with a                     ity patterns of neural network function. Arch Toxicol 94(2):469–
+     DISC1 mutation. Mol Psychiatr 16(4):358–360. https://​doi.​org/​                 484. https://​doi.​org/​10.​1007/​s00204-​019-​02636-x
+     10.​1038/​mp.​2011.​13                                                     Lancaster MA, Renner M, Martin CA et al (2013) Cerebral organoids
+Costa LG, Giordano G, Guizzetti M, Vitalone A (2008) Neurotoxic-                      model human brain development and microcephaly. Nature
+     ity of pesticides: a brief review. Front Biosci 13:1240–1249.                    501(7467):373–379. https://​doi.​org/​10.​1038/​natur​e12517
+     https://​doi.​org/​10.​2741/​2758                                          Landrigan PJ et al (2016) Health consequences of environmental expo-
+Crofton KM, Mundy WR, Lein PJ et al (2011) Developmental neu-                         sures: changing global patterns of exposure and disease. Ann Glob
+     rotoxicity testing: recommendations for developing alternative                   Health 82(1):10–9
+     methods for the screening and prioritization of chemicals. Altex           Martin MM, Baker NC, Boyes WK et al (2022) An expert-driven
+     28(1):9–15                                                                       literature review of “negative” chemicals for developmental
+Elliott MAT, Schweiger HE, Robbins A et al (2023) Internet-connected                  neurotoxicity (DNT) in vitro assay evaluation. Neurotoxicol
+     cortical organoids for project-based stem cell and neuroscience                  Teratol 93:107117. https://​doi.​org/​10.​1016/j.​ntt.​2022.​107117
+     education. eNeuro. https://​doi.​org/​10.​1523/​ENEURO.​0308-​23.​         Martin MM, Carpenter AF, Shafer TJ, Paul Friedman K, Carstens KE
+     2023                                                                             (2024) Chemical effects on neural network activity: Comparison
+Eskes C, Juillerat-Jeanneret L, Leuba G, Honegger P, Monnet-Tschudi                   of acute versus network formation exposure in microelectrode
+     F (2003) Involvement of microglia-neuron interactions in the                     array assays. Toxicology 505:153842. https://​doi.​org/​10.​1016/j.​
+     tumor necrosis factor-alpha release, microglial activation, and                  tox.​2024.​153842
+     neurodegeneration induced by trimethyltin. J Neurosci Res                  Matthews RA (2008) Medical progress depends on animal models—
+     71(4):583–590. https://​doi.​org/​10.​1002/​jnr.​10508                           doesn’t it? J R Soc Med 101(2):95–98. https://​doi.​org/​10.​1258/​
+EU (2013) REGULATION (EC) No 1223/2009 OF THE EUROPEAN                                jrsm.​2007.​070164
+     PARLIAMENT AND OF THE COUNCIL.                                             McConnell ER, McClain MA, Ross J, Lefew WR, Shafer TJ (2012)
+Feshuk M, Kolaczkowski L, Dunham K et al (2023) The ToxCast pipe-                     Evaluation of multi-well microelectrode arrays for neurotoxic-
+     line: updates to curve-fitting approaches and database structure.                ity screening using a chemical training set. Neurotoxicology
+     Front Toxicol 5:1275980. https://​doi.​org/​10.​3389/​ftox.​2023.​12759​         33(5):1048–1057. https://​doi.​org/​10.​1016/j.​neuro.​2012.​05.​001
+     80                                                                         McMurtrey RJ (2016) Analytic models of oxygen and nutrient dif-
+Frank CL, Brown JP, Wallace K, Mundy WR, Shafer TJ (2017a)                            fusion, metabolism dynamics, and architecture optimization
+     From the cover: developmental neurotoxicants disrupt activity                    in three-dimensional tissue constructs with applications and
+     in cortical networks on microelectrode arrays: results of screen-                insights in cerebral organoids. Tissue Eng Part C Methods
+     ing 86 compounds during neural network formation. Toxicol Sci                    22(3):221–249. https://​doi.​org/​10.​1089/​ten.​TEC.​2015.​0375
+     160(1):121–135. https://​doi.​org/​10.​1093/​toxsci/​kfx169                Muguruma K, Nishiyama A, Kawakami H, Hashimoto K, Sasai Y
+Gerber LS, van Melis LVJ, van Kleef R, de Groot A, Westerink RHS                      (2015) Self-organization of polarized cerebellar tissue in 3D
+     (2021) Culture of rat primary cortical cells for microelectrode                  culture of human pluripotent stem cells. Cell Rep 10(4):537–
+     array (MEA) recordings to screen for acute and developmental                     550. https://​doi.​org/​10.​1016/j.​celrep.​2014.​12.​051
+     neurotoxicity. Curr Protoc 1(6):e158. https://​doi.​org/​10.​1002/​        Muller J, Ballini M, Livi P et al (2015) High-resolution CMOS MEA
+     cpz1.​158                                                                        platform to study neurons at subcellular, cellular, and network
+Hartmann J, Henschel N, Bartmann K et al (2023) Molecular and func-                   levels. Lab Chip 15(13):2767–2780. https://​doi.​org/​10.​1039/​
+     tional characterization of different brainsphere models for use in               c5lc0​0133a
+     neurotoxicity testing on microelectrode arrays. Cells. https://​doi.​      Novellino A, Scelfo B, Palosaari T et al (2011) Development of
+     org/​10.​3390/​cells​12091​270                                                   micro-electrode array based tests for neurotoxicity: assessment
+Haycock JW (2011) 3D cell culture: a review of current approaches and                 of interlaboratory reproducibility with neuroactive chemicals.
+     techniques. Methods Mol Biol (Clifton, NJ) 695:1–15. https://​doi.​              Front Neuroeng 4:4. https://​doi.​org/​10.​3389/​fneng.​2011.​00004
+     org/​10.​1007/​978-1-​60761-​984-0_1
+Archives of Toxicology (2025) 99:2917–2935                                                                                                           2935
+
+NRC (2007) Toxicity testing in the twenty-first century: a vision and           Strickland JD, Martin MT, Richard AM, Houck KA, Shafer TJ (2018)
+     a strategy. The National Academies Press                                        Screening the ToxCast phase II libraries for alterations in net-
+Nunes C, Singh P, Mazidi Z et al (2022) An in vitro strategy using                   work function using cortical neurons grown on multi-well micro-
+     multiple human induced pluripotent stem cell-derived models                     electrode array (mwMEA) plates. Arch Toxicol 92(1):487–500.
+     to assess the toxicity of chemicals: A case study on paraquat.                  https://​doi.​org/​10.​1007/​s00204-​017-​2035-5
+     Toxicol in Vitro. https://​doi.​org/​10.​1016/j.​tiv.​2022.​105333         Takebe T, Zhang RR, Koike H et al (2014) Generation of a vascu-
+OECD (2023) Initial Recommendations on Evaluation of Data                            larized and functional human liver from an iPSC-derived organ
+     from the Developmental Neurotoxicity (DNT) In-Vitro Test-                       bud transplant. Nat Protoc 9(2):396–409. https://​doi.​org/​10.​1038/​
+     ing Battery. In. https://​o ne.​o ecd.​o rg/​d ocum​e nt/​E NV/​C BC/​          nprot.​2014.​020
+     MONO(2023)​13/​en/​pdf                                                     Tsuji R, Crofton KM (2012) Developmental neurotoxicity guideline
+Pamies D, Barreras P, Block K et al (2017) A human brain micro-                      study: issues with methodology, evaluation and regulation. Con-
+     physiological system derived from induced pluripotent                           genit Anom (Kyoto) 52(3):122–128. https://​doi.​org/​10.​1111/j.​
+     stem cells to study neurological diseases and toxicity. Altex                   1741-​4520.​2012.​00374.x
+     34(3):362–376. https://​doi.​org/​10.​14573/​altex.​16091​22               Tukker AM et al (2016) Is the time right for in vitro neurotoxicity test-
+Pamies D, Block K, Lau P et al (2018a) Rotenone exerts develop-                      ing using human iPSC-derived neurons? ALTEX 33(3):261–271
+     mental neurotoxicity in a human brain spheroid model. Toxicol              Tukker AM et al (2018) Human iPSC-derived neuronal models for
+     Appl Pharm 354:101–114. https://​doi.​org/​10.​1016/j.​taap.​2018.​             in vitro neurotoxicity assessment. Neurotoxicol 67:215–225
+     02.​003                                                                    van Vliet E, Stoppini L, Balestrino M et al (2007) Electrophysiologi-
+Pamies D, Block K, Lau P et al (2018b) Rotenone exerts developmen-                   cal recording of re-aggregating brain cell cultures on multi-elec-
+     tal neurotoxicity in a human brain spheroid model. Toxicol Appl                 trode arrays to detect acute neurotoxic effects. Neurotoxicology
+     Pharmacol 354:101–114. https://​doi.​org/​10.​1016/j.​taap.​2018.​02.​          28(6):1136–1146. https://​doi.​org/​10.​1016/j.​neuro.​2007.​06.​004
+     003                                                                        Vassallo A, Chiappalone M, De Camargos LR et al (2017) A multi-lab-
+Pamies D, Wiersma D, Katt ME et al (2022) Human IPSC 3D brain                        oratory evaluation of microelectrode array-based measurements of
+     model as a tool to study chemical-induced dopaminergic neuronal                 neural network activity for acute neurotoxicity testing. Neurotoxi-
+     toxicity. Neurobiol Dis 169:105719. https://​doi.​org/​10.​1016/j.​nbd.​        cology 60:280–292. https://​doi.​org/​10.​1016/j.​neuro.​2016.​03.​019
+     2022.​105719                                                               Walzl A, Unger C, Kramer N et al (2014) The resazurin reduction assay
+Paparella M, Bennekou SH, Bal-Price A (2020) An analysis of the                      can distinguish cytotoxic from cytostatic compounds in spheroid
+     limitations and uncertainties of in vivo developmental neurotoxic-              screening assays. J Biomol Screen 19(7):1047–1059. https://​doi.​
+     ity testing and assessment to identify the potential for alternative            org/​10.​1177/​10870​57114​532352
+     approaches. Reprod Toxicol (Elmsford, NY) 96:327–336. https://​            Wen ZX, Nguyen HN, Guo ZY et al (2014) Synaptic dysregulation in a
+     doi.​org/​10.​1016/j.​repro​tox.​2020.​08.​002                                  human iPS cell model of mental disorders. Nature 515(7527):414.
+Pasca AM, Sloan SA, Clarke LE et al (2015) Functional cortical neu-                  https://​doi.​org/​10.​1038/​natur​e13716
+     rons and astrocytes from human pluripotent stem cells in 3D cul-           Zhang D, Pekkanen-Mattila M, Shahsavani M, Falk A, Teixeira AI,
+     ture. Nat Methods 12(7):671–678. https://​doi.​org/​10.​1038/​nmeth.​           Herland A (2014) A 3D Alzheimer’s disease culture model and
+     3415                                                                            the induction of P21-activated kinase mediated sensing in iPSC
+Plummer S, Wallace S, Ball G et al (2019) A Human iPSC-derived 3D                    derived neurons. Biomaterials 35(5):1420–1428. https://​doi.​org/​
+     platform using primary brain cancer cells to study drug develop-                10.​1016/j.​bioma​teria​ls.​2013.​11.​028
+     ment and personalized medicine. Sci Rep-Uk 9:1407. https://​doi.​          Zhong X, Harris G, Smirnova L, Zufferey V, Sá RD, Baldino Russo F,
+     org/​10.​1038/​s41598-​018-​38130-0                                             Baleeiro Beltrao Braga PC, Chesnut M, Zurich MG, Hogberg HT,
+Sachana M, Shafer TJ, Terron A (2021) Toward a better testing para-                  Hartung T (2020) Antidepressant paroxetine exerts developmental
+     digm for developmental neurotoxicity: OECD efforts and regu-                    neurotoxicity in an iPSC-derived 3D human brain model. Front
+     latory considerations. Biology (Basel). https://​doi.​org/​10.​3390/​           Cell Neurosci 14:25. https://​doi.​org/​10.​3389/​fncel.​2020.​00025
+     biolo​gy100​20086                                                          Zurich MG, Eskes C, Honegger P, Berode M, Monnet-Tschudi F (2002)
+Saavedra L et al (2021) Comparison of acute effects of neurotoxic com-               Maturation-dependent neurotoxicity of lead acetate in vitro: impli-
+     pounds on network activity in human and rodent neural cultures.                 cation of glial reactions. J Neurosci Res 70(1):108–116. https://​
+     Toxicol Sci 180(2):295–312                                                      doi.​org/​10.​1002/​jnr.​10367
+Schröter M, Wang C, Terrigno M et al (2022) Functional imaging of               Zurich MG, Honegger P, Schilter B, Costa LG, Monnet-Tschudi F
+     brain organoids using high-density microelectrode arrays. MRS                   (2004) Involvement of glial cells in the neurotoxicity of parathion
+     Bull 47(6):530–544. https://​doi.​org/​10.​1557/​s43577-​022-​00282-w           and chlorpyrifos. Toxicol Appl Pharmacol 201(2):97–104. https://​
+Shafer TJ (2019) Application of microelectrode array approaches to                   doi.​org/​10.​1016/j.​taap.​2004.​05.​003
+     neurotoxicity testing and screening. Adv Neurobiol 22:275–297.
+     https://​doi.​org/​10.​1007/​978-3-​030-​11135-9_​12                       Publisher's Note Springer Nature remains neutral with regard to
+Shafer TJ, Brown JP, Lynch B, Davila-Montero S, Wallace K, Friedman             jurisdictional claims in published maps and institutional affiliations.
+     KP (2019) Evaluation of chemical effects on network formation
+     in cortical neurons grown on microelectrode arrays. Toxicol Sci
+     169(2):436–455. https://​doi.​org/​10.​1093/​toxsci/​kfz052
+Sharf T, van der Molen T, Glasauer SMK et al (2022) Functional
+     neuronal circuitry and oscillatory dynamics in human brain
+     organoids. Nat Commun 13(1):4403. https://​doi.​org/​10.​1038/​
+     s41467-​022-​32115-4
+Sheffield T, Brown J, Davidson S, Friedman KP, Judson R (2022)
+     tcplfit2: an R-language general purpose concentration-response
+     modeling package. Bioinformatics 38(4):1157–1158. https://​doi.​
+     org/​10.​1093/​bioin​forma​tics/​btab7​79
+

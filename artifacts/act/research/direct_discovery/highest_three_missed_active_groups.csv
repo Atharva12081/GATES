@@ -1,0 +1,3 @@
+source,run_id,compound_group,reference_active,called_active
+legacy_epa,TC::Piperonyl butoxide,piperonyl butoxide,True,False
+legacy_epa,TC::Thiacloprid,thiacloprid,True,False

@@ -1,0 +1,29 @@
+{
+  "chemicals": 170,
+  "fold_differences": {
+    "1": 0.12328088840043051,
+    "2": 0.19917901253071746,
+    "3": 0.2266437744382957,
+    "4": 0.1520456220621119
+  },
+  "fold_wins": 0,
+  "gate": "NO-GO",
+  "gates_vs_anchorboost": {
+    "ci95": [
+      0.13237992959884617,
+      0.23272386047833796
+    ],
+    "fraction_improved": 0.1411764705882353,
+    "mean_difference": 0.1754996027563406,
+    "n_chemicals": 170
+  },
+  "interpolation_replay_max_abs_gap": 1.3295504674992742e-07,
+  "means": {
+    "anchorboost": 1.145543773892102,
+    "gates_rank": 1.3210433766484426,
+    "interpolation_replay": 1.3102419455876653,
+    "loglinear_interp": 1.3102419471740723
+  },
+  "status": "diagnostic",
+  "subset": "exactly seven concentration levels; public folds 1-4; k=3"
+}

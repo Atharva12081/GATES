@@ -1,0 +1,50 @@
+{
+  "review_date": "2026-11-29",
+  "competition": "AI4S Open Innovation AI for Life Science",
+  "official_winners_url": "https://www.kaggle.com/competitions/ai-4-s-open-innovation-artificial-intelligence-for-life-scien/hackathon-winners",
+  "winners": [
+    {
+      "prize": 1,
+      "project": "More screening decisions from fewer measurements",
+      "method": "AnchorBoost",
+      "report_ref": "v1.1.0",
+      "release_published": "2026-10-09"
+    },
+    {
+      "prize": 2,
+      "project": "Orgalyst",
+      "report_pages": 21
+    },
+    {
+      "prize": 3,
+      "project": "Hodgkin’s Razor",
+      "report_commit": "b42736583412a23090f61925e2e4f7b8777c5460"
+    }
+  ],
+  "outputs": {
+    "writeup": "../../docs/act/KAGGLE_WRITEUP.md",
+    "preview": "../../docs/act/KAGGLE_WRITEUP.html",
+    "comparison": "WINNERS_REVIEW.md"
+  },
+  "verification": {
+    "core_verifier": "passed",
+    "table_values": "matched canonical CSVs",
+    "writeup_words": 1265,
+    "figures": 3,
+    "local_links_checked": 6,
+    "missing_links": 0,
+    "rendered_images_loaded": 3,
+    "original_preserved": true,
+    "preview_server_stopped": true
+  },
+  "publication": {
+    "historical_kaggle_entry_changed": false,
+    "public_repository_changed": false
+  },
+  "limitations": [
+    "No private judge feedback was available; reasons for awards are inferred from public evidence.",
+    "Winner training runs were not independently reproduced.",
+    "Demo video sampling was partial and no full transcript was available.",
+    "No new GATES model or outcome experiment was run."
+  ]
+}

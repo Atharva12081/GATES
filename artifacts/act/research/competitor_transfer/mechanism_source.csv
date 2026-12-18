@@ -1,0 +1,3 @@
+source,rows,true_effects,gates_calls,gates_tp,gates_fp,agreement_calls,agreement_tp,agreement_fp,gates_precision,agreement_precision,false_discoveries_removed,true_effect_calls_removed
+legacy_epa,1120,142,97,75,22,89,72,17,0.7731958762886598,0.8089887640449438,5,3
+phase1_external,576,127,86,77,9,77,73,4,0.8953488372093024,0.948051948051948,5,4

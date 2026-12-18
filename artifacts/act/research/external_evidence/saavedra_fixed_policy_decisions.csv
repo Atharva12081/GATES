@@ -1,0 +1,73 @@
+policy,compound,species,reference_effect,confirmed_effect,unresolved,selected_conditions,replicate_observations
+top3,Amoxicillin,human,True,True,False,3,18
+top3,Amoxicillin,rat,False,False,True,3,18
+top3,Bicuculline (BIC),human,True,True,False,3,13
+top3,Bicuculline (BIC),rat,True,True,False,3,9
+top3,Cypermethrin,human,True,True,False,3,17
+top3,Cypermethrin,rat,True,True,False,3,18
+top3,Deltamethrin,human,True,True,False,3,15
+top3,Deltamethrin,rat,True,True,False,3,9
+top3,Dieldrin,human,True,True,False,3,18
+top3,Dieldrin,rat,True,True,False,3,17
+top3,Esfenvalerate,human,True,False,True,3,18
+top3,Esfenvalerate,rat,True,True,False,3,18
+top3,Glyphosate,human,True,True,False,3,17
+top3,Glyphosate,rat,True,True,False,3,9
+top3,Lindane,human,True,True,False,3,14
+top3,Lindane,rat,False,False,True,3,9
+top3,Permethrin,human,True,True,False,3,14
+top3,Permethrin,rat,False,False,True,3,9
+top3,Picrotoxin (PTX),human,True,True,False,3,18
+top3,Picrotoxin (PTX),rat,True,True,False,3,18
+top3,Salicylic Acid,human,True,True,False,3,17
+top3,Salicylic Acid,rat,True,True,False,3,18
+top3,Tributyltin,human,True,True,False,3,16
+top3,Tributyltin,rat,True,True,False,3,6
+maximin,Amoxicillin,human,True,True,False,3,16
+maximin,Amoxicillin,rat,False,False,True,3,18
+maximin,Bicuculline (BIC),human,True,True,False,3,15
+maximin,Bicuculline (BIC),rat,True,False,True,3,9
+maximin,Cypermethrin,human,True,True,False,3,17
+maximin,Cypermethrin,rat,True,True,False,3,17
+maximin,Deltamethrin,human,True,True,False,3,17
+maximin,Deltamethrin,rat,True,True,False,3,9
+maximin,Dieldrin,human,True,True,False,3,18
+maximin,Dieldrin,rat,True,True,False,3,16
+maximin,Esfenvalerate,human,True,True,False,3,18
+maximin,Esfenvalerate,rat,True,True,False,3,18
+maximin,Glyphosate,human,True,True,False,3,15
+maximin,Glyphosate,rat,True,True,False,3,9
+maximin,Lindane,human,True,True,False,3,14
+maximin,Lindane,rat,False,False,True,3,8
+maximin,Permethrin,human,True,True,False,3,14
+maximin,Permethrin,rat,False,False,True,3,9
+maximin,Picrotoxin (PTX),human,True,True,False,3,18
+maximin,Picrotoxin (PTX),rat,True,True,False,3,18
+maximin,Salicylic Acid,human,True,True,False,3,17
+maximin,Salicylic Acid,rat,True,True,False,3,17
+maximin,Tributyltin,human,True,True,False,3,17
+maximin,Tributyltin,rat,True,True,False,3,7
+low3,Amoxicillin,human,True,True,False,3,18
+low3,Amoxicillin,rat,False,False,True,3,18
+low3,Bicuculline (BIC),human,True,True,False,3,14
+low3,Bicuculline (BIC),rat,True,False,True,3,9
+low3,Cypermethrin,human,True,True,False,3,17
+low3,Cypermethrin,rat,True,False,True,3,16
+low3,Deltamethrin,human,True,True,False,3,17
+low3,Deltamethrin,rat,True,False,True,3,9
+low3,Dieldrin,human,True,True,False,3,18
+low3,Dieldrin,rat,True,False,True,3,17
+low3,Esfenvalerate,human,True,True,False,3,18
+low3,Esfenvalerate,rat,True,False,True,3,16
+low3,Glyphosate,human,True,True,False,3,13
+low3,Glyphosate,rat,True,False,True,3,9
+low3,Lindane,human,True,True,False,3,15
+low3,Lindane,rat,False,False,True,3,9
+low3,Permethrin,human,True,True,False,3,15
+low3,Permethrin,rat,False,False,True,3,9
+low3,Picrotoxin (PTX),human,True,True,False,3,18
+low3,Picrotoxin (PTX),rat,True,False,True,3,18
+low3,Salicylic Acid,human,True,True,False,3,18
+low3,Salicylic Acid,rat,True,True,False,3,16
+low3,Tributyltin,human,True,False,True,3,18
+low3,Tributyltin,rat,True,True,False,3,8

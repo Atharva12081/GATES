@@ -1,0 +1,862 @@
+[
+  {
+    "outer_fold": 0,
+    "round": 2,
+    "selected": {
+      "feature_set": "posterior",
+      "model": "logistic",
+      "average_precision": 0.719372963377563,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.12474100804854035,
+        "platt": 0.092370016262694,
+        "isotonic": 0.09095261971779779
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.719372963377563,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.12474100804854035,
+          "platt": 0.092370016262694,
+          "isotonic": 0.09095261971779779
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.7003772623059,
+        "calibrator": "platt",
+        "calibration_brier": {
+          "uncalibrated": 0.12075762996152443,
+          "platt": 0.09361306780411152,
+          "isotonic": 0.09480404526247878
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6889710868262768,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10669352010397995,
+          "platt": 0.09941001546784868,
+          "isotonic": 0.09871505313153803
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6837363708234387,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.12037718912857565,
+          "platt": 0.1005494315878249,
+          "isotonic": 0.0982146983797051
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.679875319626052,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11995260656423697,
+          "platt": 0.10191684383520463,
+          "isotonic": 0.09869916636787882
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.6425889503893146,
+        "calibrator": "platt",
+        "calibration_brier": {
+          "uncalibrated": 0.12389958961610621,
+          "platt": 0.09714648275448716,
+          "isotonic": 0.09794577118219563
+        }
+      }
+    ],
+    "binary_threshold": 0.03753609239653513,
+    "low_threshold": 0.03,
+    "high_threshold": 0.37
+  },
+  {
+    "outer_fold": 0,
+    "round": 3,
+    "selected": {
+      "feature_set": "multivariate",
+      "model": "logistic",
+      "average_precision": 0.7283992388944147,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.1126801817155606,
+        "platt": 0.08074122347922776,
+        "isotonic": 0.07728293917813955
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.7283992388944147,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1126801817155606,
+          "platt": 0.08074122347922776,
+          "isotonic": 0.07728293917813955
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7258274996604135,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08692374426462807,
+          "platt": 0.07980326999372052,
+          "isotonic": 0.07858677215014458
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.7236893063992345,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11986766161881048,
+          "platt": 0.08378957645288639,
+          "isotonic": 0.07976359344336732
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7173166688257704,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.09189291626568265,
+          "platt": 0.08182122195992728,
+          "isotonic": 0.08083440755712458
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.7095650914252347,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1162096224066209,
+          "platt": 0.08359502123737725,
+          "isotonic": 0.08302593801307985
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6726059929106889,
+        "calibrator": "platt",
+        "calibration_brier": {
+          "uncalibrated": 0.10796971837400417,
+          "platt": 0.08973138103229744,
+          "isotonic": 0.09009680060641544
+        }
+      }
+    ],
+    "binary_threshold": 0.043478260869565216,
+    "low_threshold": 0.02,
+    "high_threshold": 0.13
+  },
+  {
+    "outer_fold": 1,
+    "round": 2,
+    "selected": {
+      "feature_set": "consistent",
+      "model": "hist_gradient_boosting",
+      "average_precision": 0.7305379563906922,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.08624478036641589,
+        "platt": 0.07814535771975338,
+        "isotonic": 0.07363783477927541
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7305379563906922,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08624478036641589,
+          "platt": 0.07814535771975338,
+          "isotonic": 0.07363783477927541
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7138817268575703,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08436716209885134,
+          "platt": 0.07786942004373064,
+          "isotonic": 0.07531457268104255
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.7106506003051766,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11294833753463031,
+          "platt": 0.07892881565180951,
+          "isotonic": 0.07623430528235145
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.7075329574101002,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11397754805835955,
+          "platt": 0.08021850956657228,
+          "isotonic": 0.07736469520769283
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6878456634940815,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10203594696507787,
+          "platt": 0.08341195701762201,
+          "isotonic": 0.08046257473002749
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.682493085989271,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11032966659140289,
+          "platt": 0.08149463681397713,
+          "isotonic": 0.07935900344210775
+        }
+      }
+    ],
+    "binary_threshold": 0.028901734104046266,
+    "low_threshold": 0.01,
+    "high_threshold": 0.28
+  },
+  {
+    "outer_fold": 1,
+    "round": 3,
+    "selected": {
+      "feature_set": "multivariate",
+      "model": "logistic",
+      "average_precision": 0.7328483422335328,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.09848832628154378,
+        "platt": 0.06905555639673049,
+        "isotonic": 0.06592976345119476
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.7328483422335328,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.09848832628154378,
+          "platt": 0.06905555639673049,
+          "isotonic": 0.06592976345119476
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.7248532513225862,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10357751290722662,
+          "platt": 0.07268867255055271,
+          "isotonic": 0.06623496118445694
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7181870645021688,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08346099038780556,
+          "platt": 0.07509408566658782,
+          "isotonic": 0.07108994866403671
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.7000622236837029,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11090510684169684,
+          "platt": 0.07374869339966852,
+          "isotonic": 0.07186671767667058
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6917056729263615,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08276468790376193,
+          "platt": 0.07852755016948235,
+          "isotonic": 0.07629967767596293
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.664816040900462,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.0967403229940054,
+          "platt": 0.08087549327521394,
+          "isotonic": 0.07850611684243132
+        }
+      }
+    ],
+    "binary_threshold": 0.02850356294536819,
+    "low_threshold": 0.03,
+    "high_threshold": 0.09
+  },
+  {
+    "outer_fold": 2,
+    "round": 2,
+    "selected": {
+      "feature_set": "consistent",
+      "model": "logistic",
+      "average_precision": 0.6807805109854423,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.12538364347957548,
+        "platt": 0.08674090714806781,
+        "isotonic": 0.08542426743851522
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.6807805109854423,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.12538364347957548,
+          "platt": 0.08674090714806781,
+          "isotonic": 0.08542426743851522
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6742574103946769,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.0975685211549132,
+          "platt": 0.08732587711835595,
+          "isotonic": 0.08719122227040413
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6730722472191998,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10068316543735271,
+          "platt": 0.08659714454963863,
+          "isotonic": 0.08644767490039246
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.6643963981579121,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.12835450874789173,
+          "platt": 0.08674102383548109,
+          "isotonic": 0.08551291917452442
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.6406285317446977,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1206283206587335,
+          "platt": 0.08604675079233691,
+          "isotonic": 0.08589178012404232
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.619377908087532,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11299164570892745,
+          "platt": 0.0902218453366756,
+          "isotonic": 0.08970631939799882
+        }
+      }
+    ],
+    "binary_threshold": 0.04123711340206187,
+    "low_threshold": 0.04,
+    "high_threshold": 0.16
+  },
+  {
+    "outer_fold": 2,
+    "round": 3,
+    "selected": {
+      "feature_set": "multivariate",
+      "model": "hist_gradient_boosting",
+      "average_precision": 0.7241995358070208,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.0827631985826786,
+        "platt": 0.07324165753991532,
+        "isotonic": 0.06896919375712239
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7241995358070208,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.0827631985826786,
+          "platt": 0.07324165753991532,
+          "isotonic": 0.06896919375712239
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.7053155718315728,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08339588357179964,
+          "platt": 0.07601147146672468,
+          "isotonic": 0.07313325962188268
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.6979347519180179,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10967143654016934,
+          "platt": 0.07348075017428451,
+          "isotonic": 0.07259948180149227
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.6947330661335764,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10933658640691833,
+          "platt": 0.07592838548075648,
+          "isotonic": 0.07156346880795583
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.692047343165093,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11662208513574034,
+          "platt": 0.0765579630699999,
+          "isotonic": 0.07376632302828091
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6386907111741635,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10195380126493261,
+          "platt": 0.08253910284472575,
+          "isotonic": 0.0812449537634421
+        }
+      }
+    ],
+    "binary_threshold": 0.040000000000000015,
+    "low_threshold": 0.01,
+    "high_threshold": 0.19
+  },
+  {
+    "outer_fold": 3,
+    "round": 2,
+    "selected": {
+      "feature_set": "multivariate",
+      "model": "logistic",
+      "average_precision": 0.6451662740293617,
+      "calibrator": "platt",
+      "calibration_brier": {
+        "uncalibrated": 0.12546695587489876,
+        "platt": 0.0873213676515636,
+        "isotonic": 0.08761708769911128
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.6451662740293617,
+        "calibrator": "platt",
+        "calibration_brier": {
+          "uncalibrated": 0.12546695587489876,
+          "platt": 0.0873213676515636,
+          "isotonic": 0.08761708769911128
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.6361401331656361,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.13114904836161545,
+          "platt": 0.0881062098147512,
+          "isotonic": 0.08578848495373101
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6243135314233644,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10144559908224221,
+          "platt": 0.08994054284024591,
+          "isotonic": 0.08844585427062109
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.619913019848821,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.13655974923276357,
+          "platt": 0.09123673599342158,
+          "isotonic": 0.08884857058779451
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.5988893583241653,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10253786695574037,
+          "platt": 0.09290901300424952,
+          "isotonic": 0.09035999043098089
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.5770276652867619,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1211379177512721,
+          "platt": 0.09422583694291524,
+          "isotonic": 0.09332080710944855
+        }
+      }
+    ],
+    "binary_threshold": 0.03253413482384523,
+    "low_threshold": 0.03,
+    "high_threshold": 0.22
+  },
+  {
+    "outer_fold": 3,
+    "round": 3,
+    "selected": {
+      "feature_set": "multivariate",
+      "model": "logistic",
+      "average_precision": 0.660416588877265,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.11916463670253692,
+        "platt": 0.07487207714895455,
+        "isotonic": 0.07317919424559613
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.660416588877265,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11916463670253692,
+          "platt": 0.07487207714895455,
+          "isotonic": 0.07317919424559613
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6499470491113217,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08288126153369588,
+          "platt": 0.07738983728085048,
+          "isotonic": 0.07386301170915908
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.645258115462839,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1205222016711987,
+          "platt": 0.07715335343991023,
+          "isotonic": 0.0738371641772535
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.6269287679015783,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1259951553241698,
+          "platt": 0.07819068077246374,
+          "isotonic": 0.07656846714511471
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6185245373516214,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.09492776567718979,
+          "platt": 0.08085086585567532,
+          "isotonic": 0.07616569045666749
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.5855527395764741,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.11001142269267572,
+          "platt": 0.08595245103767772,
+          "isotonic": 0.0794337553052054
+        }
+      }
+    ],
+    "binary_threshold": 0.02836879432624115,
+    "low_threshold": 0.01,
+    "high_threshold": 0.15
+  },
+  {
+    "outer_fold": 4,
+    "round": 2,
+    "selected": {
+      "feature_set": "consistent",
+      "model": "hist_gradient_boosting",
+      "average_precision": 0.6463787849058881,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.08472702165841604,
+        "platt": 0.07511729827767216,
+        "isotonic": 0.0749111387485707
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6463787849058881,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.08472702165841604,
+          "platt": 0.07511729827767216,
+          "isotonic": 0.0749111387485707
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.6417099179951185,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.13172696420349417,
+          "platt": 0.07961215266452233,
+          "isotonic": 0.07650968932069932
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6391813450626884,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.0918153692296388,
+          "platt": 0.07966128398166941,
+          "isotonic": 0.07594063948641257
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.6362538274561064,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.1223834778401576,
+          "platt": 0.07651215688696135,
+          "isotonic": 0.07441463957381383
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.596247304960611,
+        "calibrator": "platt",
+        "calibration_brier": {
+          "uncalibrated": 0.13276053786614628,
+          "platt": 0.08356289572427977,
+          "isotonic": 0.08459461279770633
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.5811825176618788,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10779458444000192,
+          "platt": 0.0842772860824831,
+          "isotonic": 0.08263856902902865
+        }
+      }
+    ],
+    "binary_threshold": 0.04316546762589925,
+    "low_threshold": 0.04,
+    "high_threshold": 0.19
+  },
+  {
+    "outer_fold": 4,
+    "round": 3,
+    "selected": {
+      "feature_set": "multivariate",
+      "model": "hist_gradient_boosting",
+      "average_precision": 0.6343984897152624,
+      "calibrator": "isotonic",
+      "calibration_brier": {
+        "uncalibrated": 0.07314125793087094,
+        "platt": 0.06755829321489984,
+        "isotonic": 0.06430521860542124
+      }
+    },
+    "ranking": [
+      {
+        "feature_set": "multivariate",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.6343984897152624,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.07314125793087094,
+          "platt": 0.06755829321489984,
+          "isotonic": 0.06430521860542124
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "logistic",
+        "average_precision": 0.6119073066388927,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.12724554992950782,
+          "platt": 0.07124415185365111,
+          "isotonic": 0.0694372393668424
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.5974721456237153,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.07938942127521467,
+          "platt": 0.07199715837422557,
+          "isotonic": 0.07014379522712577
+        }
+      },
+      {
+        "feature_set": "multivariate",
+        "model": "logistic",
+        "average_precision": 0.5968131509618562,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.13174228720728828,
+          "platt": 0.0732861119466381,
+          "isotonic": 0.06866183638380692
+        }
+      },
+      {
+        "feature_set": "consistent",
+        "model": "logistic",
+        "average_precision": 0.5743242463465016,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.12813115190269303,
+          "platt": 0.07337681522868264,
+          "isotonic": 0.07318421307726578
+        }
+      },
+      {
+        "feature_set": "posterior",
+        "model": "hist_gradient_boosting",
+        "average_precision": 0.5317199529306853,
+        "calibrator": "isotonic",
+        "calibration_brier": {
+          "uncalibrated": 0.10571905194844682,
+          "platt": 0.08052335418762438,
+          "isotonic": 0.07713469427909528
+        }
+      }
+    ],
+    "binary_threshold": 0.027027027027027018,
+    "low_threshold": 0.02,
+    "high_threshold": 0.12
+  }
+]

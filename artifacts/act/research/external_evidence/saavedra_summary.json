@@ -1,0 +1,159 @@
+{
+  "aggregate": [
+    {
+      "actual_replicate_observations": 353,
+      "confirmed_effect_units": 13,
+      "discovery_recall": 0.6190476190476191,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 8,
+      "policy": "low3",
+      "reference_effect_units": 21,
+      "selected_concentration_conditions": 72,
+      "units": 24,
+      "unresolved_units": 11
+    },
+    {
+      "actual_replicate_observations": 351,
+      "confirmed_effect_units": 20,
+      "discovery_recall": 0.9523809523809523,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 1,
+      "policy": "maximin",
+      "reference_effect_units": 21,
+      "selected_concentration_conditions": 72,
+      "units": 24,
+      "unresolved_units": 4
+    },
+    {
+      "actual_replicate_observations": 353,
+      "confirmed_effect_units": 20,
+      "discovery_recall": 0.9523809523809523,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 1,
+      "policy": "top3",
+      "reference_effect_units": 21,
+      "selected_concentration_conditions": 72,
+      "units": 24,
+      "unresolved_units": 4
+    }
+  ],
+  "analysis_status": "REJECTED_AFTER_AUDIT",
+  "baseline": "maximin",
+  "bootstrap_top3_minus_maximin": {
+    "baseline": "maximin",
+    "candidate": "top3",
+    "ci95": [
+      -0.13636363636363635,
+      0.13636363636363635
+    ],
+    "compound_clusters": 12,
+    "difference": 5.0716990006599215e-05,
+    "replicates": 10000,
+    "seed": 20261026
+  },
+  "by_species": [
+    {
+      "actual_replicate_observations": 199,
+      "confirmed_effect_units": 11,
+      "discovery_recall": 0.9166666666666666,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 1,
+      "policy": "low3",
+      "reference_effect_units": 12,
+      "selected_concentration_conditions": 36,
+      "species": "human",
+      "units": 12,
+      "unresolved_units": 1
+    },
+    {
+      "actual_replicate_observations": 154,
+      "confirmed_effect_units": 2,
+      "discovery_recall": 0.2222222222222222,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 7,
+      "policy": "low3",
+      "reference_effect_units": 9,
+      "selected_concentration_conditions": 36,
+      "species": "rat",
+      "units": 12,
+      "unresolved_units": 10
+    },
+    {
+      "actual_replicate_observations": 196,
+      "confirmed_effect_units": 12,
+      "discovery_recall": 1.0,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 0,
+      "policy": "maximin",
+      "reference_effect_units": 12,
+      "selected_concentration_conditions": 36,
+      "species": "human",
+      "units": 12,
+      "unresolved_units": 0
+    },
+    {
+      "actual_replicate_observations": 155,
+      "confirmed_effect_units": 8,
+      "discovery_recall": 0.8888888888888888,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 1,
+      "policy": "maximin",
+      "reference_effect_units": 9,
+      "selected_concentration_conditions": 36,
+      "species": "rat",
+      "units": 12,
+      "unresolved_units": 4
+    },
+    {
+      "actual_replicate_observations": 195,
+      "confirmed_effect_units": 11,
+      "discovery_recall": 0.9166666666666666,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 1,
+      "policy": "top3",
+      "reference_effect_units": 12,
+      "selected_concentration_conditions": 36,
+      "species": "human",
+      "units": 12,
+      "unresolved_units": 1
+    },
+    {
+      "actual_replicate_observations": 158,
+      "confirmed_effect_units": 9,
+      "discovery_recall": 1.0,
+      "effect_precision": 1.0,
+      "false_discoveries": 0,
+      "missed_effect_units": 0,
+      "policy": "top3",
+      "reference_effect_units": 9,
+      "selected_concentration_conditions": 36,
+      "species": "rat",
+      "units": 12,
+      "unresolved_units": 3
+    }
+  ],
+  "candidate": "top3",
+  "canonical_integration": "NO-GO: failed provenance/identity audit and acute-only task",
+  "early_stopping": "disabled",
+  "effect_reference": "full seven-concentration mean wMFR curve; |log(mean percent baseline / 100)| >= 0.40",
+  "eligibility_blocker": "REJECTED: the public workbook lacks plate/well identities and stable cross-concentration replicate identities, and its treatment replicate counts do not match the reported six-per-concentration design. Any numerical policy comparison is quarantined as preliminary descriptive analysis and is ineligible for independent confirmation.",
+  "evidence_class": "independently sourced but provenance-ineligible acute workbook; numerical outputs are quarantined preliminary description, not confirmation",
+  "matched_risk": "direct observed effect calls only; zero reference false discoveries",
+  "numerical_gate_if_the_file_had_been_eligible": "NO-GO",
+  "prespecified_gate": "NO-GO_DATA_INELIGIBLE",
+  "random_subsets": {
+    "count": 35,
+    "max_discovery_recall": 1.0,
+    "mean_discovery_recall": 0.8571428571428571,
+    "min_discovery_recall": 0.6190476190476191
+  },
+  "schema": "gates-act-saavedra-acute-transfer-v1"
+}

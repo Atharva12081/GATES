@@ -1,0 +1,81 @@
+{
+  "schema": "gates-act-decision-utility-study-v1",
+  "evidence_level": "nested development; not external validation",
+  "outer_evaluation_groups": 99,
+  "support_development_groups": 27,
+  "sealed_groups_used": 0,
+  "reference_call": "final-assay NFA activity: >=2 treated cells at |log1p contrast| >=0.40 on each of >=2 DIVs; not independently established toxicity",
+  "primary_budget": {
+    "round": 2,
+    "div": 7,
+    "observations": 12
+  },
+  "candidate_metrics": {
+    "groups": 99,
+    "active_groups": 43,
+    "sensitivity": 0.8372093023255814,
+    "precision": 0.631578947368421,
+    "specificity": 0.625,
+    "balanced_accuracy": 0.7311046511627908,
+    "false_alerts": 21,
+    "false_negatives": 7,
+    "decision_loss": 0.5656565656565656,
+    "brier": 0.1459346007643684
+  },
+  "max_variance_metrics": {
+    "groups": 99,
+    "active_groups": 43,
+    "sensitivity": 0.9302325581395349,
+    "precision": 0.6896551724137931,
+    "specificity": 0.6785714285714286,
+    "balanced_accuracy": 0.8044019933554818,
+    "false_alerts": 18,
+    "false_negatives": 3,
+    "decision_loss": 0.3333333333333333,
+    "brier": 0.16828483366266836
+  },
+  "candidate_minus_max_variance": {
+    "sensitivity": -0.09302325581395343,
+    "precision": -0.05807622504537213,
+    "specificity": -0.0535714285714286,
+    "decision_loss_improvement": -0.23232323232323232,
+    "decision_loss_improvement_ci": [
+      -0.45454545454545453,
+      -0.050505050505050504
+    ]
+  },
+  "fold_loss_improvement": {
+    "0": -0.058823529411764705,
+    "1": -0.7916666666666666,
+    "2": -0.08333333333333333,
+    "3": 0.0,
+    "4": -0.08333333333333333
+  },
+  "go_conditions": {
+    "sensitivity_at_least_0_90": false,
+    "sensitivity_noninferior": false,
+    "precision_gain_at_least_0_10": false,
+    "specificity_gain_at_least_0_10": false,
+    "decision_loss_lower": false,
+    "loss_bootstrap_ci_excludes_zero": false,
+    "four_of_five_folds_positive": false
+  },
+  "go": false,
+  "canonical_action": "NO-GO: preserve canonical conditional maximum variance and presentation",
+  "stopping": "disabled; ALERT is non-terminating",
+  "config": {
+    "covariance_blend": 0.9,
+    "noise_fraction": 0.08,
+    "effect_weight": 6.0,
+    "direct_bonus": 3.0,
+    "analog_weight": 0.75,
+    "neighbor_count": 10,
+    "effect_threshold": 0.4,
+    "target_nrmse": 0.2,
+    "target_effect_recall": 0.9,
+    "conformal_coverage": 0.9,
+    "ood_quantile": 0.9,
+    "minimum_stop_round": 2,
+    "minimum_effect_divs": 2
+  }
+}

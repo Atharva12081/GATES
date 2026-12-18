@@ -1,0 +1,4 @@
+*
+!vercel_site
+!vercel_site/**
+!vercel.json

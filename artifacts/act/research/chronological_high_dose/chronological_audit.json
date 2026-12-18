@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "all_adaptive_evidence_is_from_past_batches": true,
+    "chronology_summary_passes": true,
+    "early_stopping_disabled": true,
+    "four_batches_per_run": true,
+    "metrics_recompute": true,
+    "research_gate_rejected": true,
+    "sixteen_physical_cells_per_run": true,
+    "twelve_treated_decision_cells_per_run": true
+  },
+  "schema": "gates-act-chronological-high-dose-independent-audit-v1",
+  "sha256": {
+    "chronological_adaptive_decisions.parquet": "3306f6691bd2372e3b65a2088f33f2c762c8f95ee07e8d810a667bc91cde4089",
+    "chronological_policy_metrics.csv": "3944487ce6e8ff5930b1e2a865c54c63e392e18560dcb6c1c4cbf57b019b4c7c",
+    "chronological_selection_log.json": "e92a608b9f2f6ccbe6e99e3a0194e6c82bdacd5f94f3552c6d1117b58366d720",
+    "chronological_summary.json": "2a01378f95cc79533fb1631925fee7d2aa186f8077c485a3f0265c376745c751"
+  },
+  "status": "PASS"
+}

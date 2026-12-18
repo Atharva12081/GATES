@@ -1,0 +1,52 @@
+{
+  "schema": "gates-act-three-pointer-current-parity-v1",
+  "accessed_utc_date": "2026-10-26",
+  "repository": "https://github.com/logxio/ooc-evaluation-audit",
+  "commit": "6c5007237cf29031cb670ef952ec2974c5f3235e",
+  "license": "MIT",
+  "verification": {
+    "command": "uv run --directory .codex-build/ooc-evaluation-audit python paper_final_verify.py verify",
+    "status": "verified",
+    "input_files": 251,
+    "numeric_citations": 9168,
+    "analysis_groups": 10,
+    "new_fits": 0
+  },
+  "published_sparse_acquisition_task": {
+    "designs": 965,
+    "identity_groups": 188,
+    "full_wells": 28080,
+    "closed_loop_anchorboost": {
+      "reported_calls": 925,
+      "wrong_calls": 69,
+      "wells_used": 12119,
+      "saving_fraction_vs_full": 0.5684116809116809
+    },
+    "three_point_anchorboost_reporting_lane": {
+      "reported_calls": 914,
+      "wrong_calls": 84,
+      "wells_used": 12031
+    },
+    "measured_only_reporting_lane": {
+      "reported_calls": 818,
+      "wrong_calls": 75,
+      "wells_used": 13503
+    },
+    "paired_anchorboost_minus_measured_only": {
+      "reported_calls": 96,
+      "reported_calls_ci95": [66, 128],
+      "wrong_calls": 9,
+      "wrong_calls_ci95": [-10, 28],
+      "wells_used": -1472,
+      "wells_used_ci95": [-1987.05, -1003.975],
+      "relative_cost_saving": 0.10901281196771084,
+      "relative_cost_saving_ci95": [0.07669438126599955, 0.14225025969004557]
+    }
+  },
+  "parity_judgment": {
+    "exact_head_to_head_with_gates_act": false,
+    "reason": "Three-Pointer evaluates sparse concentration-response acquisition and full-curve assay activity; this GATES-ACT development benchmark evaluates a fixed dose panel across four assay days and cell-level effect discovery. Endpoints, decision units, costs, and acquisition schedules are not identical.",
+    "disposition": "Acknowledge AnchorBoost as the stronger released baseline on its own published task. Make no cross-task superiority claim."
+  },
+  "attribution": "All Three-Pointer figures are reproduced from the cited MIT-licensed repository at the pinned commit; no competitor source was integrated into GATES-ACT in this pass."
+}

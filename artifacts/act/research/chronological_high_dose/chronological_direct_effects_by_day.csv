@@ -1,0 +1,9 @@
+policy,time_rank,direct_effect_cells,all_reference_effect_cells
+adaptive,0,34,48
+adaptive,1,121,162
+adaptive,2,109,144
+adaptive,3,116,155
+fixed_high,0,34,48
+fixed_high,1,124,162
+fixed_high,2,118,144
+fixed_high,3,127,155

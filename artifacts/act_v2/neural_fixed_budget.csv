@@ -1,0 +1,5 @@
+policy,round,div,selected_cells,instrument_well_recordings,mean_nrmse,mean_effect_recall,compound_effect_miss_rate
+fixed_full_panel,1,5,8,24,0.10084549526311795,0.391156462585034,0.35714285714285715
+fixed_full_panel,2,7,16,48,0.09527371730533014,0.5410714285714285,0.17857142857142858
+fixed_full_panel,3,9,24,72,0.08841057765210558,0.7202380952380952,0.14285714285714285
+fixed_full_panel,4,12,32,96,0.0,1.0,0.0

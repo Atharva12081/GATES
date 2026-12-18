@@ -1,0 +1,25 @@
+{
+  "canonical_groups": 127,
+  "eligible_complete_runs": 135,
+  "endpoint": "meanfiringrate",
+  "grid": "8 within-compound dose ranks x DIV 5, 7, 9, 12",
+  "normalization": "median plate-matched log1p(treated) minus log1p(zero-dose)",
+  "raw_compound_runs": 153,
+  "raw_rows": 17224,
+  "split_groups": {
+    "calibration": 21,
+    "test": 26,
+    "train": 80
+  },
+  "split_runs": {
+    "calibration": 23,
+    "test": 28,
+    "train": 84
+  },
+  "technical_replicates_per_cell": {
+    "2": 44,
+    "3": 4388,
+    "5": 108,
+    "6": 572
+  }
+}

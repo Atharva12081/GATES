@@ -1,0 +1,3 @@
+fold,source,run_id,compound_group,cell,day_index,dose_rank,truth,directly_observed,gates,selected_residual,agreement_score,effect_call,no_effect_call
+0,legacy_epa,TC::Thiacloprid,thiacloprid,4,0,4,0.6455028179946265,False,0.07257959862927615,0.10401941695430375,0.07257959862927615,False,False
+2,legacy_epa,TC::Piperonyl butoxide,piperonyl butoxide,20,2,4,-0.45459372238468654,False,-0.05647060385074014,-0.07330856441778891,0.05647060385074014,False,False

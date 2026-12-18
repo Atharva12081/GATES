@@ -1,0 +1,53 @@
+{
+  "agreement": {
+    "decisive_coverage": 0.3136792452830189,
+    "effect_precision": 0.8734939759036144,
+    "mean_margin": 0.043773584905660384,
+    "method": "agreement",
+    "missed_effects": 11,
+    "mode": "recall",
+    "protected_recall": 0.9591078066914498,
+    "rows": 1696,
+    "selective_risk": 0.06015037593984962,
+    "target": 0.95,
+    "unresolved": 1164,
+    "wrong_decisions": 32
+  },
+  "bootstrap": {
+    "groups": 99,
+    "precision_difference": 0.04276246526476442,
+    "precision_difference_ci95": [
+      0.008484265734265787,
+      0.08497568593484035
+    ],
+    "replicates": 10000,
+    "seed": 20261028,
+    "selective_risk_difference": -0.026093503605208172,
+    "selective_risk_difference_ci95": [
+      -0.04775505676117499,
+      -0.006358887416287362
+    ]
+  },
+  "budget": "16 of 32 response cells",
+  "early_stopping": "disabled",
+  "evidence_class": "nested development; not independent confirmation",
+  "gates": {
+    "decisive_coverage": 0.28714622641509435,
+    "effect_precision": 0.8306010928961749,
+    "mean_margin": 0.021707547169811325,
+    "method": "gates",
+    "missed_effects": 11,
+    "mode": "recall",
+    "protected_recall": 0.9591078066914498,
+    "rows": 1696,
+    "selective_risk": 0.08624229979466119,
+    "target": 0.95,
+    "unresolved": 1209,
+    "wrong_decisions": 42
+  },
+  "groups": 99,
+  "primary_target_protected_recall": 0.95,
+  "rows": 1696,
+  "schema": "gates-act-agreement-mechanism-v1",
+  "source_stability_gate": "NO-GO"
+}

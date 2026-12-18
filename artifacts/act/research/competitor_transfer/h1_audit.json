@@ -1,0 +1,15 @@
+{
+  "difference_ci95": [
+    -0.001045333198545788,
+    0.005509826221472356
+  ],
+  "effect_recall_delta": 0.06738703339882124,
+  "fold_wins": 1,
+  "gate": "NO-GO",
+  "groups": 99,
+  "relative_mae_reduction": -0.013402023791069917,
+  "rows": 237440,
+  "source_sha256": "cf3bd7913740131dfa7dce9ee0d1acb94c6f0f209f9aa4d04deebea9de897b36",
+  "status": "passed",
+  "strongest_baseline": "gates"
+}

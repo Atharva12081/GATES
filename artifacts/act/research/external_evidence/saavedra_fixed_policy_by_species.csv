@@ -1,0 +1,7 @@
+policy,species,units,reference_effect_units,confirmed_effect_units,effect_precision,discovery_recall,false_discoveries,missed_effect_units,unresolved_units,selected_concentration_conditions,actual_replicate_observations
+low3,human,12,12,11,1.0,0.9166666666666666,0,1,1,36,199
+low3,rat,12,9,2,1.0,0.2222222222222222,0,7,10,36,154
+maximin,human,12,12,12,1.0,1.0,0,0,0,36,196
+maximin,rat,12,9,8,1.0,0.8888888888888888,0,1,4,36,155
+top3,human,12,12,11,1.0,0.9166666666666666,0,1,1,36,195
+top3,rat,12,9,9,1.0,1.0,0,0,3,36,158

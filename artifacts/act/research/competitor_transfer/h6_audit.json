@@ -1,0 +1,14 @@
+{
+  "agreement_precision": 0.8734939759036144,
+  "canonical_integration": "not authorized without independent confirmation",
+  "exploratory_gate": "GO",
+  "gates_precision": 0.8306010928961749,
+  "groups": 99,
+  "precision_difference_ci95": [
+    0.009019819657454643,
+    0.08443473818302817
+  ],
+  "prediction_sha256": "cf3bd7913740131dfa7dce9ee0d1acb94c6f0f209f9aa4d04deebea9de897b36",
+  "rows": 1696,
+  "status": "passed"
+}

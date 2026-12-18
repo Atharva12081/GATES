@@ -1,0 +1,5 @@
+div,rows,true_effects,gates_calls,gates_tp,gates_fp,agreement_calls,agreement_tp,agreement_fp,gates_precision,agreement_precision,false_discoveries_removed,true_effect_calls_removed
+5,424,30,3,3,0,3,3,0,1.0,1.0,0,0
+7,424,86,59,44,15,53,42,11,0.7457627118644068,0.7924528301886793,4,2
+9,424,75,54,47,7,49,44,5,0.8703703703703703,0.8979591836734694,2,3
+12,424,78,67,58,9,61,56,5,0.8656716417910447,0.9180327868852459,4,2

@@ -1,0 +1,397 @@
+method,compound_group,mae
+gates,1-methyl-4-phenylpyridinium iodide,0.14612820388171227
+gates,"1h,1h,2h,2h-perfluorooctyl iodide - tp0001413",0.09141212935913846
+gates,"2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",0.14371086862333451
+gates,2-methoxyethanol,0.13772090961357547
+gates,6-propyl-2-thiouracil,0.17609164336390956
+gates,DTXSID0032520,0.22731630817745818
+gates,DTXSID0037601,0.18339037883445763
+gates,DTXSID1024174,0.15945024471003288
+gates,DTXSID1032482,0.22298031052508363
+gates,DTXSID1052741,0.17061584980344452
+gates,DTXSID2033736,0.24977825259676004
+gates,DTXSID2034625,0.1460139105225415
+gates,DTXSID3020596,0.14341503077800907
+gates,DTXSID3037709,0.15849745637705548
+gates,DTXSID4024729,0.18428169781634188
+gates,DTXSID4024983,0.11540734144126635
+gates,DTXSID4032291,0.18136042345142486
+gates,DTXSID4032580,0.37503497131184665
+gates,DTXSID4034869,0.18480359565520893
+gates,DTXSID4037586,0.21386756849241428
+gates,DTXSID4046812,0.3238519441686366
+gates,DTXSID4058104,0.24743077848486097
+gates,DTXSID5026259,0.1915990253341969
+gates,DTXSID5030030,0.09874845583991673
+gates,DTXSID5035084,0.12924749595368157
+gates,DTXSID5035957,0.15871633543002261
+gates,DTXSID6042286,0.14635371380732387
+gates,DTXSID6042444,0.08672323349074541
+gates,DTXSID701334843,0.19946315017264385
+gates,DTXSID7032424,0.11461210975105995
+gates,DTXSID7037509,0.2620260899163667
+gates,DTXSID801336159,0.15945020273090618
+gates,DTXSID8023892,0.16284646264121702
+gates,DTXSID8031865,0.15067786065932964
+gates,DTXSID8032386,0.2621285764220754
+gates,DTXSID901018461,0.23900271983564828
+gates,DTXSID9022522,0.28453163708193635
+gates,DTXSID90909356,0.2533159912478473
+gates,acenaphthylene,0.11002583752672138
+gates,"acetic acid, manganese (2+) salt",0.10937817747962603
+gates,acetylsalicylic acid,0.16268532933698138
+gates,allethrin,0.1411434022429788
+gates,auramine o,0.10710544974130376
+gates,benzo(a)pyrene,0.14114138632806789
+gates,benzo(e)pyrene,0.1770358838887006
+gates,benzo(k)fluoranthene,0.15107925900240693
+gates,bifenthrin,0.1336387782185784
+gates,bisphenol af,0.141459148295771
+gates,boscalid,0.10816883667234213
+gates,busulfan,0.1434910483476708
+gates,"carbamic acid, butyl-, 3-iodo-2-propynyl ester",0.16347309098617763
+gates,carbofuran,0.29053654592711625
+gates,cariporide mesylate,0.10732666437432752
+gates,chlordane,0.2060604368255873
+gates,chlorendic acid,0.19519328472537562
+gates,chrysene,0.13735278023430328
+gates,clodinafop-propargyl,0.1485953186123439
+gates,clove leaf oil,0.13202975195498876
+gates,cp-409092,0.1637510905420971
+gates,cyfluthrin,0.10419499653268972
+gates,di(2-ethylhexyl) phthalate,0.11343751906424794
+gates,"dibenz(a,h)anthracene",0.1464215624443389
+gates,dichlorodiphenyltrichloroethane,0.15623291208461598
+gates,disulfiram,0.1908180006386574
+gates,endosulfan,0.3435500126790734
+gates,endrin,0.22738639050415335
+gates,eptc,0.12776311940276325
+gates,erythromycin,0.12368967547704496
+gates,esfenvalerate,0.12026117885706294
+gates,etofenprox,0.14817807558390508
+gates,firemaster 550,0.0944286195579555
+gates,flufenacet,0.11066176516477534
+gates,glycerol,0.11639562540489821
+gates,isodecyl diphenyl phosphate,0.11948778027816426
+gates,kepone,0.25635250762317846
+gates,l-ascorbic acid,0.11107492253372589
+gates,mancozeb,0.10833585196962699
+gates,methadone hydrochloride,0.1284373606759958
+gates,methimazole,0.1158852659389162
+gates,methoxychlor,0.23007392385198763
+gates,molinate,0.10567858701472803
+gates,"o,p'-ddt",0.29324087909448965
+gates,"p,p'-ddt",0.24807087570519798
+gates,permethrin,0.13701771702752766
+gates,pharmagsid_47330,0.11169488000802859
+gates,phenanthrene,0.14904991432230857
+gates,phenol isopropylated phosphate,0.1414591204316361
+gates,piperonyl butoxide,0.08376541168573597
+gates,prallethrin,0.12311073370971251
+gates,pravastin sodium,0.26853156097269343
+gates,pyrene,0.15719809370051985
+gates,tamoxifen,0.18569594592781322
+gates,tefluthrin,0.1538673549021087
+gates,thiacloprid,0.14940571055414442
+gates,tributyltin methacrylate,0.17682382366833244
+gates,tributyltin methylacrylate,0.15558272845386314
+gates,triclosan,0.12658952598521941
+gates,triphenyl phosphite,0.20550979029564032
+gates,tris(2-chloroisopropyl) phosphate,0.13127561882957714
+interpolation,1-methyl-4-phenylpyridinium iodide,0.16175496274450413
+interpolation,"1h,1h,2h,2h-perfluorooctyl iodide - tp0001413",0.11693699704494345
+interpolation,"2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",0.14289810038302014
+interpolation,2-methoxyethanol,0.14411026179445596
+interpolation,6-propyl-2-thiouracil,0.1709032590955219
+interpolation,DTXSID0032520,0.17449273111841035
+interpolation,DTXSID0037601,0.20507018595023854
+interpolation,DTXSID1024174,0.21326578101916485
+interpolation,DTXSID1032482,0.2705252685312129
+interpolation,DTXSID1052741,0.17352288715829645
+interpolation,DTXSID2033736,0.17723074842423214
+interpolation,DTXSID2034625,0.09783206686806993
+interpolation,DTXSID3020596,0.16149249725073625
+interpolation,DTXSID3037709,0.18613145792456356
+interpolation,DTXSID4024729,0.21342977703869
+interpolation,DTXSID4024983,0.13538783339237895
+interpolation,DTXSID4032291,0.19334251421178836
+interpolation,DTXSID4032580,0.2402342133256764
+interpolation,DTXSID4034869,0.24805484677017162
+interpolation,DTXSID4037586,0.2594138835438693
+interpolation,DTXSID4046812,0.39720650018661124
+interpolation,DTXSID4058104,0.2816403651607978
+interpolation,DTXSID5026259,0.2593976165305884
+interpolation,DTXSID5030030,0.11026866147169369
+interpolation,DTXSID5035084,0.11709243181977774
+interpolation,DTXSID5035957,0.1825764842564813
+interpolation,DTXSID6042286,0.11888364649629032
+interpolation,DTXSID6042444,0.10266945391320481
+interpolation,DTXSID701334843,0.2474476554386522
+interpolation,DTXSID7032424,0.14661115323347493
+interpolation,DTXSID7037509,0.2025563073572299
+interpolation,DTXSID801336159,0.19060118966920048
+interpolation,DTXSID8023892,0.12600279149167987
+interpolation,DTXSID8031865,0.18749761122663033
+interpolation,DTXSID8032386,0.3041912168379301
+interpolation,DTXSID901018461,0.2431275627906868
+interpolation,DTXSID9022522,0.33593511726329484
+interpolation,DTXSID90909356,0.265271748918688
+interpolation,acenaphthylene,0.09087058274934108
+interpolation,"acetic acid, manganese (2+) salt",0.1234618931039615
+interpolation,acetylsalicylic acid,0.13638803449131578
+interpolation,allethrin,0.1406566445027058
+interpolation,auramine o,0.1299760011142554
+interpolation,benzo(a)pyrene,0.12796865393526874
+interpolation,benzo(e)pyrene,0.14427705802746457
+interpolation,benzo(k)fluoranthene,0.11647978193849975
+interpolation,bifenthrin,0.12548435533599422
+interpolation,bisphenol af,0.16495738502400845
+interpolation,boscalid,0.12559976709795478
+interpolation,busulfan,0.11112909452004939
+interpolation,"carbamic acid, butyl-, 3-iodo-2-propynyl ester",0.16646568780703416
+interpolation,carbofuran,0.3575820502376174
+interpolation,cariporide mesylate,0.0969876497204842
+interpolation,chlordane,0.2684875733405328
+interpolation,chlorendic acid,0.16627920982626523
+interpolation,chrysene,0.13067971666730982
+interpolation,clodinafop-propargyl,0.13544859481622942
+interpolation,clove leaf oil,0.13275214517419773
+interpolation,cp-409092,0.15748574207427773
+interpolation,cyfluthrin,0.10527379667925749
+interpolation,di(2-ethylhexyl) phthalate,0.09939895852229788
+interpolation,"dibenz(a,h)anthracene",0.13312563745839698
+interpolation,dichlorodiphenyltrichloroethane,0.21569130911789103
+interpolation,disulfiram,0.18966234255264305
+interpolation,endosulfan,0.39633854367537735
+interpolation,endrin,0.2123214347767463
+interpolation,eptc,0.09827917968810274
+interpolation,erythromycin,0.13845750478885474
+interpolation,esfenvalerate,0.13859799102366135
+interpolation,etofenprox,0.1732238858694293
+interpolation,firemaster 550,0.12001851171915656
+interpolation,flufenacet,0.1389272314900426
+interpolation,glycerol,0.11791706235076412
+interpolation,isodecyl diphenyl phosphate,0.10864087011743728
+interpolation,kepone,0.29286695103204374
+interpolation,l-ascorbic acid,0.06671589141570444
+interpolation,mancozeb,0.11887344092964085
+interpolation,methadone hydrochloride,0.15258587177765812
+interpolation,methimazole,0.11255694081769288
+interpolation,methoxychlor,0.257470832482222
+interpolation,molinate,0.07333112258023439
+interpolation,"o,p'-ddt",0.306051044297262
+interpolation,"p,p'-ddt",0.3093591661222763
+interpolation,permethrin,0.1554983838627993
+interpolation,pharmagsid_47330,0.11314591382944061
+interpolation,phenanthrene,0.11682732508361539
+interpolation,phenol isopropylated phosphate,0.18175711639443848
+interpolation,piperonyl butoxide,0.10565835165970228
+interpolation,prallethrin,0.10109602079260838
+interpolation,pravastin sodium,0.28174529021039735
+interpolation,pyrene,0.1566816277052598
+interpolation,tamoxifen,0.14006715628792307
+interpolation,tefluthrin,0.153931078726305
+interpolation,thiacloprid,0.1684639746917554
+interpolation,tributyltin methacrylate,0.12484874610860544
+interpolation,tributyltin methylacrylate,0.07801917397542917
+interpolation,triclosan,0.16077166006539415
+interpolation,triphenyl phosphite,0.2121321276488504
+interpolation,tris(2-chloroisopropyl) phosphate,0.13302541151409977
+interpolation_residual,1-methyl-4-phenylpyridinium iodide,0.1511978834360856
+interpolation_residual,"1h,1h,2h,2h-perfluorooctyl iodide - tp0001413",0.10833787610738743
+interpolation_residual,"2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",0.14876643822018168
+interpolation_residual,2-methoxyethanol,0.1610409236339425
+interpolation_residual,6-propyl-2-thiouracil,0.19015528102415677
+interpolation_residual,DTXSID0032520,0.2231922081492883
+interpolation_residual,DTXSID0037601,0.1891171787279952
+interpolation_residual,DTXSID1024174,0.16748649607117563
+interpolation_residual,DTXSID1032482,0.2343879142441284
+interpolation_residual,DTXSID1052741,0.14989375705814795
+interpolation_residual,DTXSID2033736,0.1925047090020931
+interpolation_residual,DTXSID2034625,0.10667097696276319
+interpolation_residual,DTXSID3020596,0.1439352158874923
+interpolation_residual,DTXSID3037709,0.17876892707368816
+interpolation_residual,DTXSID4024729,0.20814090384068387
+interpolation_residual,DTXSID4024983,0.1280503609718703
+interpolation_residual,DTXSID4032291,0.1801917929166825
+interpolation_residual,DTXSID4032580,0.4119734189417284
+interpolation_residual,DTXSID4034869,0.20089981075365143
+interpolation_residual,DTXSID4037586,0.24209152936904016
+interpolation_residual,DTXSID4046812,0.2999608209877314
+interpolation_residual,DTXSID4058104,0.250633553875898
+interpolation_residual,DTXSID5026259,0.17474980709645585
+interpolation_residual,DTXSID5030030,0.09530357468230517
+interpolation_residual,DTXSID5035084,0.13183734210789974
+interpolation_residual,DTXSID5035957,0.14650821322541183
+interpolation_residual,DTXSID6042286,0.13991155603013794
+interpolation_residual,DTXSID6042444,0.11379144787224917
+interpolation_residual,DTXSID701334843,0.20217464888597655
+interpolation_residual,DTXSID7032424,0.1328928071665014
+interpolation_residual,DTXSID7037509,0.24883403765612344
+interpolation_residual,DTXSID801336159,0.16338809923494832
+interpolation_residual,DTXSID8023892,0.11532819407530319
+interpolation_residual,DTXSID8031865,0.16681879405152938
+interpolation_residual,DTXSID8032386,0.265439586142554
+interpolation_residual,DTXSID901018461,0.27715063900554204
+interpolation_residual,DTXSID9022522,0.2650444887458151
+interpolation_residual,DTXSID90909356,0.24908999249255157
+interpolation_residual,acenaphthylene,0.09892105132400299
+interpolation_residual,"acetic acid, manganese (2+) salt",0.112203744580671
+interpolation_residual,acetylsalicylic acid,0.15813761320428582
+interpolation_residual,allethrin,0.16968712801116773
+interpolation_residual,auramine o,0.11448102001799554
+interpolation_residual,benzo(a)pyrene,0.14260452442224797
+interpolation_residual,benzo(e)pyrene,0.1626624782506703
+interpolation_residual,benzo(k)fluoranthene,0.14672360415002214
+interpolation_residual,bifenthrin,0.11472628487857067
+interpolation_residual,bisphenol af,0.1466996429485299
+interpolation_residual,boscalid,0.12609302199618574
+interpolation_residual,busulfan,0.15528649138876102
+interpolation_residual,"carbamic acid, butyl-, 3-iodo-2-propynyl ester",0.17664004522300922
+interpolation_residual,carbofuran,0.30891437681666345
+interpolation_residual,cariporide mesylate,0.10180069701884481
+interpolation_residual,chlordane,0.21750431567507547
+interpolation_residual,chlorendic acid,0.2133262669983157
+interpolation_residual,chrysene,0.1304438845158088
+interpolation_residual,clodinafop-propargyl,0.14575268225444896
+interpolation_residual,clove leaf oil,0.1219844854425372
+interpolation_residual,cp-409092,0.1540741414721043
+interpolation_residual,cyfluthrin,0.10524493737076944
+interpolation_residual,di(2-ethylhexyl) phthalate,0.12904152150663167
+interpolation_residual,"dibenz(a,h)anthracene",0.13845361426509836
+interpolation_residual,dichlorodiphenyltrichloroethane,0.17611350568754233
+interpolation_residual,disulfiram,0.18944645326028062
+interpolation_residual,endosulfan,0.3230154905525891
+interpolation_residual,endrin,0.2532905882544151
+interpolation_residual,eptc,0.12560631432405125
+interpolation_residual,erythromycin,0.1345755209534184
+interpolation_residual,esfenvalerate,0.12185169239328104
+interpolation_residual,etofenprox,0.15034590645904164
+interpolation_residual,firemaster 550,0.09513866149316716
+interpolation_residual,flufenacet,0.12447881430264927
+interpolation_residual,glycerol,0.1211135909702652
+interpolation_residual,isodecyl diphenyl phosphate,0.12023763575954362
+interpolation_residual,kepone,0.23373901252656362
+interpolation_residual,l-ascorbic acid,0.07705220198024337
+interpolation_residual,mancozeb,0.11496655709689517
+interpolation_residual,methadone hydrochloride,0.12898940115723873
+interpolation_residual,methimazole,0.11442267251922775
+interpolation_residual,methoxychlor,0.2431323671738729
+interpolation_residual,molinate,0.08604167413900145
+interpolation_residual,"o,p'-ddt",0.29232862040323476
+interpolation_residual,"p,p'-ddt",0.23691467813281072
+interpolation_residual,permethrin,0.13919817263588732
+interpolation_residual,pharmagsid_47330,0.12000828392571154
+interpolation_residual,phenanthrene,0.14562294795472247
+interpolation_residual,phenol isopropylated phosphate,0.1651339611081145
+interpolation_residual,piperonyl butoxide,0.09639930406694726
+interpolation_residual,prallethrin,0.13617141828401533
+interpolation_residual,pravastin sodium,0.28700270003527795
+interpolation_residual,pyrene,0.1627629456085633
+interpolation_residual,tamoxifen,0.1700943210231836
+interpolation_residual,tefluthrin,0.15502829910280588
+interpolation_residual,thiacloprid,0.17454670561679483
+interpolation_residual,tributyltin methacrylate,0.15046608667969688
+interpolation_residual,tributyltin methylacrylate,0.15646393630425884
+interpolation_residual,triclosan,0.1398795441539271
+interpolation_residual,triphenyl phosphite,0.22250833708399056
+interpolation_residual,tris(2-chloroisopropyl) phosphate,0.13994685810927293
+selected_residual,1-methyl-4-phenylpyridinium iodide,0.1511978834360856
+selected_residual,"1h,1h,2h,2h-perfluorooctyl iodide - tp0001413",0.10833787610738743
+selected_residual,"2,2-bis(4-hydroxyphenyl)-1,1,1-trichloroethane",0.14876643822018168
+selected_residual,2-methoxyethanol,0.1610409236339425
+selected_residual,6-propyl-2-thiouracil,0.19015528102415677
+selected_residual,DTXSID0032520,0.2231922081492883
+selected_residual,DTXSID0037601,0.1891171787279952
+selected_residual,DTXSID1024174,0.16748649607117563
+selected_residual,DTXSID1032482,0.2343879142441284
+selected_residual,DTXSID1052741,0.14989375705814795
+selected_residual,DTXSID2033736,0.1925047090020931
+selected_residual,DTXSID2034625,0.10667097696276319
+selected_residual,DTXSID3020596,0.1439352158874923
+selected_residual,DTXSID3037709,0.17876892707368816
+selected_residual,DTXSID4024729,0.20814090384068387
+selected_residual,DTXSID4024983,0.1280503609718703
+selected_residual,DTXSID4032291,0.1801917929166825
+selected_residual,DTXSID4032580,0.4119734189417284
+selected_residual,DTXSID4034869,0.20089981075365143
+selected_residual,DTXSID4037586,0.24209152936904016
+selected_residual,DTXSID4046812,0.2999608209877314
+selected_residual,DTXSID4058104,0.250633553875898
+selected_residual,DTXSID5026259,0.17474980709645585
+selected_residual,DTXSID5030030,0.09530357468230517
+selected_residual,DTXSID5035084,0.13183734210789974
+selected_residual,DTXSID5035957,0.14650821322541183
+selected_residual,DTXSID6042286,0.13991155603013794
+selected_residual,DTXSID6042444,0.11379144787224917
+selected_residual,DTXSID701334843,0.20217464888597655
+selected_residual,DTXSID7032424,0.1328928071665014
+selected_residual,DTXSID7037509,0.24883403765612344
+selected_residual,DTXSID801336159,0.16338809923494832
+selected_residual,DTXSID8023892,0.11532819407530319
+selected_residual,DTXSID8031865,0.16681879405152938
+selected_residual,DTXSID8032386,0.265439586142554
+selected_residual,DTXSID901018461,0.27715063900554204
+selected_residual,DTXSID9022522,0.2650444887458151
+selected_residual,DTXSID90909356,0.24908999249255157
+selected_residual,acenaphthylene,0.09892105132400299
+selected_residual,"acetic acid, manganese (2+) salt",0.112203744580671
+selected_residual,acetylsalicylic acid,0.15813761320428582
+selected_residual,allethrin,0.16968712801116773
+selected_residual,auramine o,0.11448102001799554
+selected_residual,benzo(a)pyrene,0.14260452442224797
+selected_residual,benzo(e)pyrene,0.1626624782506703
+selected_residual,benzo(k)fluoranthene,0.14672360415002214
+selected_residual,bifenthrin,0.11472628487857067
+selected_residual,bisphenol af,0.1466996429485299
+selected_residual,boscalid,0.12609302199618574
+selected_residual,busulfan,0.15528649138876102
+selected_residual,"carbamic acid, butyl-, 3-iodo-2-propynyl ester",0.17664004522300922
+selected_residual,carbofuran,0.30891437681666345
+selected_residual,cariporide mesylate,0.10180069701884481
+selected_residual,chlordane,0.21750431567507547
+selected_residual,chlorendic acid,0.2133262669983157
+selected_residual,chrysene,0.1304438845158088
+selected_residual,clodinafop-propargyl,0.14575268225444896
+selected_residual,clove leaf oil,0.1219844854425372
+selected_residual,cp-409092,0.1540741414721043
+selected_residual,cyfluthrin,0.10524493737076944
+selected_residual,di(2-ethylhexyl) phthalate,0.12904152150663167
+selected_residual,"dibenz(a,h)anthracene",0.13845361426509836
+selected_residual,dichlorodiphenyltrichloroethane,0.17611350568754233
+selected_residual,disulfiram,0.18944645326028062
+selected_residual,endosulfan,0.3230154905525891
+selected_residual,endrin,0.2532905882544151
+selected_residual,eptc,0.12560631432405125
+selected_residual,erythromycin,0.1345755209534184
+selected_residual,esfenvalerate,0.12185169239328104
+selected_residual,etofenprox,0.15034590645904164
+selected_residual,firemaster 550,0.09513866149316716
+selected_residual,flufenacet,0.12447881430264927
+selected_residual,glycerol,0.1211135909702652
+selected_residual,isodecyl diphenyl phosphate,0.12023763575954362
+selected_residual,kepone,0.23373901252656362
+selected_residual,l-ascorbic acid,0.07705220198024337
+selected_residual,mancozeb,0.11496655709689517
+selected_residual,methadone hydrochloride,0.12898940115723873
+selected_residual,methimazole,0.11442267251922775
+selected_residual,methoxychlor,0.2431323671738729
+selected_residual,molinate,0.08604167413900145
+selected_residual,"o,p'-ddt",0.29232862040323476
+selected_residual,"p,p'-ddt",0.23691467813281072
+selected_residual,permethrin,0.13919817263588732
+selected_residual,pharmagsid_47330,0.12000828392571154
+selected_residual,phenanthrene,0.14562294795472247
+selected_residual,phenol isopropylated phosphate,0.1651339611081145
+selected_residual,piperonyl butoxide,0.09639930406694726
+selected_residual,prallethrin,0.13617141828401533
+selected_residual,pravastin sodium,0.28700270003527795
+selected_residual,pyrene,0.1627629456085633
+selected_residual,tamoxifen,0.1700943210231836
+selected_residual,tefluthrin,0.15502829910280588
+selected_residual,thiacloprid,0.17454670561679483
+selected_residual,tributyltin methacrylate,0.15046608667969688
+selected_residual,tributyltin methylacrylate,0.15646393630425884
+selected_residual,triclosan,0.1398795441539271
+selected_residual,triphenyl phosphite,0.22250833708399056
+selected_residual,tris(2-chloroisopropyl) phosphate,0.13994685810927293

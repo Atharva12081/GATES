@@ -1,0 +1,26 @@
+{
+  "neurochip_twin": {
+    "commit": "f9848800dfab66a8bc005e6b3087153eeaabe9ac",
+    "license": "MIT",
+    "numerical_document_audit": "passed",
+    "bundle_verified_files": 16,
+    "bundle_total_files": 17,
+    "bundle_status": "failed",
+    "failed_file": "data_bundle/transform.json",
+    "actual_sha256": "a3d8ddbda653ee7ac7b29b529f3207d034d750d38b2a59a19ca8b71560389dc0",
+    "manifest_sha256": "4310262d918dbfb218458fa80f58fabaab1872d26c6fc3ee06dc1084b7ea6cae"
+  },
+  "neuroforecast": {
+    "commit": "3c2f55281d06703a4726fe349c59b6419611dd54",
+    "license": "MIT",
+    "published_values_checked": 436,
+    "status": "passed"
+  },
+  "three_pointer": {
+    "commit": "6c5007237cf29031cb670ef952ec2974c5f3235e",
+    "license": "MIT",
+    "anchorboost_self_check": "passed",
+    "strong_baseline_verified_files": 87,
+    "status": "passed"
+  }
+}

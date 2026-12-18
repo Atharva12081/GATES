@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "1696_hidden_responses": true,
+    "99_unique_groups": true,
+    "all_reported_primary_metrics_match": true,
+    "seven_true_calls_deferred": true,
+    "ten_false_discoveries_removed": true,
+    "wrong_decisions_reduced_by_ten": true
+  },
+  "evidence_class": "independent code-path audit of nested development evidence",
+  "inputs": {
+    "artifacts/act/research/competitor_transfer/agreement_mechanism_summary.json": "f21c82b5a33a03a3bb199e0e8566cd0bb0ed5d8230faf067a4d304e5bb5a9ecb",
+    "artifacts/act/research/competitor_transfer/h1_oof_predictions_with_selected.parquet": "cf3bd7913740131dfa7dce9ee0d1acb94c6f0f209f9aa4d04deebea9de897b36",
+    "artifacts/act/research/competitor_transfer/h6_agreement_triage.json": "2f9b5889ad7c04fd2d146a3c1b9d5fb48e47397306100b0113b3439506eaccbf"
+  },
+  "mechanism": {
+    "false_discoveries_removed": 10,
+    "gates_calls_removed": 17,
+    "opposite_sign_joint_calls": 0,
+    "true_effect_calls_deferred": 7
+  },
+  "metric_checks": {
+    "agreement.decisive_coverage": true,
+    "agreement.effect_precision": true,
+    "agreement.missed_effects": true,
+    "agreement.protected_recall": true,
+    "agreement.selective_risk": true,
+    "agreement.unresolved": true,
+    "agreement.wrong_decisions": true,
+    "gates.decisive_coverage": true,
+    "gates.effect_precision": true,
+    "gates.missed_effects": true,
+    "gates.protected_recall": true,
+    "gates.selective_risk": true,
+    "gates.unresolved": true,
+    "gates.wrong_decisions": true
+  },
+  "recomputed": {
+    "agreement": {
+      "decisive_coverage": 0.3136792452830189,
+      "effect_precision": 0.8734939759036144,
+      "missed_effects": 11,
+      "protected_recall": 0.9591078066914498,
+      "selective_risk": 0.06015037593984962,
+      "unresolved": 1164,
+      "wrong_decisions": 32
+    },
+    "gates": {
+      "decisive_coverage": 0.28714622641509435,
+      "effect_precision": 0.8306010928961749,
+      "missed_effects": 11,
+      "protected_recall": 0.9591078066914498,
+      "selective_risk": 0.08624229979466119,
+      "unresolved": 1209,
+      "wrong_decisions": 42
+    }
+  },
+  "schema": "gates-act-agreement-mechanism-audit-v1",
+  "status": "PASS"
+}

@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "canonical_integration_rejected": true,
+    "common_vehicle_accounting_makes_16_of_32": true,
+    "direct_effect_calls_equal_observed_reference": true,
+    "direct_no_effect_calls_equal_observed_reference_complement": true,
+    "each_run_has_28_treated_decision_cells": true,
+    "each_run_observes_12_treated_cells": true,
+    "early_stopping_disabled": true,
+    "effect_and_no_effect_never_overlap": true,
+    "five_policies_present": true,
+    "h1_gate_rejected": true,
+    "h2_gate_rejected": true,
+    "held_rows_have_one_outer_fold": true,
+    "identical_truth_rows_for_every_policy": true,
+    "metrics_recompute_conditional_max_variance": true,
+    "metrics_recompute_highest_three_doses": true,
+    "metrics_recompute_highest_three_matched_risk": true,
+    "metrics_recompute_maximin": true,
+    "metrics_recompute_middle_high_sentinels": true,
+    "precision_interval_favors_highest_three": true,
+    "recall_interval_does_not_clear_zero": true,
+    "risk_interval_favors_highest_three": true
+  },
+  "cost_interpretation": "12/28 treated response cells are directly observed per run; four shared vehicle controls make the physical assay budget 16/32. Decision metrics exclude vehicle cells.",
+  "evidence_boundary": "Repeated nested development on 99 previously examined compound groups; not independent confirmation and not a laboratory-session saving.",
+  "schema": "gates-act-direct-discovery-independent-audit-v1",
+  "sha256": {
+    "direct_discovery_decisions.parquet": "1849a29bc19d4ebc73d34c1d23a2ff1f12b3a3b606d21f972cca7dcba0a7697c",
+    "direct_discovery_metrics.csv": "95181308c33745194f8f6df901feec041f1034c104720a3e45a4ead228f26e9a",
+    "direct_discovery_summary.json": "16ad691d3af73669690d380e86bd93c01de9479e56a9d3ace69b06f18a996adb"
+  },
+  "status": "PASS"
+}

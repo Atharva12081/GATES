@@ -1,0 +1,1098 @@
+                                        M03869 Acetaminophen 0   M03869 Acetaminophen 0.1   M03869 Acetaminophen 1         M03869 Acetaminophen 10   M03869 Acetaminophen 30   M03869 Acetaminophen 90
+
+                                                                                                                                                                                                         Spheroid Number
+                                                                                                                                                                                                            1
+                                                                                                                                                                                                            2
+                                                                                                                                                                                                            3
+                                 0.75
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                            4
+                                                                                                                                                                                                            5
+                                                                                                                                                                                                            6
+                                                                                                                                                                                                            7
+                                 0.50
+                                                                                                                                                                                                            8
+                                                                                                                                                                                                            9
+                                                                                                                                                                                                            10
+                                                                                                                                                                                                            11
+                                 0.25                                                                                                                                                                       12
+                                                                                                                                                                                                            13
+                                                                                                                                                                                                            14
+                                                                                                                                                                                                            15
+
+                                 0.00                                                                                                                                                                       16
+
+                                           5                10       5                10       5                10            5                10       5                10       5                10
+                                                                                                                     Day
+                                        M04149 Acetaminophen 0   M04149 Acetaminophen 0.1   M04149 Acetaminophen 1         M04149 Acetaminophen 10   M04149 Acetaminophen 30   M04149 Acetaminophen 90   Spheroid Number
+                                 1.25
+                                                                                                                                                                                                            1
+                                                                                                                                                                                                            2
+                                                                                                                                                                                                            3
+                                 1.00                                                                                                                                                                       4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                            5
+                                                                                                                                                                                                            6
+
+                                 0.75                                                                                                                                                                       7
+                                                                                                                                                                                                            8
+                                                                                                                                                                                                            9
+                                                                                                                                                                                                            10
+                                 0.50
+                                                                                                                                                                                                            11
+                                                                                                                                                                                                            12
+                                                                                                                                                                                                            13
+                                 0.25                                                                                                                                                                       14
+                                                                                                                                                                                                            15
+                                                                                                                                                                                                            16
+
+                                 0.00                                                                                                                                                                       17
+                                                                                                                                                                                                            18
+                                           5                10       5                10       5                10            5                10       5                10       5                10
+                                                                                                                     Day
+                                        M03864 Acetaminophen 0   M03864 Acetaminophen 0.1   M03864 Acetaminophen 1         M03864 Acetaminophen 10   M03864 Acetaminophen 30   M03864 Acetaminophen 90   Spheroid Number
+                                 1.00
+                                                                                                                                                                                                            1
+                                                                                                                                                                                                            2
+                                                                                                                                                                                                            3
+                                                                                                                                                                                                            4
+                                 0.75
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                            5
+                                                                                                                                                                                                            6
+                                                                                                                                                                                                            7
+                                                                                                                                                                                                            8
+                                 0.50                                                                                                                                                                       9
+                                                                                                                                                                                                            10
+                                                                                                                                                                                                            11
+                                                                                                                                                                                                            12
+
+                                 0.25                                                                                                                                                                       13
+                                                                                                                                                                                                            14
+                                                                                                                                                                                                            15
+                                                                                                                                                                                                            16
+
+                                 0.00                                                                                                                                                                       17
+                                                                                                                                                                                                            18
+                                           5                10       5                10       5                10            5                10       5                10       5                10
+                                                                                                                     Day
+                                       M04145 Acetaminophen 0   M04145 Acetaminophen 0.1   M04145 Acetaminophen 1         M04145 Acetaminophen 10   M04145 Acetaminophen 30   M04145 Acetaminophen 90
+
+                                                                                                                                                                                                        Spheroid Number
+                                                                                                                                                                                                           1
+                                 1.5                                                                                                                                                                       2
+                                                                                                                                                                                                           3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           4
+                                                                                                                                                                                                           5
+                                                                                                                                                                                                           6
+                                 1.0
+                                                                                                                                                                                                           7
+                                                                                                                                                                                                           8
+                                                                                                                                                                                                           9
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                 0.5
+                                                                                                                                                                                                           12
+                                                                                                                                                                                                           13
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+
+                                 0.0                                                                                                                                                                       16
+
+                                          5                10       5                10       5                10            5                 10      5                 10      5                 10
+                                                                                                                    Day
+                                       M03861 Amoxicillin 0        M03861 Amoxicillin 0.1    M03861 Amoxicillin 1              M03861 Amoxicillin 10        M03861 Amoxicillin 30        M03861 Amoxicillin 90
+
+
+                                 1.5
+
+
+
+                                                                                                                                                                                                                      Spheroid Number
+                                                                                                                                                                                                                         1      12
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                                         2      13
+
+                                 1.0                                                                                                                                                                                     3      14
+                                                                                                                                                                                                                         4      15
+                                                                                                                                                                                                                         5      16
+                                                                                                                                                                                                                         6      17
+                                                                                                                                                                                                                         7      18
+                                                                                                                                                                                                                         8      19
+                                 0.5
+                                                                                                                                                                                                                         9      20
+                                                                                                                                                                                                                         10     21
+                                                                                                                                                                                                                         11     22
+
+
+
+                                 0.0
+
+                                        5                     10     5                  10    5                     10           5                     10     5                     10     5                     10
+                                                                                                                         Day
+                                                                                                                                                                                     Spheroid Number
+                                     M04698 Amoxicillin 0        M04698 Amoxicillin 0.1        M04698 Amoxicillin 1        M04698 Amoxicillin 10        M04698 Amoxicillin 30
+                                                                                                                                                                                        1
+                                                                                                                                                                                        2
+                                 3
+                                                                                                                                                                                        3
+                                                                                                                                                                                        4
+                                                                                                                                                                                        5
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                        6
+                                                                                                                                                                                        7
+                                 2
+                                                                                                                                                                                        8
+                                                                                                                                                                                        9
+                                                                                                                                                                                        10
+                                                                                                                                                                                        11
+                                                                                                                                                                                        12
+                                 1                                                                                                                                                      13
+                                                                                                                                                                                        14
+                                                                                                                                                                                        15
+                                                                                                                                                                                        16
+                                                                                                                                                                                        17
+
+                                 0                                                                                                                                                      18
+                                                                                                                                                                                        19
+                                     5                      10   5                        10   5                      10   5                       10   5                       10
+                                                                                                      Day                                                                               20
+                                     M04688 Amoxicillin 0        M04688 Amoxicillin 0.1    M04688 Amoxicillin 1              M04688 Amoxicillin 10        M04688 Amoxicillin 30        M04688 Amoxicillin 90
+
+
+                                 3
+
+
+                                                                                                                                                                                                                    Spheroid Number
+                                                                                                                                                                                                                       1      12
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                                       2      13
+                                                                                                                                                                                                                       3      14
+                                 2
+                                                                                                                                                                                                                       4      15
+                                                                                                                                                                                                                       5      16
+                                                                                                                                                                                                                       6      17
+                                                                                                                                                                                                                       7      18
+                                                                                                                                                                                                                       8      19
+                                 1
+                                                                                                                                                                                                                       9      20
+                                                                                                                                                                                                                       10     21
+                                                                                                                                                                                                                       11     22
+
+
+
+
+                                 0
+
+                                      5                     10     5                  10    5                     10          5                      10    5                      10    5                      10
+                                                                                                                       Day
+                                       M04840 BDE47 0        M04840 BDE47 0.1        M04840 BDE47 1              M04840 BDE47 10        M04840 BDE47 30        M04840 BDE47 90
+
+
+                                                                                                                                                                                      Spheroid Number
+                                 0.8
+                                                                                                                                                                                         1
+                                                                                                                                                                                         2
+                                                                                                                                                                                         3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                 0.6                                                                                                                                                     4
+                                                                                                                                                                                         5
+                                                                                                                                                                                         6
+                                                                                                                                                                                         7
+                                 0.4                                                                                                                                                     8
+                                                                                                                                                                                         9
+                                                                                                                                                                                         10
+                                                                                                                                                                                         11
+                                 0.2                                                                                                                                                     12
+                                                                                                                                                                                         13
+                                                                                                                                                                                         14
+                                                                                                                                                                                         15
+                                 0.0
+
+                                       5                10   5                  10   5                10         5                 10   5                 10   5                 10
+                                                                                                           Day
+                                       M04833 BDE47 0        M04833 BDE47 0.1        M04833 BDE47 1              M04833 BDE47 10        M04833 BDE47 30        M04833 BDE47 90
+                                                                                                                                                                                      Spheroid Number
+                                                                                                                                                                                         1
+
+                                 1.5                                                                                                                                                     2
+                                                                                                                                                                                         3
+                                                                                                                                                                                         4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                         5
+                                                                                                                                                                                         6
+                                 1.0                                                                                                                                                     7
+                                                                                                                                                                                         8
+                                                                                                                                                                                         9
+                                                                                                                                                                                         10
+                                                                                                                                                                                         11
+                                 0.5                                                                                                                                                     12
+                                                                                                                                                                                         13
+                                                                                                                                                                                         14
+                                                                                                                                                                                         15
+                                                                                                                                                                                         16
+                                 0.0
+                                                                                                                                                                                         17
+                                       5                10   5                  10   5                10         5                 10   5                 10   5                 10
+                                                                                                           Day
+                                           M04827 BDE47 0            M04827 BDE47 1            M04827 BDE47 10            M04827 BDE47 30            M04827 BDE47 90
+                                                                                                                                                                            Spheroid Number
+                                                                                                                                                                               1
+                                                                                                                                                                               2
+                                                                                                                                                                               3
+                                 1.5
+                                                                                                                                                                               4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                               5
+                                                                                                                                                                               6
+                                                                                                                                                                               7
+                                 1.0                                                                                                                                           8
+                                                                                                                                                                               9
+                                                                                                                                                                               10
+                                                                                                                                                                               11
+
+                                 0.5                                                                                                                                           12
+                                                                                                                                                                               13
+                                                                                                                                                                               14
+                                                                                                                                                                               15
+                                                                                                                                                                               16
+                                 0.0
+                                                                                                                                                                               17
+                                       5                    10   5                    10   5                     10   5                     10   5                     10
+                                                                                                    Day
+                                           M04838 BDE47 0            M04838 BDE47 0.1                  M04838 BDE47 1            M04838 BDE47 10
+
+                                                                                                                                                        Spheroid Number
+                                 1.2
+                                                                                                                                                           1
+                                                                                                                                                           2
+                                                                                                                                                           3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                           4
+                                                                                                                                                           5
+                                 0.8
+                                                                                                                                                           6
+                                                                                                                                                           7
+                                                                                                                                                           8
+                                                                                                                                                           9
+                                                                                                                                                           10
+                                 0.4                                                                                                                       11
+                                                                                                                                                           12
+                                                                                                                                                           13
+                                                                                                                                                           14
+                                                                                                                                                           15
+
+                                 0.0                                                                                                                       16
+
+                                       5                    10   5                      10         5                    10   5                     10
+                                                                                             Day
+                                       M04689 Dieldrin 0        M04689 Dieldrin 0.1        M04689 Dieldrin 1              M04689 Dieldrin 10        M04689 Dieldrin 30        M04689 Dieldrin 90
+                                                                                                                                                                                                        Spheroid Number
+                                                                                                                                                                                                           1
+                                                                                                                                                                                                           2
+                                                                                                                                                                                                           3
+                                                                                                                                                                                                           4
+                                 0.9
+                                                                                                                                                                                                           5
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           6
+                                                                                                                                                                                                           7
+                                                                                                                                                                                                           8
+                                 0.6
+                                                                                                                                                                                                           9
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                                                                                                                                                                                           12
+
+                                 0.3                                                                                                                                                                       13
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+                                                                                                                                                                                                           16
+                                                                                                                                                                                                           17
+                                 0.0
+                                                                                                                                                                                                           18
+                                       5                   10   5                     10   5                   10         5                    10   5                    10   5                    10      19
+                                                                                                                    Day
+                                       M04693 Dieldrin 0        M04693 Dieldrin 0.1        M04693 Dieldrin 1              M04693 Dieldrin 10        M04693 Dieldrin 30        M04693 Dieldrin 90
+                                                                                                                                                                                                        Spheroid Number
+                                 2.0                                                                                                                                                                       1
+                                                                                                                                                                                                           2
+                                                                                                                                                                                                           3
+                                                                                                                                                                                                           4
+
+                                 1.5                                                                                                                                                                       5
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           6
+                                                                                                                                                                                                           7
+                                                                                                                                                                                                           8
+                                                                                                                                                                                                           9
+                                 1.0
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                                                                                                                                                                                           12
+                                                                                                                                                                                                           13
+                                 0.5
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+                                                                                                                                                                                                           16
+                                                                                                                                                                                                           17
+                                 0.0
+                                                                                                                                                                                                           18
+                                       5                   10   5                     10   5                   10         5                    10   5                    10   5                    10      19
+                                                                                                                    Day
+                                       M04690 Dieldrin 0        M04690 Dieldrin 0.1        M04690 Dieldrin 1              M04690 Dieldrin 10        M04690 Dieldrin 30        M04690 Dieldrin 90
+                                                                                                                                                                                                        Spheroid Number
+                                                                                                                                                                                                           1
+                                                                                                                                                                                                           2
+                                 2.0
+                                                                                                                                                                                                           3
+                                                                                                                                                                                                           4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           5
+
+                                 1.5                                                                                                                                                                       6
+                                                                                                                                                                                                           7
+                                                                                                                                                                                                           8
+                                                                                                                                                                                                           9
+                                 1.0
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                                                                                                                                                                                           12
+
+                                 0.5                                                                                                                                                                       13
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+                                                                                                                                                                                                           16
+                                 0.0
+                                                                                                                                                                                                           17
+                                       5                   10   5                     10   5                   10         5                    10   5                    10   5                    10
+                                                                                                                    Day
+                                     M04685 Dieldrin 0        M04685 Dieldrin 0.1        M04685 Dieldrin 1              M04685 Dieldrin 10        M04685 Dieldrin 30        M04685 Dieldrin 90
+                                 3                                                                                                                                                                    Spheroid Number
+                                                                                                                                                                                                         1
+                                                                                                                                                                                                         2
+                                                                                                                                                                                                         3
+                                                                                                                                                                                                         4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                         5
+                                 2
+                                                                                                                                                                                                         6
+                                                                                                                                                                                                         7
+                                                                                                                                                                                                         8
+                                                                                                                                                                                                         9
+                                                                                                                                                                                                         10
+
+                                 1                                                                                                                                                                       11
+                                                                                                                                                                                                         12
+                                                                                                                                                                                                         13
+                                                                                                                                                                                                         14
+                                                                                                                                                                                                         15
+                                                                                                                                                                                                         16
+                                 0
+                                                                                                                                                                                                         17
+                                     5                   10   5                     10   5                   10         5                    10   5                    10   5                    10
+                                                                                                                  Day
+                                       M04145 Loperamide 0        M04145 Loperamide 0.1    M04145 Loperamide 1              M04145 Loperamide 10    M04145 Loperamide 30    M04145 Loperamide 90
+
+
+
+
+                                                                                                                                                                                                    Spheroid Number
+                                                                                                                                                                                                       1      14
+                                 0.9
+                                                                                                                                                                                                       2      15
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                       3      16
+                                                                                                                                                                                                       4      17
+                                                                                                                                                                                                       5      18
+                                 0.6
+                                                                                                                                                                                                       6      19
+                                                                                                                                                                                                       7      20
+                                                                                                                                                                                                       8      21
+                                                                                                                                                                                                       9      22
+
+                                 0.3                                                                                                                                                                   10     23
+                                                                                                                                                                                                       11     24
+                                                                                                                                                                                                       12     25
+                                                                                                                                                                                                       13
+
+
+                                 0.0
+
+                                        5                    10     5                 10    5                    10           5                10     5                10     5                10
+                                                                                                                      Day
+                                                                                                                                                                                                     Spheroid Number
+                                        M04149 Loperamide 0        M04149 Loperamide 0.1    M04149 Loperamide 1              M04149 Loperamide 10    M04149 Loperamide 30    M04149 Loperamide 90
+                                                                                                                                                                                                        1
+                                                                                                                                                                                                        2
+                                                                                                                                                                                                        3
+                                                                                                                                                                                                        4
+                                 0.15
+                                                                                                                                                                                                        5
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                        6
+                                                                                                                                                                                                        7
+                                                                                                                                                                                                        8
+
+                                 0.10                                                                                                                                                                   9
+                                                                                                                                                                                                        10
+                                                                                                                                                                                                        11
+                                                                                                                                                                                                        12
+                                                                                                                                                                                                        13
+                                 0.05
+                                                                                                                                                                                                        14
+                                                                                                                                                                                                        15
+                                                                                                                                                                                                        16
+                                                                                                                                                                                                        17
+
+                                 0.00                                                                                                                                                                   18
+                                                                                                                                                                                                        19
+                                         5                    10     5                 10    5                    10           5                10     5                10     5                10
+                                                                                                                       Day                                                                              20
+                                       M03864 Loperamide 0        M03864 Loperamide 0.1    M03864 Loperamide 1              M03864 Loperamide 10    M03864 Loperamide 30    M03864 Loperamide 90
+
+
+
+
+                                                                                                                                                                                                    Spheroid Number
+                                 0.6
+                                                                                                                                                                                                       1      12
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                       2      13
+                                                                                                                                                                                                       3      14
+                                                                                                                                                                                                       4      15
+                                 0.4                                                                                                                                                                   5      16
+                                                                                                                                                                                                       6      17
+                                                                                                                                                                                                       7      18
+                                                                                                                                                                                                       8      19
+
+                                 0.2                                                                                                                                                                   9      20
+                                                                                                                                                                                                       10     21
+                                                                                                                                                                                                       11     22
+
+
+
+                                 0.0
+
+                                        5                    10     5                 10    5                    10           5                10     5                10     5                10
+                                                                                                                      Day
+                                       M03869 Loperamide 0        M03869 Loperamide 0.1    M03869 Loperamide 1              M03869 Loperamide 10    M03869 Loperamide 30    M03869 Loperamide 90
+                                                                                                                                                                                                    Spheroid Number
+                                                                                                                                                                                                       1
+                                 1.5                                                                                                                                                                   2
+                                                                                                                                                                                                       3
+                                                                                                                                                                                                       4
+                                                                                                                                                                                                       5
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                       6
+
+                                 1.0                                                                                                                                                                   7
+                                                                                                                                                                                                       8
+                                                                                                                                                                                                       9
+                                                                                                                                                                                                       10
+                                                                                                                                                                                                       11
+                                                                                                                                                                                                       12
+                                 0.5
+                                                                                                                                                                                                       13
+                                                                                                                                                                                                       14
+                                                                                                                                                                                                       15
+                                                                                                                                                                                                       16
+                                                                                                                                                                                                       17
+                                 0.0
+                                                                                                                                                                                                       18
+                                        5                    10     5                 10    5                    10           5                10     5                10     5                10      19
+                                                                                                                      Day
+                                       M03861 Methylmercury 0   M03861 Methylmercury 0.1   M03861 Methylmercury 1         M03861 Methylmercury 10   M03861 Methylmercury 30   M03861 Methylmercury 90
+                                                                                                                                                                                                        Spheroid Number
+                                                                                                                                                                                                           1
+                                 0.4                                                                                                                                                                       2
+                                                                                                                                                                                                           3
+                                                                                                                                                                                                           4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           5
+                                 0.3
+                                                                                                                                                                                                           6
+                                                                                                                                                                                                           7
+                                                                                                                                                                                                           8
+                                                                                                                                                                                                           9
+                                 0.2
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                                                                                                                                                                                           12
+                                 0.1                                                                                                                                                                       13
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+                                                                                                                                                                                                           16
+                                 0.0
+                                                                                                                                                                                                           17
+                                          5                10       5                 10      5                10            5                 10      5                 10      5                 10
+                                                                                                                    Day
+                                       M04688 Methylmercury 0   M04688 Methylmercury 0.1   M04688 Methylmercury 1         M04688 Methylmercury 10   M04688 Methylmercury 30   M04688 Methylmercury 90
+
+                                                                                                                                                                                                        Spheroid Number
+                                                                                                                                                                                                           1
+                                                                                                                                                                                                           2
+                                 0.6
+                                                                                                                                                                                                           3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           4
+                                                                                                                                                                                                           5
+                                                                                                                                                                                                           6
+
+                                 0.4                                                                                                                                                                       7
+                                                                                                                                                                                                           8
+                                                                                                                                                                                                           9
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                 0.2
+                                                                                                                                                                                                           12
+                                                                                                                                                                                                           13
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+
+                                 0.0                                                                                                                                                                       16
+
+                                          5                10       5                 10      5                10            5                 10      5                 10      5                 10
+                                                                                                                    Day
+                                       M04838 Methylmercury 0   M04838 Methylmercury 0.1   M04838 Methylmercury 1         M04838 Methylmercury 10   M04838 Methylmercury 30   M04838 Methylmercury 90
+
+                                                                                                                                                                                                        Spheroid Number
+                                                                                                                                                                                                           1
+                                                                                                                                                                                                           2
+                                                                                                                                                                                                           3
+                                 0.9
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                           4
+                                                                                                                                                                                                           5
+                                                                                                                                                                                                           6
+                                                                                                                                                                                                           7
+                                 0.6
+                                                                                                                                                                                                           8
+                                                                                                                                                                                                           9
+                                                                                                                                                                                                           10
+                                                                                                                                                                                                           11
+                                 0.3                                                                                                                                                                       12
+                                                                                                                                                                                                           13
+                                                                                                                                                                                                           14
+                                                                                                                                                                                                           15
+
+                                 0.0                                                                                                                                                                       16
+
+                                          5                10       5                 10      5                10            5                 10      5                 10      5                 10
+                                                                                                                    Day
+                                       M03869 Valproic Acid 0    M03869 Valproic Acid 0.1   M03869 Valproic Acid 1          M03869 Valproic Acid 10    M03869 Valproic Acid 30    M03869 Valproic Acid 90
+                                                                                                                                                                                                             Spheroid Number
+                                                                                                                                                                                                                1
+                                 0.4
+                                                                                                                                                                                                                2
+                                                                                                                                                                                                                3
+                                                                                                                                                                                                                4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                                5
+                                 0.3
+                                                                                                                                                                                                                6
+                                                                                                                                                                                                                7
+                                                                                                                                                                                                                8
+
+                                 0.2                                                                                                                                                                            9
+                                                                                                                                                                                                                10
+                                                                                                                                                                                                                11
+                                                                                                                                                                                                                12
+                                 0.1                                                                                                                                                                            13
+                                                                                                                                                                                                                14
+                                                                                                                                                                                                                15
+                                                                                                                                                                                                                16
+                                 0.0
+                                                                                                                                                                                                                17
+                                         5                  10      5                  10     5                  10            5                  10      5                  10      5                  10
+                                                                                                                      Day
+                                       M03864 Valproic Acid 0    M03864 Valproic Acid 0.1   M03864 Valproic Acid 1          M03864 Valproic Acid 10    M03864 Valproic Acid 30    M03864 Valproic Acid 90
+
+
+
+
+                                 0.4                                                                                                                                                                         Spheroid Number
+                                                                                                                                                                                                                1      12
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                                2      13
+                                                                                                                                                                                                                3      14
+                                 0.3
+                                                                                                                                                                                                                4      15
+                                                                                                                                                                                                                5      16
+                                                                                                                                                                                                                6      17
+                                 0.2                                                                                                                                                                            7      18
+                                                                                                                                                                                                                8      19
+                                                                                                                                                                                                                9      20
+
+                                 0.1                                                                                                                                                                            10     21
+                                                                                                                                                                                                                11     22
+
+
+
+                                 0.0
+
+                                         5                  10      5                  10     5                  10            5                  10      5                  10      5                  10
+                                                                                                                      Day
+                                       M03861 Valproic Acid 0    M03861 Valproic Acid 0.1   M03861 Valproic Acid 1          M03861 Valproic Acid 10    M03861 Valproic Acid 30    M03861 Valproic Acid 90
+                                 0.5
+
+                                                                                                                                                                                                             Spheroid Number
+                                                                                                                                                                                                                1
+                                 0.4                                                                                                                                                                            2
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                                3
+                                                                                                                                                                                                                4
+
+                                 0.3                                                                                                                                                                            5
+                                                                                                                                                                                                                6
+                                                                                                                                                                                                                7
+                                                                                                                                                                                                                8
+                                 0.2
+                                                                                                                                                                                                                9
+                                                                                                                                                                                                                10
+                                                                                                                                                                                                                11
+                                 0.1                                                                                                                                                                            12
+                                                                                                                                                                                                                13
+                                                                                                                                                                                                                14
+
+                                 0.0
+
+                                         5                  10      5                  10     5                  10            5                  10      5                  10      5                  10
+                                                                                                                      Day
+                                           M04693 BPA 0        M04693 BPA 0.1            M04693 BPA 1              M04693 BPA 10        M04693 BPA 30        M04693 BPA 90
+
+
+                                                                                                                                                                                  Spheroid Number
+                                 0.6                                                                                                                                                 1
+                                                                                                                                                                                     2
+                                                                                                                                                                                     3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                     4
+                                                                                                                                                                                     5
+                                 0.4
+                                                                                                                                                                                     6
+                                                                                                                                                                                     7
+                                                                                                                                                                                     8
+                                                                                                                                                                                     9
+                                                                                                                                                                                     10
+                                 0.2
+                                                                                                                                                                                     11
+                                                                                                                                                                                     12
+                                                                                                                                                                                     13
+                                                                                                                                                                                     14
+                                                                                                                                                                                     15
+                                 0.0
+
+                                       5                  10   5                10   5                  10         5               10   5               10   5               10
+                                                                                                             Day
+                                           M04827 BPA 0        M04827 BPA 0.1            M04827 BPA 1              M04827 BPA 10        M04827 BPA 30        M04827 BPA 90
+                                                                                                                                                                                  Spheroid Number
+                                 1.5
+                                                                                                                                                                                     1
+                                                                                                                                                                                     2
+                                                                                                                                                                                     3
+                                                                                                                                                                                     4
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                     5
+                                 1.0                                                                                                                                                 6
+                                                                                                                                                                                     7
+                                                                                                                                                                                     8
+                                                                                                                                                                                     9
+                                                                                                                                                                                     10
+
+                                 0.5                                                                                                                                                 11
+                                                                                                                                                                                     12
+                                                                                                                                                                                     13
+                                                                                                                                                                                     14
+                                                                                                                                                                                     15
+                                                                                                                                                                                     16
+                                 0.0
+                                                                                                                                                                                     17
+                                       5                  10   5                10   5                  10         5               10   5               10   5               10
+                                                                                                             Day
+                                            M04833 BPA 0        M04833 BPA 0.1            M04833 BPA 1              M04833 BPA 10        M04833 BPA 30        M04833 BPA 90
+                                 1.25
+                                                                                                                                                                                   Spheroid Number
+                                                                                                                                                                                      1
+                                                                                                                                                                                      2
+                                 1.00
+                                                                                                                                                                                      3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                      4
+                                                                                                                                                                                      5
+                                 0.75                                                                                                                                                 6
+                                                                                                                                                                                      7
+                                                                                                                                                                                      8
+                                                                                                                                                                                      9
+                                 0.50
+                                                                                                                                                                                      10
+                                                                                                                                                                                      11
+                                                                                                                                                                                      12
+                                 0.25
+                                                                                                                                                                                      13
+                                                                                                                                                                                      14
+                                                                                                                                                                                      15
+
+                                 0.00                                                                                                                                                 16
+
+                                        5                  10   5                10   5                  10         5               10   5               10   5               10
+                                                                                                              Day
+                                           M04840 BPA 0        M04840 BPA 0.1            M04840 BPA 1              M04840 BPA 10        M04840 BPA 30        M04840 BPA 90
+
+                                                                                                                                                                                  Spheroid Number
+                                                                                                                                                                                     1
+                                                                                                                                                                                     2
+
+                                 0.9                                                                                                                                                 3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                     4
+                                                                                                                                                                                     5
+                                                                                                                                                                                     6
+                                                                                                                                                                                     7
+                                 0.6
+                                                                                                                                                                                     8
+                                                                                                                                                                                     9
+                                                                                                                                                                                     10
+                                                                                                                                                                                     11
+                                 0.3                                                                                                                                                 12
+                                                                                                                                                                                     13
+                                                                                                                                                                                     14
+                                                                                                                                                                                     15
+
+                                 0.0                                                                                                                                                 16
+
+                                       5                  10   5                10   5                  10         5               10   5               10   5               10
+                                                                                                             Day
+                                       M03869 Deltamethrin 0    M03869 Deltamethrin 0.1   M03869 Deltamethrin 1          M03869 Deltamethrin 10    M03869 Deltamethrin 30    M03869 Deltamethrin 90
+
+                                                                                                                                                                                                       Spheroid Number
+                                                                                                                                                                                                          1
+                                 0.3
+                                                                                                                                                                                                          2
+                                                                                                                                                                                                          3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                          4
+                                                                                                                                                                                                          5
+                                                                                                                                                                                                          6
+                                 0.2
+                                                                                                                                                                                                          7
+                                                                                                                                                                                                          8
+                                                                                                                                                                                                          9
+                                                                                                                                                                                                          10
+
+                                 0.1                                                                                                                                                                      11
+                                                                                                                                                                                                          12
+                                                                                                                                                                                                          13
+                                                                                                                                                                                                          14
+                                                                                                                                                                                                          15
+
+                                 0.0                                                                                                                                                                      16
+
+                                         5                 10      5                 10     5                 10           5                  10     5                  10     5                  10
+                                                                                                                   Day
+                                       M03864 Deltamethrin 0.1        M03864 Deltamethrin 1        M03864 Deltamethrin 10        M03864 Deltamethrin 30        M03864 Deltamethrin 90
+
+
+                                 0.4
+                                                                                                                                                                                             Spheroid Number
+                                                                                                                                                                                                1
+                                                                                                                                                                                                2
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                 0.3                                                                                                                                                            3
+                                                                                                                                                                                                4
+                                                                                                                                                                                                5
+                                                                                                                                                                                                6
+                                 0.2
+                                                                                                                                                                                                7
+                                                                                                                                                                                                8
+                                                                                                                                                                                                9
+                                                                                                                                                                                                10
+                                 0.1
+                                                                                                                                                                                                11
+                                                                                                                                                                                                12
+                                                                                                                                                                                                13
+
+
+                                 0.0
+
+                                        5                        10   5                       10    5                       10    5                       10    5                       10
+                                                                                                           Day
+                                       M03861 Domoic Acid 0    M03861 Domoic Acid 0.1   M03861 Domoic Acid 0.3         M03861 Domoic Acid 1    M03861 Domoic Acid 10    M03861 Domoic Acid 30
+
+
+
+
+                                 0.3
+                                                                                                                                                                                                 Spheroid Number
+                                                                                                                                                                                                    1
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                    2
+                                                                                                                                                                                                    3
+
+                                 0.2                                                                                                                                                                4
+                                                                                                                                                                                                    5
+                                                                                                                                                                                                    6
+                                                                                                                                                                                                    7
+                                                                                                                                                                                                    8
+                                 0.1                                                                                                                                                                9
+                                                                                                                                                                                                    10
+                                                                                                                                                                                                    11
+
+
+
+                                 0.0
+
+                                         5                10      5                10      5                10           5                10     5                 10     5                 10
+                                                                                                                 Day
+                                       M05027 Domoic Acid 0    M05027 Domoic Acid 0.1   M05027 Domoic Acid 0.3         M05027 Domoic Acid 1    M05027 Domoic Acid 10    M05027 Domoic Acid 30
+
+                                 0.4
+                                                                                                                                                                                                 Spheroid Number
+                                                                                                                                                                                                    1
+                                                                                                                                                                                                    2
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                 0.3                                                                                                                                                                3
+                                                                                                                                                                                                    4
+                                                                                                                                                                                                    5
+                                                                                                                                                                                                    6
+
+                                 0.2                                                                                                                                                                7
+                                                                                                                                                                                                    8
+                                                                                                                                                                                                    9
+                                                                                                                                                                                                    10
+
+                                 0.1                                                                                                                                                                11
+                                                                                                                                                                                                    12
+                                                                                                                                                                                                    13
+                                                                                                                                                                                                    14
+
+                                 0.0
+
+                                         5                10      5                10      5                10           5                10     5                 10     5                 10
+                                                                                                                 Day
+                                       M04688 Domoic Acid 0    M04688 Domoic Acid 0.1   M04688 Domoic Acid 0.3         M04688 Domoic Acid 1    M04688 Domoic Acid 10    M04688 Domoic Acid 30
+
+                                                                                                                                                                                                 Spheroid Number
+                                                                                                                                                                                                    1
+                                                                                                                                                                                                    2
+                                                                                                                                                                                                    3
+                                 0.6
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                    4
+                                                                                                                                                                                                    5
+                                                                                                                                                                                                    6
+                                                                                                                                                                                                    7
+                                 0.4
+                                                                                                                                                                                                    8
+                                                                                                                                                                                                    9
+                                                                                                                                                                                                    10
+                                                                                                                                                                                                    11
+                                 0.2                                                                                                                                                                12
+                                                                                                                                                                                                    13
+                                                                                                                                                                                                    14
+                                                                                                                                                                                                    15
+                                                                                                                                                                                                    16
+                                 0.0
+
+                                         5                10      5                10      5                10           5                10     5                 10     5                 10
+                                                                                                                 Day
+                                       M05036 Domoic Acid 0    M05036 Domoic Acid 0.1   M05036 Domoic Acid 0.3         M05036 Domoic Acid 1    M05036 Domoic Acid 10    M05036 Domoic Acid 30
+
+                                                                                                                                                                                                 Spheroid Number
+                                 0.4                                                                                                                                                                1
+                                                                                                                                                                                                    2
+                                                                                                                                                                                                    3
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                                                                    4
+                                 0.3                                                                                                                                                                5
+                                                                                                                                                                                                    6
+                                                                                                                                                                                                    7
+                                                                                                                                                                                                    8
+                                 0.2
+                                                                                                                                                                                                    9
+                                                                                                                                                                                                    10
+                                                                                                                                                                                                    11
+                                                                                                                                                                                                    12
+                                 0.1
+                                                                                                                                                                                                    13
+                                                                                                                                                                                                    14
+                                                                                                                                                                                                    15
+
+                                 0.0                                                                                                                                                                16
+
+                                         5                10      5                10      5                10           5                10     5                 10     5                 10
+                                                                                                                 Day
+                                           M04693 Deltamethrin 0            M04693 Deltamethrin 0.1            M04693 Deltamethrin 90
+                                 0.4
+
+
+                                                                                                                                             Spheroid Number
+                                                                                                                                                1
+
+                                 0.3                                                                                                            2
+
+
+
+
+Mean Spheroid Firing Rate [Hz]
+                                                                                                                                                3
+                                                                                                                                                4
+                                                                                                                                                5
+                                                                                                                                                6
+                                 0.2
+                                                                                                                                                7
+                                                                                                                                                8
+                                                                                                                                                9
+                                                                                                                                                10
+                                 0.1
+                                                                                                                                                11
+                                                                                                                                                12
+                                                                                                                                                13
+
+
+                                 0.0
+
+                                       5                           10   5                             10   5                            10
+                                                                                     Day
+

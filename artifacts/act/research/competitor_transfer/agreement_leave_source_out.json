@@ -1,0 +1,98 @@
+{
+  "budget": "16 of 32 response cells",
+  "canonical_integration": "not authorized",
+  "directions": [
+    {
+      "calibration_groups": 18,
+      "context": [
+        2,
+        4,
+        6
+      ],
+      "fit_groups": 48,
+      "methods": {
+        "agreement": {
+          "calibration_margin": 0.092,
+          "decisive_coverage": 0.53125,
+          "effect_precision": 0.9629629629629629,
+          "missed_effects": 14,
+          "protected_recall": 0.9072847682119205,
+          "rows": 576,
+          "selective_risk": 0.05555555555555555,
+          "unresolved": 270,
+          "wrong_decisions": 17
+        },
+        "agreement_minus_gates": {
+          "decisive_coverage": -0.02951388888888884,
+          "effect_precision": 0.0,
+          "protected_recall": -0.013245033112582849,
+          "selective_risk": 0.009115927072583414,
+          "wrong_decisions": 2
+        },
+        "gates": {
+          "calibration_margin": 0.068,
+          "decisive_coverage": 0.5607638888888888,
+          "effect_precision": 0.9629629629629629,
+          "missed_effects": 12,
+          "protected_recall": 0.9205298013245033,
+          "rows": 576,
+          "selective_risk": 0.04643962848297214,
+          "unresolved": 253,
+          "wrong_decisions": 15
+        }
+      },
+      "target_groups": 33,
+      "target_source": "phase1_external",
+      "train_source": "legacy_epa",
+      "train_target_compound_group_overlap": 0
+    },
+    {
+      "calibration_groups": 5,
+      "context": [
+        1,
+        4,
+        6
+      ],
+      "fit_groups": 28,
+      "methods": {
+        "agreement": {
+          "calibration_margin": 0.117,
+          "decisive_coverage": 0.6598214285714286,
+          "effect_precision": 0.6423357664233577,
+          "missed_effects": 23,
+          "protected_recall": 0.8614457831325302,
+          "rows": 1120,
+          "selective_risk": 0.09742895805142084,
+          "unresolved": 381,
+          "wrong_decisions": 72
+        },
+        "agreement_minus_gates": {
+          "decisive_coverage": -0.14642857142857146,
+          "effect_precision": 0.12256175512392264,
+          "protected_recall": 0.01807228915662651,
+          "selective_risk": -0.025494629988446274,
+          "wrong_decisions": -39
+        },
+        "gates": {
+          "calibration_margin": 0.112,
+          "decisive_coverage": 0.80625,
+          "effect_precision": 0.519774011299435,
+          "missed_effects": 26,
+          "protected_recall": 0.8433734939759037,
+          "rows": 1120,
+          "selective_risk": 0.12292358803986711,
+          "unresolved": 217,
+          "wrong_decisions": 111
+        }
+      },
+      "target_groups": 66,
+      "target_source": "legacy_epa",
+      "train_source": "phase1_external",
+      "train_target_compound_group_overlap": 0
+    }
+  ],
+  "early_stopping": "disabled",
+  "evidence_class": "locked development distribution-shift stress test; not confirmation",
+  "schema": "gates-act-leave-source-out-agreement-v1",
+  "strict_bidirectional_gate": "NO-GO"
+}

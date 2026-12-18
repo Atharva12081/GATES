@@ -1,0 +1,24 @@
+{
+  "allow_10pct_calibration_error": {
+    "calibration_violation_limit": 0.1
+  },
+  "effect_threshold_030": {
+    "effect_threshold": 0.3
+  },
+  "effect_threshold_050": {
+    "effect_threshold": 0.5
+  },
+  "lenient_nrmse_025": {
+    "target_nrmse": 0.25
+  },
+  "no_abstention": {
+    "ood_quantile": 1.0
+  },
+  "primary": {},
+  "single_div_hit": {
+    "min_effect_divs": 1
+  },
+  "strict_nrmse_015": {
+    "target_nrmse": 0.15
+  }
+}

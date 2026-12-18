@@ -1,0 +1,5 @@
+policy,source,reference_effect_cells,direct_effect_cells,direct_effect_capture,total_discovery_recall,false_effect_calls,wrong_decisions
+conditional_max_variance,legacy_epa,264,122,0.4621212121212121,0.7348484848484849,17,25
+conditional_max_variance,phase1_external,245,118,0.4816326530612245,0.7795918367346939,4,10
+highest_three_doses,legacy_epa,264,206,0.7803030303030303,0.7916666666666666,1,4
+highest_three_doses,phase1_external,245,197,0.8040816326530612,0.8244897959183674,1,2

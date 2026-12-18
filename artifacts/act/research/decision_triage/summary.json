@@ -1,0 +1,272 @@
+{
+  "schema": "gates-act-decision-triage-v1",
+  "evidence_level": "repeated nested development; not fresh external validation",
+  "outer_groups": 99,
+  "support_groups": 27,
+  "sealed_groups_used": 0,
+  "endpoints": [
+    "firing_rate",
+    "burst_rate",
+    "active_electrodes",
+    "bursting_electrodes",
+    "burst_spike_percent",
+    "network_spikes",
+    "network_spike_percent",
+    "correlation"
+  ],
+  "acquisition": "frozen conditional maximum variance",
+  "primary_budget": {
+    "round": 2,
+    "observations": 12,
+    "div": 7
+  },
+  "round_summaries": [
+    {
+      "round": 2,
+      "observations": 12,
+      "candidate": {
+        "hidden_cells": 2120,
+        "effect_cells": 363,
+        "recall": 0.9641873278236914,
+        "precision": 0.21148036253776434,
+        "specificity": 0.257256687535572,
+        "false_discoveries": 1305,
+        "false_negatives": 13,
+        "wrong_per_100": 62.16981132075472,
+        "utility_loss": 0.6462264150943396
+      },
+      "canonical": {
+        "hidden_cells": 2120,
+        "effect_cells": 363,
+        "recall": 0.9917355371900827,
+        "precision": 0.19715224534501644,
+        "specificity": 0.16562322140011382,
+        "false_discoveries": 1466,
+        "false_negatives": 3,
+        "wrong_per_100": 69.29245283018868,
+        "utility_loss": 0.6985849056603773
+      },
+      "posterior_mean": {
+        "hidden_cells": 2120,
+        "effect_cells": 363,
+        "recall": 0.4765840220385675,
+        "precision": 0.7489177489177489,
+        "specificity": 0.9669891861126921,
+        "false_discoveries": 58,
+        "false_negatives": 190,
+        "wrong_per_100": 11.69811320754717,
+        "utility_loss": 0.47547169811320755
+      },
+      "posterior_probability": {
+        "hidden_cells": 2120,
+        "effect_cells": 363,
+        "recall": 0.4490358126721763,
+        "precision": 0.7477064220183486,
+        "specificity": 0.9686966420034149,
+        "false_discoveries": 55,
+        "false_negatives": 200,
+        "wrong_per_100": 12.028301886792454,
+        "utility_loss": 0.49764150943396224
+      },
+      "dose_supported": {
+        "hidden_cells": 2120,
+        "effect_cells": 363,
+        "recall": 0.3746556473829201,
+        "precision": 0.7816091954022989,
+        "specificity": 0.9783722253841776,
+        "false_discoveries": 38,
+        "false_negatives": 227,
+        "wrong_per_100": 12.5,
+        "utility_loss": 0.5533018867924528
+      },
+      "triage": {
+        "hidden_cells": 2120,
+        "effect_cells": 363,
+        "protected_recall": 0.977961432506887,
+        "confirmed_precision": 0.5331991951710262,
+        "confirmed_effect_recall": 0.7300275482093664,
+        "decisive_coverage": 0.39669811320754716,
+        "unresolved_coverage": 0.6033018867924528,
+        "false_discoveries": 232,
+        "missed_effects": 8,
+        "correct_decisions_per_100": 28.349056603773583,
+        "wrong_decisions_per_100": 11.320754716981131,
+        "utility_loss": 0.12830188679245283
+      },
+      "comparison": {
+        "precision_gain": 0.014231910684027576,
+        "precision_gain_ci": [
+          0.0051386687273309705,
+          0.023350706872088088
+        ],
+        "recall_gain": -0.027729222059261958,
+        "recall_gain_ci": [
+          -0.062130595393307245,
+          -0.0036215766671824617
+        ],
+        "wrong_decision_change": -57.97796034800832,
+        "wrong_decision_change_ci": [
+          -62.254901960784316,
+          -53.66371613300493
+        ]
+      }
+    },
+    {
+      "round": 3,
+      "observations": 16,
+      "candidate": {
+        "hidden_cells": 1696,
+        "effect_cells": 258,
+        "recall": 0.9457364341085271,
+        "precision": 0.22697674418604652,
+        "specificity": 0.42211404728789986,
+        "false_discoveries": 831,
+        "false_negatives": 14,
+        "wrong_per_100": 49.823113207547166,
+        "utility_loss": 0.53125
+      },
+      "canonical": {
+        "hidden_cells": 1696,
+        "effect_cells": 258,
+        "recall": 0.9844961240310077,
+        "precision": 0.17001338688085676,
+        "specificity": 0.1376912378303199,
+        "false_discoveries": 1240,
+        "false_negatives": 4,
+        "wrong_per_100": 73.34905660377359,
+        "utility_loss": 0.7429245283018868
+      },
+      "posterior_mean": {
+        "hidden_cells": 1696,
+        "effect_cells": 258,
+        "recall": 0.5038759689922481,
+        "precision": 0.8074534161490683,
+        "specificity": 0.978442280945758,
+        "false_discoveries": 31,
+        "false_negatives": 128,
+        "wrong_per_100": 9.375,
+        "utility_loss": 0.3956367924528302
+      },
+      "posterior_probability": {
+        "hidden_cells": 1696,
+        "effect_cells": 258,
+        "recall": 0.45348837209302323,
+        "precision": 0.8068965517241379,
+        "specificity": 0.980528511821975,
+        "false_discoveries": 28,
+        "false_negatives": 141,
+        "wrong_per_100": 9.964622641509434,
+        "utility_loss": 0.4321933962264151
+      },
+      "dose_supported": {
+        "hidden_cells": 1696,
+        "effect_cells": 258,
+        "recall": 0.43023255813953487,
+        "precision": 0.8161764705882353,
+        "specificity": 0.9826147426981919,
+        "false_discoveries": 25,
+        "false_negatives": 147,
+        "wrong_per_100": 10.141509433962264,
+        "utility_loss": 0.4481132075471698
+      },
+      "triage": {
+        "hidden_cells": 1696,
+        "effect_cells": 258,
+        "protected_recall": 0.9534883720930233,
+        "confirmed_precision": 0.49878934624697335,
+        "confirmed_effect_recall": 0.7984496124031008,
+        "decisive_coverage": 0.5011792452830188,
+        "unresolved_coverage": 0.4988207547169811,
+        "false_discoveries": 207,
+        "missed_effects": 12,
+        "correct_decisions_per_100": 37.20518867924528,
+        "wrong_decisions_per_100": 12.912735849056604,
+        "utility_loss": 0.15742924528301888
+      },
+      "comparison": {
+        "precision_gain": 0.05676931516706004,
+        "precision_gain_ci": [
+          0.039742762568774716,
+          0.07580766823962605
+        ],
+        "recall_gain": -0.0393961075719423,
+        "recall_gain_ci": [
+          -0.07042545730816435,
+          -0.012944635085369898
+        ],
+        "wrong_decision_change": -60.44848889384147,
+        "wrong_decision_change_ci": [
+          -64.87311070261438,
+          -55.95511848607367
+        ]
+      }
+    }
+  ],
+  "fold_precision_gain": {
+    "0": 0.002501202501202504,
+    "1": 0.007615621368125353,
+    "2": 0.0019704433497536866,
+    "3": 0.01899707737271189,
+    "4": 0.04666666666666669
+  },
+  "go_conditions": {
+    "binary_precision_at_least_0_60": false,
+    "binary_recall_at_least_0_95": true,
+    "precision_gain_at_least_0_20": false,
+    "precision_gain_ci_above_zero": true,
+    "recall_noninferior": false,
+    "triage_protected_recall_at_least_0_95": true,
+    "triage_confirmed_precision_at_least_0_60": false,
+    "triage_decisive_coverage_at_least_0_50": false,
+    "triage_wrong_decision_ci_below_zero": true,
+    "four_of_five_folds_precision_gain": true
+  },
+  "go": false,
+  "canonical_action": "NO-GO: preserve canonical decision layer and presentation",
+  "stopping": "disabled",
+  "config": {
+    "covariance_blend": 0.9,
+    "noise_fraction": 0.08,
+    "effect_weight": 6.0,
+    "direct_bonus": 3.0,
+    "analog_weight": 0.75,
+    "neighbor_count": 10,
+    "effect_threshold": 0.4,
+    "target_nrmse": 0.2,
+    "target_effect_recall": 0.9,
+    "conformal_coverage": 0.9,
+    "ood_quantile": 0.9,
+    "minimum_stop_round": 2,
+    "minimum_effect_divs": 2
+  },
+  "multivariate_audit": {
+    "legacy": {
+      "eligible_runs": 135,
+      "endpoints": [
+        "firing_rate",
+        "burst_rate",
+        "active_electrodes",
+        "bursting_electrodes",
+        "burst_spike_percent",
+        "network_spikes",
+        "network_spike_percent",
+        "correlation"
+      ],
+      "normalization": "plate/DIV matched-control log1p contrast; correlation raw difference"
+    },
+    "phase1": {
+      "eligible_runs": 95,
+      "endpoints": [
+        "firing_rate",
+        "burst_rate",
+        "active_electrodes",
+        "bursting_electrodes",
+        "burst_spike_percent",
+        "network_spikes",
+        "network_spike_percent",
+        "correlation"
+      ],
+      "normalization": "matched vehicle/plate-map/DIV log1p contrast; correlation raw difference"
+    }
+  }
+}

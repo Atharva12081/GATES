@@ -92,6 +92,10 @@ img {
   page-break-inside: avoid;
 }
 
+img[alt="Chronological acquisition"] {
+  height: 82mm;
+}
+
 pre {
   background: #f2f5f6;
   border-left: 3px solid #0b5d71;

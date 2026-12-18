@@ -1,0 +1,782 @@
+{
+  "article": {
+    "data_availability": "Data available in supplemental materials",
+    "doi": "10.1016/j.neuro.2026.103519",
+    "license": "CC BY 4.0",
+    "pii": "S0161813X26001403",
+    "reported_design": "10 pro-convulsants, 3 negative controls, 7 laboratories"
+  },
+  "checks": {
+    "eleven_compound_sheets_per_species": true,
+    "human_site_count_is_four_or_five": true,
+    "publisher_files_match_locked_sha256": true,
+    "six_rat_anonymous_sites": true,
+    "slide_claims_seven_human_laboratories": true,
+    "slide_names_epa_as_one_contributor": true,
+    "thirty_nine_endpoints": true
+  },
+  "compatibility": {
+    "allowed_use": "descriptive supplement integrity and missingness audit only",
+    "chronological_dose_time_screening": "incompatible",
+    "new_laboratory_transfer": "not provenance-safe",
+    "within_laboratory_compound_generalization": "not identifiable"
+  },
+  "evidence_class": "independent publisher supplement; metadata audit only",
+  "missing_for_model_validation": [
+    "named site-to-laboratory mapping",
+    "plate and well identifiers",
+    "replicate and culture-batch identifiers",
+    "assay timing and treatment sequence",
+    "baseline and normalization provenance",
+    "within-site uncertainty or replicate-level outcomes",
+    "two of the thirteen compounds reported by the article",
+    "unambiguous fifth human site label for linopirdine (Site 4 is duplicated)"
+  ],
+  "official_epa_record": {
+    "access_observation_2026_10_26": "dataset page redirects to login; dataset metadata, files, download and metadata API routes each return HTTP 401",
+    "dataset_id": "698a1c56e4b0731a6170bc9a",
+    "doi": "10.23719/d-6pnm",
+    "scope": "Shafer/EPA contribution; EPA states it was one of seven laboratories"
+  },
+  "publisher_files": {
+    "sha256": {
+      "mmc1.pptx": "67e9c76c517ad00a6fa780b11bfd4e0c7543b70cdb73fac99609da4b90cfb0fc",
+      "mmc2.xlsx": "4100da9b21c8dea936f8a8fe7a40f1962bb746beb32cf221e2e400ecbea2d54a",
+      "mmc3.xlsx": "c152818536f2e78a71c376c458b6b926c179cc3bdc55ae8b27354794460d46ba"
+    },
+    "urls": {
+      "mmc1.pptx": "https://ars.els-cdn.com/content/image/1-s2.0-S0161813X26001403-mmc1.pptx",
+      "mmc2.xlsx": "https://ars.els-cdn.com/content/image/1-s2.0-S0161813X26001403-mmc2.xlsx",
+      "mmc3.xlsx": "https://ars.els-cdn.com/content/image/1-s2.0-S0161813X26001403-mmc3.xlsx"
+    }
+  },
+  "schema": "gates-act-hesi-supplement-audit-v1",
+  "status": "PASS",
+  "workbooks": [
+    {
+      "compound_tokens": [
+        "4_aminopyridine",
+        "acetaminophen",
+        "amoxapine",
+        "amoxicillin",
+        "chlorpromazinne",
+        "linopirdine",
+        "PTZ",
+        "phenytoin",
+        "picrotoxin",
+        "pilocarpine",
+        "strychnine"
+      ],
+      "endpoints": [
+        "total spikes",
+        "firing rate",
+        "median isi (s)",
+        "median/mean isi",
+        "mad/median isi",
+        "iqr/median isi",
+        "skewness isi",
+        "isi CV",
+        "isi mean CV2",
+        "isi std CV2",
+        "isi Local Variation",
+        "mean of ISI-distance",
+        "median of ISI-distance",
+        "norm IQR of ISI-distance",
+        "mean interburst interval (s)",
+        "median interburst interval(s)",
+        "median/mean interburst interv",
+        "norm mad interburst interval",
+        "norm iqr interburst interval",
+        "percent isolated spikes",
+        "mean burst duration  (s)",
+        "median burst duration (s)",
+        "median/mean burst duration",
+        "norm mad burstduration",
+        "norm iqr burst duration",
+        "mean burst spike num",
+        "median burst spike num",
+        "median/mean burst spike num",
+        "norm mad burst spike num",
+        "norm iqr burst spike num",
+        "median burst rate (bursts/ sec)",
+        "median num of bursts in active channels",
+        "mean amp spike",
+        "median amp spike",
+        "norm iqr amp spike",
+        "raw spike number",
+        "raw firing rate",
+        "number reported channels",
+        "number active filtered channels"
+      ],
+      "file": "mmc2.xlsx",
+      "sheet_count": 11,
+      "sheets": [
+        {
+          "columns": 36,
+          "compound_token": "4_aminopyridine",
+          "concentration_labels": [
+            "4-Aminopyridine 31.6  \u00b5M",
+            "4-Aminopyridine 10 \u00b5M",
+            "4-Aminopyridine 3.16 \u00b5M",
+            "4-Aminopyridine 1 \u00b5M",
+            "4-Aminopyridine 0.316 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 975,
+          "rows": 42,
+          "sheet": "human_4_aminopyridine",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "acetaminophen",
+          "concentration_labels": [
+            "Acetaminophen 100  \u00b5M",
+            "Acetaminophen 31.6 \u00b5M",
+            "Acetaminophen 10 \u00b5M",
+            "Acetaminophen 3.16 \u00b5M",
+            "Acetaminophen 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 975,
+          "rows": 42,
+          "sheet": "human_acetaminophen",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "amoxapine",
+          "concentration_labels": [
+            "Amoxapine 31.6  \u00b5M",
+            "Amoxapine 10 \u00b5M",
+            "Amoxapine 3.16 \u00b5M",
+            "Amoxapine 1 \u00b5M",
+            "Amoxapine 0.316 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 195,
+          "numeric_site_cells": 780,
+          "rows": 42,
+          "sheet": "human_amoxapine",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "amoxicillin",
+          "concentration_labels": [
+            "Amoxicillin 100  \u00b5M",
+            "Amoxicillin 31.6 \u00b5M",
+            "Amoxicillin 10 \u00b5M",
+            "Amoxicillin 3.16 \u00b5M",
+            "Amoxicillin 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 975,
+          "rows": 42,
+          "sheet": "human_amoxicillin",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "chlorpromazinne",
+          "concentration_labels": [
+            "Chlorpromazine 10  \u00b5M",
+            "Chlorpromazine 3.16 \u00b5M",
+            "Chlorpromazine 1 \u00b5M",
+            "Chlorpromazine 0.316 \u00b5M",
+            "Chlorpromazine 0.1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 975,
+          "rows": 42,
+          "sheet": "human_chlorpromazinne",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "linopirdine",
+          "concentration_labels": [
+            "Linopirdine 100  \u00b5M",
+            "Linopirdine 31.6 \u00b5M",
+            "Linopirdine 10 \u00b5M",
+            "Linopirdine 3.16 \u00b5M",
+            "Linopirdine 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 5,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 975,
+          "rows": 42,
+          "sheet": "human_linopirdine",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "PTZ",
+          "concentration_labels": [
+            "Pentylenetetrazol 1000  \u00b5M",
+            "Pentylenetetrazol 316 \u00b5M",
+            "Pentylenetetrazol 100 \u00b5M",
+            "Pentylenetetrazol 31.6 \u00b5M",
+            "Pentylenetetrazol 10 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 239,
+          "numeric_site_cells": 736,
+          "rows": 42,
+          "sheet": "human_PTZ",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "phenytoin",
+          "concentration_labels": [
+            "Phenytoin 100  \u00b5M",
+            "Phenytoin 31.6 \u00b5M",
+            "Phenytoin 10 \u00b5M",
+            "Phenytoin 3.16 \u00b5M",
+            "Phenytoin 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 195,
+          "numeric_site_cells": 780,
+          "rows": 42,
+          "sheet": "human_phenytoin",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "picrotoxin",
+          "concentration_labels": [
+            "Picrotoxin 10  \u00b5M",
+            "Picrotoxin 3.16 \u00b5M",
+            "Picrotoxin 1 \u00b5M",
+            "Picrotoxin 0.316 \u00b5M",
+            "Picrotoxin 0.1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 15,
+          "numeric_site_cells": 960,
+          "rows": 42,
+          "sheet": "human_picrotoxin",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "pilocarpine",
+          "concentration_labels": [
+            "Pilocarpine 31.6 \u00b5M",
+            "Pilocarpine 30 \u00b5M",
+            "Pilocarpine 10 \u00b5M",
+            "Pilocarpine 3.16 \u00b5M",
+            "Pilocarpine 3 \u00b5M",
+            "Pilocarpine 1 \u00b5M",
+            "Pilocarpine 0.316 \u00b5M",
+            "Pilocarpine 0.3 \u00b5M"
+          ],
+          "duplicate_site_header_instances": -15,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 195,
+          "numeric_site_cells": 780,
+          "rows": 42,
+          "sheet": "human_pilocarpine",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        },
+        {
+          "columns": 36,
+          "compound_token": "strychnine",
+          "concentration_labels": [
+            "Strychnine HCL 31.6 \u00b5M",
+            "Strychnine HCL 30 \u00b5M",
+            "Strychnine HCL 10 \u00b5M",
+            "Strychnine HCL 3.16 \u00b5M",
+            "Strychnine HCL 3 \u00b5M",
+            "Strychnine HCL 1 \u00b5M",
+            "Strychnine HCL 0.316 \u00b5M",
+            "Strychnine HCL 0.3 \u00b5M"
+          ],
+          "duplicate_site_header_instances": -15,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 10,
+          "numeric_site_cells": 965,
+          "rows": 42,
+          "sheet": "human_strychnine",
+          "site_column_count": 25,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5"
+          ]
+        }
+      ],
+      "site_counts_observed": [
+        4,
+        5
+      ],
+      "site_identity": "anonymous ordinal labels only",
+      "species": "human_iPSC"
+    },
+    {
+      "compound_tokens": [
+        "4Aminopyridine",
+        "acetaminophen",
+        "amoxapine",
+        "amoxicillin",
+        "chlorpromazine",
+        "linopirdine",
+        "PTZ",
+        "phenytoin",
+        "picrotoxin",
+        "pilocarpine",
+        "strychnine"
+      ],
+      "endpoints": [
+        "total spikes",
+        "firing rate",
+        "median isi (s)",
+        "median/mean isi",
+        "mad/median isi",
+        "iqr/median isi",
+        "skewness isi",
+        "isi CV",
+        "isi mean CV2",
+        "isi std CV2",
+        "isi Local Variation",
+        "mean of ISI-distance",
+        "median of ISI-distance",
+        "norm IQR of ISI-distance",
+        "mean interburst interval (s)",
+        "median interburst interval(s)",
+        "median/mean interburst interv",
+        "norm mad interburst interval",
+        "norm iqr interburst interval",
+        "percent isolated spikes",
+        "mean burst duration  (s)",
+        "median burst duration (s)",
+        "median/mean burst duration",
+        "norm mad burstduration",
+        "norm iqr burst duration",
+        "mean burst spike num",
+        "median burst spike num",
+        "median/mean burst spike num",
+        "norm mad burst spike num",
+        "norm iqr burst spike num",
+        "median burst rate (bursts/ sec)",
+        "median num of bursts in active channels",
+        "mean amp spike",
+        "median amp spike",
+        "norm iqr amp spike",
+        "raw spike number",
+        "raw firing rate",
+        "number reported channels",
+        "number active filtered channels"
+      ],
+      "file": "mmc3.xlsx",
+      "sheet_count": 11,
+      "sheets": [
+        {
+          "columns": 41,
+          "compound_token": "4Aminopyridine",
+          "concentration_labels": [
+            "4-Aminopyridine 31.6  \u00b5M",
+            "4-Aminopyridine 10 \u00b5M",
+            "4-Aminopyridine 3.16 \u00b5M",
+            "4-Aminopyridine 1 \u00b5M",
+            "4-Aminopyridine 0.316 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 1170,
+          "rows": 42,
+          "sheet": "Rat_4Aminopyridine",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "acetaminophen",
+          "concentration_labels": [
+            "Acetaminophen 100  \u00b5M",
+            "Acetaminophen 31.6 \u00b5M",
+            "Acetaminophen 10 \u00b5M",
+            "Acetaminophen 3.16 \u00b5M",
+            "Acetaminophen 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 78,
+          "numeric_site_cells": 1092,
+          "rows": 42,
+          "sheet": "rat_acetaminophen",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "amoxapine",
+          "concentration_labels": [
+            "Amoxapine 31.6  \u00b5M",
+            "Amoxapine 10 \u00b5M",
+            "Amoxapine 3.16 \u00b5M",
+            "Amoxapine 1 \u00b5M",
+            "Amoxapine 0.316 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 5,
+          "numeric_site_cells": 1165,
+          "rows": 42,
+          "sheet": "rat_amoxapine",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "amoxicillin",
+          "concentration_labels": [
+            "Amoxicillin 100  \u00b5M",
+            "Amoxicillin 31.6 \u00b5M",
+            "Amoxicillin 10 \u00b5M",
+            "Amoxicillin 3.16 \u00b5M",
+            "Amoxicillin 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 5,
+          "numeric_site_cells": 1165,
+          "rows": 42,
+          "sheet": "rat_amoxicillin",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "chlorpromazine",
+          "concentration_labels": [
+            "Chlorpromazine 10  \u00b5M",
+            "Chlorpromazine 3.16 \u00b5M",
+            "Chlorpromazine 1 \u00b5M",
+            "Chlorpromazine 0.316 \u00b5M",
+            "Chlorpromazine 0.1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 0,
+          "numeric_site_cells": 1170,
+          "rows": 42,
+          "sheet": "rat_chlorpromazine",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "linopirdine",
+          "concentration_labels": [
+            "Linopirdine 100  \u00b5M",
+            "Linopirdine 31.6 \u00b5M",
+            "Linopirdine 10 \u00b5M",
+            "Linopirdine 3.16 \u00b5M",
+            "Linopirdine 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 80,
+          "numeric_site_cells": 1090,
+          "rows": 42,
+          "sheet": "rat_linopirdine",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "PTZ",
+          "concentration_labels": [
+            "Pentylenetetrazol 1000  \u00b5M",
+            "Pentylenetetrazol 316 \u00b5M",
+            "Pentylenetetrazol 100 \u00b5M",
+            "Pentylenetetrazol 31.6 \u00b5M",
+            "Pentylenetetrazol 10 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 45,
+          "numeric_site_cells": 1125,
+          "rows": 42,
+          "sheet": "rat_PTZ",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "phenytoin",
+          "concentration_labels": [
+            "Phenytoin 100  \u00b5M",
+            "Phenytoin 31.6 \u00b5M",
+            "Phenytoin 10 \u00b5M",
+            "Phenytoin 3.16 \u00b5M",
+            "Phenytoin 1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 10,
+          "numeric_site_cells": 1160,
+          "rows": 42,
+          "sheet": "rat_phenytoin",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "picrotoxin",
+          "concentration_labels": [
+            "Picrotoxin 10  \u00b5M",
+            "Picrotoxin 3.16 \u00b5M",
+            "Picrotoxin 1 \u00b5M",
+            "Picrotoxin 0.316 \u00b5M",
+            "Picrotoxin 0.1 \u00b5M"
+          ],
+          "duplicate_site_header_instances": 0,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 6,
+          "numeric_site_cells": 1164,
+          "rows": 42,
+          "sheet": "rat_picrotoxin",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "pilocarpine",
+          "concentration_labels": [
+            "Pilocarpine 31.6 \u00b5M",
+            "Pilocarpine 30 \u00b5M",
+            "Pilocarpine 10 \u00b5M",
+            "Pilocarpine 3.16 \u00b5M",
+            "Pilocarpine 3 \u00b5M",
+            "Pilocarpine 1 \u00b5M",
+            "Pilocarpine 0.316 \u00b5M",
+            "Pilocarpine 0.3 \u00b5M"
+          ],
+          "duplicate_site_header_instances": -18,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 199,
+          "numeric_site_cells": 971,
+          "rows": 42,
+          "sheet": "rat_pilocarpine",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        },
+        {
+          "columns": 41,
+          "compound_token": "strychnine",
+          "concentration_labels": [
+            "Strychnine HCL 31.6 \u00b5M",
+            "Strychnine HCL 30 \u00b5M",
+            "Strychnine HCL 10 \u00b5M",
+            "Strychnine HCL 3.16 \u00b5M",
+            "Strychnine HCL 3 \u00b5M",
+            "Strychnine HCL 1 \u00b5M",
+            "Strychnine HCL 0.316 \u00b5M",
+            "Strychnine HCL 0.3 \u00b5M"
+          ],
+          "duplicate_site_header_instances": -18,
+          "endpoint_count": 39,
+          "formula_site_cells": 0,
+          "missing_site_cells": 4,
+          "numeric_site_cells": 1166,
+          "rows": 42,
+          "sheet": "rat_strychnine",
+          "site_column_count": 30,
+          "site_labels": [
+            "Site 1",
+            "Site 2",
+            "Site 3",
+            "Site 4",
+            "Site 5",
+            "Site 6"
+          ]
+        }
+      ],
+      "site_counts_observed": [
+        6
+      ],
+      "site_identity": "anonymous ordinal labels only",
+      "species": "primary_rat_cortical"
+    }
+  ]
+}

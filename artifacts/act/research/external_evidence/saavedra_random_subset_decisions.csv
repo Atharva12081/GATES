@@ -1,0 +1,841 @@
+policy,compound,species,reference_effect,confirmed_effect,unresolved,selected_conditions,replicate_observations
+random_00,Amoxicillin,human,True,True,False,3,18
+random_00,Amoxicillin,rat,False,False,True,3,18
+random_00,Bicuculline (BIC),human,True,True,False,3,14
+random_00,Bicuculline (BIC),rat,True,False,True,3,9
+random_00,Cypermethrin,human,True,True,False,3,17
+random_00,Cypermethrin,rat,True,False,True,3,16
+random_00,Deltamethrin,human,True,True,False,3,17
+random_00,Deltamethrin,rat,True,False,True,3,9
+random_00,Dieldrin,human,True,True,False,3,18
+random_00,Dieldrin,rat,True,False,True,3,17
+random_00,Esfenvalerate,human,True,True,False,3,18
+random_00,Esfenvalerate,rat,True,False,True,3,16
+random_00,Glyphosate,human,True,True,False,3,13
+random_00,Glyphosate,rat,True,False,True,3,9
+random_00,Lindane,human,True,True,False,3,15
+random_00,Lindane,rat,False,False,True,3,9
+random_00,Permethrin,human,True,True,False,3,15
+random_00,Permethrin,rat,False,False,True,3,9
+random_00,Picrotoxin (PTX),human,True,True,False,3,18
+random_00,Picrotoxin (PTX),rat,True,False,True,3,18
+random_00,Salicylic Acid,human,True,True,False,3,18
+random_00,Salicylic Acid,rat,True,True,False,3,16
+random_00,Tributyltin,human,True,False,True,3,18
+random_00,Tributyltin,rat,True,True,False,3,8
+random_01,Amoxicillin,human,True,True,False,3,16
+random_01,Amoxicillin,rat,False,False,True,3,18
+random_01,Bicuculline (BIC),human,True,True,False,3,14
+random_01,Bicuculline (BIC),rat,True,False,True,3,9
+random_01,Cypermethrin,human,True,True,False,3,17
+random_01,Cypermethrin,rat,True,False,True,3,16
+random_01,Deltamethrin,human,True,True,False,3,18
+random_01,Deltamethrin,rat,True,False,True,3,9
+random_01,Dieldrin,human,True,True,False,3,18
+random_01,Dieldrin,rat,True,False,True,3,17
+random_01,Esfenvalerate,human,True,True,False,3,18
+random_01,Esfenvalerate,rat,True,False,True,3,18
+random_01,Glyphosate,human,True,True,False,3,14
+random_01,Glyphosate,rat,True,False,True,3,9
+random_01,Lindane,human,True,True,False,3,15
+random_01,Lindane,rat,False,False,True,3,8
+random_01,Permethrin,human,True,True,False,3,15
+random_01,Permethrin,rat,False,False,True,3,9
+random_01,Picrotoxin (PTX),human,True,True,False,3,18
+random_01,Picrotoxin (PTX),rat,True,False,True,3,18
+random_01,Salicylic Acid,human,True,True,False,3,18
+random_01,Salicylic Acid,rat,True,True,False,3,16
+random_01,Tributyltin,human,True,False,True,3,17
+random_01,Tributyltin,rat,True,True,False,3,8
+random_02,Amoxicillin,human,True,True,False,3,18
+random_02,Amoxicillin,rat,False,False,True,3,18
+random_02,Bicuculline (BIC),human,True,True,False,3,13
+random_02,Bicuculline (BIC),rat,True,True,False,3,9
+random_02,Cypermethrin,human,True,True,False,3,17
+random_02,Cypermethrin,rat,True,False,True,3,17
+random_02,Deltamethrin,human,True,True,False,3,18
+random_02,Deltamethrin,rat,True,False,True,3,9
+random_02,Dieldrin,human,True,True,False,3,18
+random_02,Dieldrin,rat,True,False,True,3,17
+random_02,Esfenvalerate,human,True,True,False,3,18
+random_02,Esfenvalerate,rat,True,False,True,3,18
+random_02,Glyphosate,human,True,True,False,3,15
+random_02,Glyphosate,rat,True,False,True,3,9
+random_02,Lindane,human,True,True,False,3,15
+random_02,Lindane,rat,False,False,True,3,9
+random_02,Permethrin,human,True,True,False,3,15
+random_02,Permethrin,rat,False,False,True,3,9
+random_02,Picrotoxin (PTX),human,True,True,False,3,18
+random_02,Picrotoxin (PTX),rat,True,False,True,3,18
+random_02,Salicylic Acid,human,True,True,False,3,18
+random_02,Salicylic Acid,rat,True,True,False,3,16
+random_02,Tributyltin,human,True,True,False,3,18
+random_02,Tributyltin,rat,True,True,False,3,8
+random_03,Amoxicillin,human,True,True,False,3,18
+random_03,Amoxicillin,rat,False,False,True,3,18
+random_03,Bicuculline (BIC),human,True,True,False,3,13
+random_03,Bicuculline (BIC),rat,True,False,True,3,9
+random_03,Cypermethrin,human,True,True,False,3,16
+random_03,Cypermethrin,rat,True,True,False,3,17
+random_03,Deltamethrin,human,True,True,False,3,16
+random_03,Deltamethrin,rat,True,True,False,3,9
+random_03,Dieldrin,human,True,True,False,3,18
+random_03,Dieldrin,rat,True,False,True,3,17
+random_03,Esfenvalerate,human,True,True,False,3,18
+random_03,Esfenvalerate,rat,True,True,False,3,18
+random_03,Glyphosate,human,True,True,False,3,15
+random_03,Glyphosate,rat,True,False,True,3,9
+random_03,Lindane,human,True,True,False,3,14
+random_03,Lindane,rat,False,False,True,3,9
+random_03,Permethrin,human,True,True,False,3,15
+random_03,Permethrin,rat,False,False,True,3,9
+random_03,Picrotoxin (PTX),human,True,True,False,3,18
+random_03,Picrotoxin (PTX),rat,True,True,False,3,18
+random_03,Salicylic Acid,human,True,True,False,3,18
+random_03,Salicylic Acid,rat,True,True,False,3,16
+random_03,Tributyltin,human,True,True,False,3,16
+random_03,Tributyltin,rat,True,True,False,3,8
+random_04,Amoxicillin,human,True,True,False,3,18
+random_04,Amoxicillin,rat,False,False,True,3,18
+random_04,Bicuculline (BIC),human,True,True,False,3,14
+random_04,Bicuculline (BIC),rat,True,False,True,3,9
+random_04,Cypermethrin,human,True,True,False,3,17
+random_04,Cypermethrin,rat,True,True,False,3,17
+random_04,Deltamethrin,human,True,True,False,3,17
+random_04,Deltamethrin,rat,True,True,False,3,9
+random_04,Dieldrin,human,True,True,False,3,18
+random_04,Dieldrin,rat,True,True,False,3,16
+random_04,Esfenvalerate,human,True,True,False,3,18
+random_04,Esfenvalerate,rat,True,True,False,3,18
+random_04,Glyphosate,human,True,True,False,3,14
+random_04,Glyphosate,rat,True,True,False,3,9
+random_04,Lindane,human,True,True,False,3,12
+random_04,Lindane,rat,False,False,True,3,9
+random_04,Permethrin,human,True,True,False,3,14
+random_04,Permethrin,rat,False,False,True,3,9
+random_04,Picrotoxin (PTX),human,True,True,False,3,18
+random_04,Picrotoxin (PTX),rat,True,True,False,3,18
+random_04,Salicylic Acid,human,True,True,False,3,17
+random_04,Salicylic Acid,rat,True,True,False,3,16
+random_04,Tributyltin,human,True,True,False,3,18
+random_04,Tributyltin,rat,True,True,False,3,8
+random_05,Amoxicillin,human,True,True,False,3,16
+random_05,Amoxicillin,rat,False,False,True,3,18
+random_05,Bicuculline (BIC),human,True,True,False,3,15
+random_05,Bicuculline (BIC),rat,True,False,True,3,9
+random_05,Cypermethrin,human,True,True,False,3,17
+random_05,Cypermethrin,rat,True,False,True,3,16
+random_05,Deltamethrin,human,True,True,False,3,17
+random_05,Deltamethrin,rat,True,False,True,3,9
+random_05,Dieldrin,human,True,True,False,3,18
+random_05,Dieldrin,rat,True,False,True,3,17
+random_05,Esfenvalerate,human,True,True,False,3,18
+random_05,Esfenvalerate,rat,True,False,True,3,16
+random_05,Glyphosate,human,True,True,False,3,14
+random_05,Glyphosate,rat,True,False,True,3,9
+random_05,Lindane,human,True,True,False,3,17
+random_05,Lindane,rat,False,False,True,3,8
+random_05,Permethrin,human,True,True,False,3,15
+random_05,Permethrin,rat,False,False,True,3,9
+random_05,Picrotoxin (PTX),human,True,True,False,3,18
+random_05,Picrotoxin (PTX),rat,True,False,True,3,18
+random_05,Salicylic Acid,human,True,True,False,3,18
+random_05,Salicylic Acid,rat,True,True,False,3,17
+random_05,Tributyltin,human,True,False,True,3,17
+random_05,Tributyltin,rat,True,True,False,3,7
+random_06,Amoxicillin,human,True,True,False,3,18
+random_06,Amoxicillin,rat,False,False,True,3,18
+random_06,Bicuculline (BIC),human,True,True,False,3,14
+random_06,Bicuculline (BIC),rat,True,True,False,3,9
+random_06,Cypermethrin,human,True,True,False,3,17
+random_06,Cypermethrin,rat,True,False,True,3,17
+random_06,Deltamethrin,human,True,True,False,3,17
+random_06,Deltamethrin,rat,True,False,True,3,9
+random_06,Dieldrin,human,True,True,False,3,18
+random_06,Dieldrin,rat,True,False,True,3,17
+random_06,Esfenvalerate,human,True,True,False,3,18
+random_06,Esfenvalerate,rat,True,False,True,3,16
+random_06,Glyphosate,human,True,True,False,3,15
+random_06,Glyphosate,rat,True,False,True,3,9
+random_06,Lindane,human,True,True,False,3,17
+random_06,Lindane,rat,False,False,True,3,9
+random_06,Permethrin,human,True,True,False,3,15
+random_06,Permethrin,rat,False,False,True,3,9
+random_06,Picrotoxin (PTX),human,True,True,False,3,18
+random_06,Picrotoxin (PTX),rat,True,False,True,3,18
+random_06,Salicylic Acid,human,True,True,False,3,18
+random_06,Salicylic Acid,rat,True,True,False,3,17
+random_06,Tributyltin,human,True,True,False,3,18
+random_06,Tributyltin,rat,True,True,False,3,7
+random_07,Amoxicillin,human,True,True,False,3,18
+random_07,Amoxicillin,rat,False,False,True,3,18
+random_07,Bicuculline (BIC),human,True,True,False,3,14
+random_07,Bicuculline (BIC),rat,True,False,True,3,9
+random_07,Cypermethrin,human,True,True,False,3,16
+random_07,Cypermethrin,rat,True,True,False,3,17
+random_07,Deltamethrin,human,True,True,False,3,15
+random_07,Deltamethrin,rat,True,True,False,3,9
+random_07,Dieldrin,human,True,True,False,3,18
+random_07,Dieldrin,rat,True,False,True,3,17
+random_07,Esfenvalerate,human,True,True,False,3,18
+random_07,Esfenvalerate,rat,True,True,False,3,16
+random_07,Glyphosate,human,True,True,False,3,15
+random_07,Glyphosate,rat,True,False,True,3,9
+random_07,Lindane,human,True,True,False,3,16
+random_07,Lindane,rat,False,False,True,3,9
+random_07,Permethrin,human,True,True,False,3,15
+random_07,Permethrin,rat,False,False,True,3,9
+random_07,Picrotoxin (PTX),human,True,True,False,3,18
+random_07,Picrotoxin (PTX),rat,True,True,False,3,18
+random_07,Salicylic Acid,human,True,True,False,3,18
+random_07,Salicylic Acid,rat,True,True,False,3,17
+random_07,Tributyltin,human,True,True,False,3,16
+random_07,Tributyltin,rat,True,True,False,3,7
+random_08,Amoxicillin,human,True,True,False,3,18
+random_08,Amoxicillin,rat,False,False,True,3,18
+random_08,Bicuculline (BIC),human,True,True,False,3,15
+random_08,Bicuculline (BIC),rat,True,False,True,3,9
+random_08,Cypermethrin,human,True,True,False,3,17
+random_08,Cypermethrin,rat,True,True,False,3,17
+random_08,Deltamethrin,human,True,True,False,3,16
+random_08,Deltamethrin,rat,True,True,False,3,9
+random_08,Dieldrin,human,True,True,False,3,18
+random_08,Dieldrin,rat,True,True,False,3,16
+random_08,Esfenvalerate,human,True,True,False,3,18
+random_08,Esfenvalerate,rat,True,True,False,3,16
+random_08,Glyphosate,human,True,True,False,3,14
+random_08,Glyphosate,rat,True,True,False,3,9
+random_08,Lindane,human,True,True,False,3,14
+random_08,Lindane,rat,False,False,True,3,9
+random_08,Permethrin,human,True,True,False,3,14
+random_08,Permethrin,rat,False,False,True,3,9
+random_08,Picrotoxin (PTX),human,True,True,False,3,18
+random_08,Picrotoxin (PTX),rat,True,True,False,3,18
+random_08,Salicylic Acid,human,True,True,False,3,17
+random_08,Salicylic Acid,rat,True,True,False,3,17
+random_08,Tributyltin,human,True,True,False,3,18
+random_08,Tributyltin,rat,True,True,False,3,7
+random_09,Amoxicillin,human,True,True,False,3,16
+random_09,Amoxicillin,rat,False,False,True,3,18
+random_09,Bicuculline (BIC),human,True,True,False,3,14
+random_09,Bicuculline (BIC),rat,True,True,False,3,9
+random_09,Cypermethrin,human,True,True,False,3,17
+random_09,Cypermethrin,rat,True,False,True,3,17
+random_09,Deltamethrin,human,True,True,False,3,18
+random_09,Deltamethrin,rat,True,False,True,3,9
+random_09,Dieldrin,human,True,True,False,3,18
+random_09,Dieldrin,rat,True,False,True,3,17
+random_09,Esfenvalerate,human,True,True,False,3,18
+random_09,Esfenvalerate,rat,True,False,True,3,18
+random_09,Glyphosate,human,True,True,False,3,16
+random_09,Glyphosate,rat,True,False,True,3,9
+random_09,Lindane,human,True,True,False,3,17
+random_09,Lindane,rat,False,False,True,3,8
+random_09,Permethrin,human,True,True,False,3,15
+random_09,Permethrin,rat,False,False,True,3,9
+random_09,Picrotoxin (PTX),human,True,True,False,3,18
+random_09,Picrotoxin (PTX),rat,True,False,True,3,18
+random_09,Salicylic Acid,human,True,True,False,3,18
+random_09,Salicylic Acid,rat,True,True,False,3,17
+random_09,Tributyltin,human,True,True,False,3,17
+random_09,Tributyltin,rat,True,True,False,3,7
+random_10,Amoxicillin,human,True,True,False,3,16
+random_10,Amoxicillin,rat,False,False,True,3,18
+random_10,Bicuculline (BIC),human,True,True,False,3,14
+random_10,Bicuculline (BIC),rat,True,False,True,3,9
+random_10,Cypermethrin,human,True,True,False,3,16
+random_10,Cypermethrin,rat,True,True,False,3,17
+random_10,Deltamethrin,human,True,True,False,3,16
+random_10,Deltamethrin,rat,True,True,False,3,9
+random_10,Dieldrin,human,True,True,False,3,18
+random_10,Dieldrin,rat,True,False,True,3,17
+random_10,Esfenvalerate,human,True,True,False,3,18
+random_10,Esfenvalerate,rat,True,True,False,3,18
+random_10,Glyphosate,human,True,True,False,3,16
+random_10,Glyphosate,rat,True,False,True,3,9
+random_10,Lindane,human,True,True,False,3,16
+random_10,Lindane,rat,False,False,True,3,8
+random_10,Permethrin,human,True,True,False,3,15
+random_10,Permethrin,rat,False,False,True,3,9
+random_10,Picrotoxin (PTX),human,True,True,False,3,18
+random_10,Picrotoxin (PTX),rat,True,True,False,3,18
+random_10,Salicylic Acid,human,True,True,False,3,18
+random_10,Salicylic Acid,rat,True,True,False,3,17
+random_10,Tributyltin,human,True,True,False,3,15
+random_10,Tributyltin,rat,True,True,False,3,7
+random_11,Amoxicillin,human,True,True,False,3,16
+random_11,Amoxicillin,rat,False,False,True,3,18
+random_11,Bicuculline (BIC),human,True,True,False,3,15
+random_11,Bicuculline (BIC),rat,True,False,True,3,9
+random_11,Cypermethrin,human,True,True,False,3,17
+random_11,Cypermethrin,rat,True,True,False,3,17
+random_11,Deltamethrin,human,True,True,False,3,17
+random_11,Deltamethrin,rat,True,True,False,3,9
+random_11,Dieldrin,human,True,True,False,3,18
+random_11,Dieldrin,rat,True,True,False,3,16
+random_11,Esfenvalerate,human,True,True,False,3,18
+random_11,Esfenvalerate,rat,True,True,False,3,18
+random_11,Glyphosate,human,True,True,False,3,15
+random_11,Glyphosate,rat,True,True,False,3,9
+random_11,Lindane,human,True,True,False,3,14
+random_11,Lindane,rat,False,False,True,3,8
+random_11,Permethrin,human,True,True,False,3,14
+random_11,Permethrin,rat,False,False,True,3,9
+random_11,Picrotoxin (PTX),human,True,True,False,3,18
+random_11,Picrotoxin (PTX),rat,True,True,False,3,18
+random_11,Salicylic Acid,human,True,True,False,3,17
+random_11,Salicylic Acid,rat,True,True,False,3,17
+random_11,Tributyltin,human,True,True,False,3,17
+random_11,Tributyltin,rat,True,True,False,3,7
+random_12,Amoxicillin,human,True,True,False,3,18
+random_12,Amoxicillin,rat,False,False,True,3,18
+random_12,Bicuculline (BIC),human,True,True,False,3,13
+random_12,Bicuculline (BIC),rat,True,True,False,3,9
+random_12,Cypermethrin,human,True,True,False,3,16
+random_12,Cypermethrin,rat,True,True,False,3,18
+random_12,Deltamethrin,human,True,True,False,3,16
+random_12,Deltamethrin,rat,True,True,False,3,9
+random_12,Dieldrin,human,True,True,False,3,18
+random_12,Dieldrin,rat,True,False,True,3,17
+random_12,Esfenvalerate,human,True,True,False,3,18
+random_12,Esfenvalerate,rat,True,True,False,3,18
+random_12,Glyphosate,human,True,True,False,3,17
+random_12,Glyphosate,rat,True,False,True,3,9
+random_12,Lindane,human,True,True,False,3,16
+random_12,Lindane,rat,False,False,True,3,9
+random_12,Permethrin,human,True,True,False,3,15
+random_12,Permethrin,rat,False,False,True,3,9
+random_12,Picrotoxin (PTX),human,True,True,False,3,18
+random_12,Picrotoxin (PTX),rat,True,True,False,3,18
+random_12,Salicylic Acid,human,True,True,False,3,18
+random_12,Salicylic Acid,rat,True,True,False,3,17
+random_12,Tributyltin,human,True,True,False,3,16
+random_12,Tributyltin,rat,True,True,False,3,7
+random_13,Amoxicillin,human,True,True,False,3,18
+random_13,Amoxicillin,rat,False,False,True,3,18
+random_13,Bicuculline (BIC),human,True,True,False,3,14
+random_13,Bicuculline (BIC),rat,True,True,False,3,9
+random_13,Cypermethrin,human,True,True,False,3,17
+random_13,Cypermethrin,rat,True,True,False,3,18
+random_13,Deltamethrin,human,True,True,False,3,17
+random_13,Deltamethrin,rat,True,True,False,3,9
+random_13,Dieldrin,human,True,True,False,3,18
+random_13,Dieldrin,rat,True,True,False,3,16
+random_13,Esfenvalerate,human,True,True,False,3,18
+random_13,Esfenvalerate,rat,True,True,False,3,18
+random_13,Glyphosate,human,True,True,False,3,16
+random_13,Glyphosate,rat,True,True,False,3,9
+random_13,Lindane,human,True,True,False,3,14
+random_13,Lindane,rat,False,False,True,3,9
+random_13,Permethrin,human,True,True,False,3,14
+random_13,Permethrin,rat,False,False,True,3,9
+random_13,Picrotoxin (PTX),human,True,True,False,3,18
+random_13,Picrotoxin (PTX),rat,True,True,False,3,18
+random_13,Salicylic Acid,human,True,True,False,3,17
+random_13,Salicylic Acid,rat,True,True,False,3,17
+random_13,Tributyltin,human,True,True,False,3,18
+random_13,Tributyltin,rat,True,True,False,3,7
+random_14,Amoxicillin,human,True,True,False,3,18
+random_14,Amoxicillin,rat,False,False,True,3,18
+random_14,Bicuculline (BIC),human,True,True,False,3,14
+random_14,Bicuculline (BIC),rat,True,False,True,3,9
+random_14,Cypermethrin,human,True,True,False,3,16
+random_14,Cypermethrin,rat,True,True,False,3,18
+random_14,Deltamethrin,human,True,True,False,3,15
+random_14,Deltamethrin,rat,True,True,False,3,9
+random_14,Dieldrin,human,True,True,False,3,18
+random_14,Dieldrin,rat,True,True,False,3,16
+random_14,Esfenvalerate,human,True,True,False,3,18
+random_14,Esfenvalerate,rat,True,True,False,3,18
+random_14,Glyphosate,human,True,True,False,3,16
+random_14,Glyphosate,rat,True,True,False,3,9
+random_14,Lindane,human,True,True,False,3,13
+random_14,Lindane,rat,False,False,True,3,9
+random_14,Permethrin,human,True,True,False,3,14
+random_14,Permethrin,rat,False,False,True,3,9
+random_14,Picrotoxin (PTX),human,True,True,False,3,18
+random_14,Picrotoxin (PTX),rat,True,True,False,3,18
+random_14,Salicylic Acid,human,True,True,False,3,17
+random_14,Salicylic Acid,rat,True,True,False,3,17
+random_14,Tributyltin,human,True,True,False,3,16
+random_14,Tributyltin,rat,True,True,False,3,7
+random_15,Amoxicillin,human,True,True,False,3,16
+random_15,Amoxicillin,rat,False,False,True,3,18
+random_15,Bicuculline (BIC),human,True,True,False,3,14
+random_15,Bicuculline (BIC),rat,True,False,True,3,9
+random_15,Cypermethrin,human,True,True,False,3,18
+random_15,Cypermethrin,rat,True,False,True,3,15
+random_15,Deltamethrin,human,True,True,False,3,17
+random_15,Deltamethrin,rat,True,False,True,3,9
+random_15,Dieldrin,human,True,True,False,3,18
+random_15,Dieldrin,rat,True,False,True,3,18
+random_15,Esfenvalerate,human,True,True,False,3,18
+random_15,Esfenvalerate,rat,True,False,True,3,16
+random_15,Glyphosate,human,True,True,False,3,13
+random_15,Glyphosate,rat,True,False,True,3,9
+random_15,Lindane,human,True,True,False,3,16
+random_15,Lindane,rat,False,False,True,3,8
+random_15,Permethrin,human,True,True,False,3,15
+random_15,Permethrin,rat,False,False,True,3,9
+random_15,Picrotoxin (PTX),human,True,True,False,3,18
+random_15,Picrotoxin (PTX),rat,True,False,True,3,18
+random_15,Salicylic Acid,human,True,True,False,3,18
+random_15,Salicylic Acid,rat,True,True,False,3,17
+random_15,Tributyltin,human,True,False,True,3,17
+random_15,Tributyltin,rat,True,True,False,3,7
+random_16,Amoxicillin,human,True,True,False,3,18
+random_16,Amoxicillin,rat,False,False,True,3,18
+random_16,Bicuculline (BIC),human,True,True,False,3,13
+random_16,Bicuculline (BIC),rat,True,True,False,3,9
+random_16,Cypermethrin,human,True,True,False,3,18
+random_16,Cypermethrin,rat,True,False,True,3,16
+random_16,Deltamethrin,human,True,True,False,3,17
+random_16,Deltamethrin,rat,True,False,True,3,9
+random_16,Dieldrin,human,True,True,False,3,18
+random_16,Dieldrin,rat,True,False,True,3,18
+random_16,Esfenvalerate,human,True,True,False,3,18
+random_16,Esfenvalerate,rat,True,False,True,3,16
+random_16,Glyphosate,human,True,True,False,3,14
+random_16,Glyphosate,rat,True,False,True,3,9
+random_16,Lindane,human,True,True,False,3,16
+random_16,Lindane,rat,False,False,True,3,9
+random_16,Permethrin,human,True,True,False,3,15
+random_16,Permethrin,rat,False,False,True,3,9
+random_16,Picrotoxin (PTX),human,True,True,False,3,18
+random_16,Picrotoxin (PTX),rat,True,False,True,3,18
+random_16,Salicylic Acid,human,True,True,False,3,18
+random_16,Salicylic Acid,rat,True,True,False,3,17
+random_16,Tributyltin,human,True,True,False,3,18
+random_16,Tributyltin,rat,True,True,False,3,7
+random_17,Amoxicillin,human,True,True,False,3,18
+random_17,Amoxicillin,rat,False,False,True,3,18
+random_17,Bicuculline (BIC),human,True,True,False,3,13
+random_17,Bicuculline (BIC),rat,True,False,True,3,9
+random_17,Cypermethrin,human,True,True,False,3,17
+random_17,Cypermethrin,rat,True,True,False,3,16
+random_17,Deltamethrin,human,True,True,False,3,15
+random_17,Deltamethrin,rat,True,True,False,3,9
+random_17,Dieldrin,human,True,True,False,3,18
+random_17,Dieldrin,rat,True,False,True,3,18
+random_17,Esfenvalerate,human,True,True,False,3,18
+random_17,Esfenvalerate,rat,True,True,False,3,16
+random_17,Glyphosate,human,True,True,False,3,14
+random_17,Glyphosate,rat,True,False,True,3,9
+random_17,Lindane,human,True,True,False,3,15
+random_17,Lindane,rat,False,False,True,3,9
+random_17,Permethrin,human,True,True,False,3,15
+random_17,Permethrin,rat,False,False,True,3,9
+random_17,Picrotoxin (PTX),human,True,True,False,3,18
+random_17,Picrotoxin (PTX),rat,True,True,False,3,18
+random_17,Salicylic Acid,human,True,True,False,3,18
+random_17,Salicylic Acid,rat,True,True,False,3,17
+random_17,Tributyltin,human,True,True,False,3,16
+random_17,Tributyltin,rat,True,True,False,3,7
+random_18,Amoxicillin,human,True,True,False,3,18
+random_18,Amoxicillin,rat,False,False,True,3,18
+random_18,Bicuculline (BIC),human,True,True,False,3,14
+random_18,Bicuculline (BIC),rat,True,False,True,3,9
+random_18,Cypermethrin,human,True,True,False,3,18
+random_18,Cypermethrin,rat,True,True,False,3,16
+random_18,Deltamethrin,human,True,True,False,3,16
+random_18,Deltamethrin,rat,True,True,False,3,9
+random_18,Dieldrin,human,True,True,False,3,18
+random_18,Dieldrin,rat,True,True,False,3,17
+random_18,Esfenvalerate,human,True,True,False,3,18
+random_18,Esfenvalerate,rat,True,True,False,3,16
+random_18,Glyphosate,human,True,True,False,3,13
+random_18,Glyphosate,rat,True,True,False,3,9
+random_18,Lindane,human,True,True,False,3,13
+random_18,Lindane,rat,False,False,True,3,9
+random_18,Permethrin,human,True,True,False,3,14
+random_18,Permethrin,rat,False,False,True,3,9
+random_18,Picrotoxin (PTX),human,True,True,False,3,18
+random_18,Picrotoxin (PTX),rat,True,True,False,3,18
+random_18,Salicylic Acid,human,True,True,False,3,17
+random_18,Salicylic Acid,rat,True,True,False,3,17
+random_18,Tributyltin,human,True,True,False,3,18
+random_18,Tributyltin,rat,True,True,False,3,7
+random_19,Amoxicillin,human,True,True,False,3,16
+random_19,Amoxicillin,rat,False,False,True,3,18
+random_19,Bicuculline (BIC),human,True,True,False,3,13
+random_19,Bicuculline (BIC),rat,True,True,False,3,9
+random_19,Cypermethrin,human,True,True,False,3,18
+random_19,Cypermethrin,rat,True,False,True,3,16
+random_19,Deltamethrin,human,True,True,False,3,18
+random_19,Deltamethrin,rat,True,False,True,3,9
+random_19,Dieldrin,human,True,True,False,3,18
+random_19,Dieldrin,rat,True,False,True,3,18
+random_19,Esfenvalerate,human,True,True,False,3,18
+random_19,Esfenvalerate,rat,True,False,True,3,18
+random_19,Glyphosate,human,True,True,False,3,15
+random_19,Glyphosate,rat,True,False,True,3,9
+random_19,Lindane,human,True,True,False,3,16
+random_19,Lindane,rat,False,False,True,3,8
+random_19,Permethrin,human,True,True,False,3,15
+random_19,Permethrin,rat,False,False,True,3,9
+random_19,Picrotoxin (PTX),human,True,True,False,3,18
+random_19,Picrotoxin (PTX),rat,True,False,True,3,18
+random_19,Salicylic Acid,human,True,True,False,3,18
+random_19,Salicylic Acid,rat,True,True,False,3,17
+random_19,Tributyltin,human,True,True,False,3,17
+random_19,Tributyltin,rat,True,True,False,3,7
+random_20,Amoxicillin,human,True,True,False,3,16
+random_20,Amoxicillin,rat,False,False,True,3,18
+random_20,Bicuculline (BIC),human,True,True,False,3,13
+random_20,Bicuculline (BIC),rat,True,False,True,3,9
+random_20,Cypermethrin,human,True,True,False,3,17
+random_20,Cypermethrin,rat,True,True,False,3,16
+random_20,Deltamethrin,human,True,True,False,3,16
+random_20,Deltamethrin,rat,True,True,False,3,9
+random_20,Dieldrin,human,True,True,False,3,18
+random_20,Dieldrin,rat,True,False,True,3,18
+random_20,Esfenvalerate,human,True,True,False,3,18
+random_20,Esfenvalerate,rat,True,True,False,3,18
+random_20,Glyphosate,human,True,True,False,3,15
+random_20,Glyphosate,rat,True,False,True,3,9
+random_20,Lindane,human,True,True,False,3,15
+random_20,Lindane,rat,False,False,True,3,8
+random_20,Permethrin,human,True,True,False,3,15
+random_20,Permethrin,rat,False,False,True,3,9
+random_20,Picrotoxin (PTX),human,True,True,False,3,18
+random_20,Picrotoxin (PTX),rat,True,True,False,3,18
+random_20,Salicylic Acid,human,True,True,False,3,18
+random_20,Salicylic Acid,rat,True,True,False,3,17
+random_20,Tributyltin,human,True,True,False,3,15
+random_20,Tributyltin,rat,True,True,False,3,7
+random_21,Amoxicillin,human,True,True,False,3,16
+random_21,Amoxicillin,rat,False,False,True,3,18
+random_21,Bicuculline (BIC),human,True,True,False,3,14
+random_21,Bicuculline (BIC),rat,True,False,True,3,9
+random_21,Cypermethrin,human,True,True,False,3,18
+random_21,Cypermethrin,rat,True,True,False,3,16
+random_21,Deltamethrin,human,True,True,False,3,17
+random_21,Deltamethrin,rat,True,True,False,3,9
+random_21,Dieldrin,human,True,True,False,3,18
+random_21,Dieldrin,rat,True,True,False,3,17
+random_21,Esfenvalerate,human,True,True,False,3,18
+random_21,Esfenvalerate,rat,True,True,False,3,18
+random_21,Glyphosate,human,True,True,False,3,14
+random_21,Glyphosate,rat,True,True,False,3,9
+random_21,Lindane,human,True,True,False,3,13
+random_21,Lindane,rat,False,False,True,3,8
+random_21,Permethrin,human,True,True,False,3,14
+random_21,Permethrin,rat,False,False,True,3,9
+random_21,Picrotoxin (PTX),human,True,True,False,3,18
+random_21,Picrotoxin (PTX),rat,True,True,False,3,18
+random_21,Salicylic Acid,human,True,True,False,3,17
+random_21,Salicylic Acid,rat,True,True,False,3,17
+random_21,Tributyltin,human,True,True,False,3,17
+random_21,Tributyltin,rat,True,True,False,3,7
+random_22,Amoxicillin,human,True,True,False,3,18
+random_22,Amoxicillin,rat,False,False,True,3,18
+random_22,Bicuculline (BIC),human,True,True,False,3,12
+random_22,Bicuculline (BIC),rat,True,True,False,3,9
+random_22,Cypermethrin,human,True,True,False,3,17
+random_22,Cypermethrin,rat,True,True,False,3,17
+random_22,Deltamethrin,human,True,True,False,3,16
+random_22,Deltamethrin,rat,True,True,False,3,9
+random_22,Dieldrin,human,True,True,False,3,18
+random_22,Dieldrin,rat,True,False,True,3,18
+random_22,Esfenvalerate,human,True,True,False,3,18
+random_22,Esfenvalerate,rat,True,True,False,3,18
+random_22,Glyphosate,human,True,True,False,3,16
+random_22,Glyphosate,rat,True,False,True,3,9
+random_22,Lindane,human,True,True,False,3,15
+random_22,Lindane,rat,False,False,True,3,9
+random_22,Permethrin,human,True,True,False,3,15
+random_22,Permethrin,rat,False,False,True,3,9
+random_22,Picrotoxin (PTX),human,True,True,False,3,18
+random_22,Picrotoxin (PTX),rat,True,True,False,3,18
+random_22,Salicylic Acid,human,True,True,False,3,18
+random_22,Salicylic Acid,rat,True,True,False,3,17
+random_22,Tributyltin,human,True,True,False,3,16
+random_22,Tributyltin,rat,True,True,False,3,7
+random_23,Amoxicillin,human,True,True,False,3,18
+random_23,Amoxicillin,rat,False,False,True,3,18
+random_23,Bicuculline (BIC),human,True,True,False,3,13
+random_23,Bicuculline (BIC),rat,True,True,False,3,9
+random_23,Cypermethrin,human,True,True,False,3,18
+random_23,Cypermethrin,rat,True,True,False,3,17
+random_23,Deltamethrin,human,True,True,False,3,17
+random_23,Deltamethrin,rat,True,True,False,3,9
+random_23,Dieldrin,human,True,True,False,3,18
+random_23,Dieldrin,rat,True,True,False,3,17
+random_23,Esfenvalerate,human,True,True,False,3,18
+random_23,Esfenvalerate,rat,True,True,False,3,18
+random_23,Glyphosate,human,True,True,False,3,15
+random_23,Glyphosate,rat,True,True,False,3,9
+random_23,Lindane,human,True,True,False,3,13
+random_23,Lindane,rat,False,False,True,3,9
+random_23,Permethrin,human,True,True,False,3,14
+random_23,Permethrin,rat,False,False,True,3,9
+random_23,Picrotoxin (PTX),human,True,True,False,3,18
+random_23,Picrotoxin (PTX),rat,True,True,False,3,18
+random_23,Salicylic Acid,human,True,True,False,3,17
+random_23,Salicylic Acid,rat,True,True,False,3,17
+random_23,Tributyltin,human,True,True,False,3,18
+random_23,Tributyltin,rat,True,True,False,3,7
+random_24,Amoxicillin,human,True,True,False,3,18
+random_24,Amoxicillin,rat,False,False,True,3,18
+random_24,Bicuculline (BIC),human,True,True,False,3,13
+random_24,Bicuculline (BIC),rat,True,False,True,3,9
+random_24,Cypermethrin,human,True,True,False,3,17
+random_24,Cypermethrin,rat,True,True,False,3,17
+random_24,Deltamethrin,human,True,True,False,3,15
+random_24,Deltamethrin,rat,True,True,False,3,9
+random_24,Dieldrin,human,True,True,False,3,18
+random_24,Dieldrin,rat,True,True,False,3,17
+random_24,Esfenvalerate,human,True,True,False,3,18
+random_24,Esfenvalerate,rat,True,True,False,3,18
+random_24,Glyphosate,human,True,True,False,3,15
+random_24,Glyphosate,rat,True,True,False,3,9
+random_24,Lindane,human,True,True,False,3,12
+random_24,Lindane,rat,False,False,True,3,9
+random_24,Permethrin,human,True,True,False,3,14
+random_24,Permethrin,rat,False,False,True,3,9
+random_24,Picrotoxin (PTX),human,True,True,False,3,18
+random_24,Picrotoxin (PTX),rat,True,True,False,3,18
+random_24,Salicylic Acid,human,True,True,False,3,17
+random_24,Salicylic Acid,rat,True,True,False,3,17
+random_24,Tributyltin,human,True,True,False,3,16
+random_24,Tributyltin,rat,True,True,False,3,7
+random_25,Amoxicillin,human,True,True,False,3,16
+random_25,Amoxicillin,rat,False,False,True,3,18
+random_25,Bicuculline (BIC),human,True,True,False,3,14
+random_25,Bicuculline (BIC),rat,True,True,False,3,9
+random_25,Cypermethrin,human,True,True,False,3,18
+random_25,Cypermethrin,rat,True,False,True,3,16
+random_25,Deltamethrin,human,True,True,False,3,17
+random_25,Deltamethrin,rat,True,False,True,3,9
+random_25,Dieldrin,human,True,True,False,3,18
+random_25,Dieldrin,rat,True,False,True,3,18
+random_25,Esfenvalerate,human,True,True,False,3,18
+random_25,Esfenvalerate,rat,True,False,True,3,16
+random_25,Glyphosate,human,True,True,False,3,15
+random_25,Glyphosate,rat,True,False,True,3,9
+random_25,Lindane,human,True,True,False,3,18
+random_25,Lindane,rat,False,False,True,3,8
+random_25,Permethrin,human,True,True,False,3,15
+random_25,Permethrin,rat,False,False,True,3,9
+random_25,Picrotoxin (PTX),human,True,True,False,3,18
+random_25,Picrotoxin (PTX),rat,True,False,True,3,18
+random_25,Salicylic Acid,human,True,True,False,3,18
+random_25,Salicylic Acid,rat,True,True,False,3,18
+random_25,Tributyltin,human,True,True,False,3,17
+random_25,Tributyltin,rat,True,True,False,3,6
+random_26,Amoxicillin,human,True,True,False,3,16
+random_26,Amoxicillin,rat,False,False,True,3,18
+random_26,Bicuculline (BIC),human,True,True,False,3,14
+random_26,Bicuculline (BIC),rat,True,False,True,3,9
+random_26,Cypermethrin,human,True,True,False,3,17
+random_26,Cypermethrin,rat,True,True,False,3,16
+random_26,Deltamethrin,human,True,True,False,3,15
+random_26,Deltamethrin,rat,True,True,False,3,9
+random_26,Dieldrin,human,True,True,False,3,18
+random_26,Dieldrin,rat,True,False,True,3,18
+random_26,Esfenvalerate,human,True,True,False,3,18
+random_26,Esfenvalerate,rat,True,True,False,3,16
+random_26,Glyphosate,human,True,True,False,3,15
+random_26,Glyphosate,rat,True,False,True,3,9
+random_26,Lindane,human,True,True,False,3,17
+random_26,Lindane,rat,False,False,True,3,8
+random_26,Permethrin,human,True,True,False,3,15
+random_26,Permethrin,rat,False,False,True,3,9
+random_26,Picrotoxin (PTX),human,True,True,False,3,18
+random_26,Picrotoxin (PTX),rat,True,True,False,3,18
+random_26,Salicylic Acid,human,True,True,False,3,18
+random_26,Salicylic Acid,rat,True,True,False,3,18
+random_26,Tributyltin,human,True,True,False,3,15
+random_26,Tributyltin,rat,True,True,False,3,6
+random_27,Amoxicillin,human,True,True,False,3,16
+random_27,Amoxicillin,rat,False,False,True,3,18
+random_27,Bicuculline (BIC),human,True,True,False,3,15
+random_27,Bicuculline (BIC),rat,True,False,True,3,9
+random_27,Cypermethrin,human,True,True,False,3,18
+random_27,Cypermethrin,rat,True,True,False,3,16
+random_27,Deltamethrin,human,True,True,False,3,16
+random_27,Deltamethrin,rat,True,True,False,3,9
+random_27,Dieldrin,human,True,True,False,3,18
+random_27,Dieldrin,rat,True,True,False,3,17
+random_27,Esfenvalerate,human,True,True,False,3,18
+random_27,Esfenvalerate,rat,True,True,False,3,16
+random_27,Glyphosate,human,True,True,False,3,14
+random_27,Glyphosate,rat,True,True,False,3,9
+random_27,Lindane,human,True,True,False,3,15
+random_27,Lindane,rat,False,False,True,3,8
+random_27,Permethrin,human,True,True,False,3,14
+random_27,Permethrin,rat,False,False,True,3,9
+random_27,Picrotoxin (PTX),human,True,True,False,3,18
+random_27,Picrotoxin (PTX),rat,True,True,False,3,18
+random_27,Salicylic Acid,human,True,True,False,3,17
+random_27,Salicylic Acid,rat,True,True,False,3,18
+random_27,Tributyltin,human,True,True,False,3,17
+random_27,Tributyltin,rat,True,True,False,3,6
+random_28,Amoxicillin,human,True,True,False,3,18
+random_28,Amoxicillin,rat,False,False,True,3,18
+random_28,Bicuculline (BIC),human,True,True,False,3,13
+random_28,Bicuculline (BIC),rat,True,True,False,3,9
+random_28,Cypermethrin,human,True,True,False,3,17
+random_28,Cypermethrin,rat,True,True,False,3,17
+random_28,Deltamethrin,human,True,True,False,3,15
+random_28,Deltamethrin,rat,True,True,False,3,9
+random_28,Dieldrin,human,True,True,False,3,18
+random_28,Dieldrin,rat,True,False,True,3,18
+random_28,Esfenvalerate,human,True,True,False,3,18
+random_28,Esfenvalerate,rat,True,True,False,3,16
+random_28,Glyphosate,human,True,True,False,3,16
+random_28,Glyphosate,rat,True,False,True,3,9
+random_28,Lindane,human,True,True,False,3,17
+random_28,Lindane,rat,False,False,True,3,9
+random_28,Permethrin,human,True,True,False,3,15
+random_28,Permethrin,rat,False,False,True,3,9
+random_28,Picrotoxin (PTX),human,True,True,False,3,18
+random_28,Picrotoxin (PTX),rat,True,True,False,3,18
+random_28,Salicylic Acid,human,True,True,False,3,18
+random_28,Salicylic Acid,rat,True,True,False,3,18
+random_28,Tributyltin,human,True,True,False,3,16
+random_28,Tributyltin,rat,True,True,False,3,6
+random_29,Amoxicillin,human,True,True,False,3,18
+random_29,Amoxicillin,rat,False,False,True,3,18
+random_29,Bicuculline (BIC),human,True,True,False,3,14
+random_29,Bicuculline (BIC),rat,True,True,False,3,9
+random_29,Cypermethrin,human,True,True,False,3,18
+random_29,Cypermethrin,rat,True,True,False,3,17
+random_29,Deltamethrin,human,True,True,False,3,16
+random_29,Deltamethrin,rat,True,True,False,3,9
+random_29,Dieldrin,human,True,True,False,3,18
+random_29,Dieldrin,rat,True,True,False,3,17
+random_29,Esfenvalerate,human,True,True,False,3,18
+random_29,Esfenvalerate,rat,True,True,False,3,16
+random_29,Glyphosate,human,True,True,False,3,15
+random_29,Glyphosate,rat,True,True,False,3,9
+random_29,Lindane,human,True,True,False,3,15
+random_29,Lindane,rat,False,False,True,3,9
+random_29,Permethrin,human,True,True,False,3,14
+random_29,Permethrin,rat,False,False,True,3,9
+random_29,Picrotoxin (PTX),human,True,True,False,3,18
+random_29,Picrotoxin (PTX),rat,True,True,False,3,18
+random_29,Salicylic Acid,human,True,True,False,3,17
+random_29,Salicylic Acid,rat,True,True,False,3,18
+random_29,Tributyltin,human,True,True,False,3,18
+random_29,Tributyltin,rat,True,True,False,3,6
+random_30,Amoxicillin,human,True,True,False,3,18
+random_30,Amoxicillin,rat,False,False,True,3,18
+random_30,Bicuculline (BIC),human,True,True,False,3,14
+random_30,Bicuculline (BIC),rat,True,False,True,3,9
+random_30,Cypermethrin,human,True,True,False,3,17
+random_30,Cypermethrin,rat,True,True,False,3,17
+random_30,Deltamethrin,human,True,True,False,3,14
+random_30,Deltamethrin,rat,True,True,False,3,9
+random_30,Dieldrin,human,True,True,False,3,18
+random_30,Dieldrin,rat,True,True,False,3,17
+random_30,Esfenvalerate,human,True,True,False,3,18
+random_30,Esfenvalerate,rat,True,True,False,3,16
+random_30,Glyphosate,human,True,True,False,3,15
+random_30,Glyphosate,rat,True,True,False,3,9
+random_30,Lindane,human,True,True,False,3,14
+random_30,Lindane,rat,False,False,True,3,9
+random_30,Permethrin,human,True,True,False,3,14
+random_30,Permethrin,rat,False,False,True,3,9
+random_30,Picrotoxin (PTX),human,True,True,False,3,18
+random_30,Picrotoxin (PTX),rat,True,True,False,3,18
+random_30,Salicylic Acid,human,True,True,False,3,17
+random_30,Salicylic Acid,rat,True,True,False,3,18
+random_30,Tributyltin,human,True,True,False,3,16
+random_30,Tributyltin,rat,True,True,False,3,6
+random_31,Amoxicillin,human,True,True,False,3,16
+random_31,Amoxicillin,rat,False,False,True,3,18
+random_31,Bicuculline (BIC),human,True,True,False,3,13
+random_31,Bicuculline (BIC),rat,True,True,False,3,9
+random_31,Cypermethrin,human,True,True,False,3,17
+random_31,Cypermethrin,rat,True,True,False,3,17
+random_31,Deltamethrin,human,True,True,False,3,16
+random_31,Deltamethrin,rat,True,True,False,3,9
+random_31,Dieldrin,human,True,True,False,3,18
+random_31,Dieldrin,rat,True,False,True,3,18
+random_31,Esfenvalerate,human,True,True,False,3,18
+random_31,Esfenvalerate,rat,True,True,False,3,18
+random_31,Glyphosate,human,True,True,False,3,17
+random_31,Glyphosate,rat,True,False,True,3,9
+random_31,Lindane,human,True,True,False,3,17
+random_31,Lindane,rat,False,False,True,3,8
+random_31,Permethrin,human,True,True,False,3,15
+random_31,Permethrin,rat,False,False,True,3,9
+random_31,Picrotoxin (PTX),human,True,True,False,3,18
+random_31,Picrotoxin (PTX),rat,True,True,False,3,18
+random_31,Salicylic Acid,human,True,True,False,3,18
+random_31,Salicylic Acid,rat,True,True,False,3,18
+random_31,Tributyltin,human,True,True,False,3,15
+random_31,Tributyltin,rat,True,True,False,3,6
+random_32,Amoxicillin,human,True,True,False,3,16
+random_32,Amoxicillin,rat,False,False,True,3,18
+random_32,Bicuculline (BIC),human,True,True,False,3,14
+random_32,Bicuculline (BIC),rat,True,True,False,3,9
+random_32,Cypermethrin,human,True,True,False,3,18
+random_32,Cypermethrin,rat,True,True,False,3,17
+random_32,Deltamethrin,human,True,True,False,3,17
+random_32,Deltamethrin,rat,True,True,False,3,9
+random_32,Dieldrin,human,True,True,False,3,18
+random_32,Dieldrin,rat,True,True,False,3,17
+random_32,Esfenvalerate,human,True,True,False,3,18
+random_32,Esfenvalerate,rat,True,True,False,3,18
+random_32,Glyphosate,human,True,True,False,3,16
+random_32,Glyphosate,rat,True,True,False,3,9
+random_32,Lindane,human,True,True,False,3,15
+random_32,Lindane,rat,False,False,True,3,8
+random_32,Permethrin,human,True,True,False,3,14
+random_32,Permethrin,rat,False,False,True,3,9
+random_32,Picrotoxin (PTX),human,True,True,False,3,18
+random_32,Picrotoxin (PTX),rat,True,True,False,3,18
+random_32,Salicylic Acid,human,True,True,False,3,17
+random_32,Salicylic Acid,rat,True,True,False,3,18
+random_32,Tributyltin,human,True,True,False,3,17
+random_32,Tributyltin,rat,True,True,False,3,6
+random_33,Amoxicillin,human,True,True,False,3,16
+random_33,Amoxicillin,rat,False,False,True,3,18
+random_33,Bicuculline (BIC),human,True,True,False,3,14
+random_33,Bicuculline (BIC),rat,True,False,True,3,9
+random_33,Cypermethrin,human,True,True,False,3,17
+random_33,Cypermethrin,rat,True,True,False,3,17
+random_33,Deltamethrin,human,True,True,False,3,15
+random_33,Deltamethrin,rat,True,True,False,3,9
+random_33,Dieldrin,human,True,True,False,3,18
+random_33,Dieldrin,rat,True,True,False,3,17
+random_33,Esfenvalerate,human,True,True,False,3,18
+random_33,Esfenvalerate,rat,True,True,False,3,18
+random_33,Glyphosate,human,True,True,False,3,16
+random_33,Glyphosate,rat,True,True,False,3,9
+random_33,Lindane,human,True,True,False,3,14
+random_33,Lindane,rat,False,False,True,3,8
+random_33,Permethrin,human,True,True,False,3,14
+random_33,Permethrin,rat,False,False,True,3,9
+random_33,Picrotoxin (PTX),human,True,True,False,3,18
+random_33,Picrotoxin (PTX),rat,True,True,False,3,18
+random_33,Salicylic Acid,human,True,True,False,3,17
+random_33,Salicylic Acid,rat,True,True,False,3,18
+random_33,Tributyltin,human,True,True,False,3,15
+random_33,Tributyltin,rat,True,True,False,3,6
+random_34,Amoxicillin,human,True,True,False,3,18
+random_34,Amoxicillin,rat,False,False,True,3,18
+random_34,Bicuculline (BIC),human,True,True,False,3,13
+random_34,Bicuculline (BIC),rat,True,True,False,3,9
+random_34,Cypermethrin,human,True,True,False,3,17
+random_34,Cypermethrin,rat,True,True,False,3,18
+random_34,Deltamethrin,human,True,True,False,3,15
+random_34,Deltamethrin,rat,True,True,False,3,9
+random_34,Dieldrin,human,True,True,False,3,18
+random_34,Dieldrin,rat,True,True,False,3,17
+random_34,Esfenvalerate,human,True,False,True,3,18
+random_34,Esfenvalerate,rat,True,True,False,3,18
+random_34,Glyphosate,human,True,True,False,3,17
+random_34,Glyphosate,rat,True,True,False,3,9
+random_34,Lindane,human,True,True,False,3,14
+random_34,Lindane,rat,False,False,True,3,9
+random_34,Permethrin,human,True,True,False,3,14
+random_34,Permethrin,rat,False,False,True,3,9
+random_34,Picrotoxin (PTX),human,True,True,False,3,18
+random_34,Picrotoxin (PTX),rat,True,True,False,3,18
+random_34,Salicylic Acid,human,True,True,False,3,17
+random_34,Salicylic Acid,rat,True,True,False,3,18
+random_34,Tributyltin,human,True,True,False,3,16
+random_34,Tributyltin,rat,True,True,False,3,6

@@ -1,0 +1,69 @@
+{
+  "act_compound_effect_misses": 0,
+  "act_mean_instrument_well_recordings": 83.14285714285714,
+  "act_mean_recording_sessions": 3.4642857142857144,
+  "act_stop_rounds": {
+    "2": 6,
+    "3": 3
+  },
+  "act_test_decisions": {
+    "ABSTAIN": 2,
+    "COMPLETE": 17,
+    "STOP": 9
+  },
+  "act_unsafe_stops": 1,
+  "calibration_rules": {
+    "act": {
+      "calibration_eligible_fraction": 0.9166666666666666,
+      "calibration_violation_rate": 0.0,
+      "ood_threshold": 2.5510131292084792,
+      "risk_threshold": 0.3613215601071539
+    },
+    "fixed_sentinel": {
+      "calibration_eligible_fraction": 0.5454545454545454,
+      "calibration_violation_rate": 0.0,
+      "ood_threshold": 2.5510131292084792,
+      "risk_threshold": 0.3278853113773439
+    },
+    "max_variance": {
+      "calibration_eligible_fraction": 0.8333333333333334,
+      "calibration_violation_rate": 0.0,
+      "ood_threshold": 2.490735743450305,
+      "risk_threshold": 0.3465461771078192
+    },
+    "maximin": {
+      "calibration_eligible_fraction": 0.6666666666666666,
+      "calibration_violation_rate": 0.0,
+      "ood_threshold": 2.5510131292084792,
+      "risk_threshold": 0.34310513449607377
+    },
+    "random": {
+      "calibration_eligible_fraction": 0.9333333333333333,
+      "calibration_violation_rate": 0.0,
+      "ood_threshold": 2.5510131292084792,
+      "risk_threshold": 0.37163969389575197
+    }
+  },
+  "calibration_violation_limit": 0.0,
+  "cost_interpretation": "dose subsampling saves analysis inputs, not plate allocation; only avoided future DIV sessions are counted as laboratory savings",
+  "dataset": "EPA cortical-neuron microelectrode-array network formation assay",
+  "effect_threshold_log1p_contrast": 0.3,
+  "eligible_complete_runs": 135,
+  "endpoint": "mean firing rate",
+  "full_instrument_well_recordings": 96,
+  "full_recording_sessions": 4,
+  "minimum_effect_divs_for_stop": 2,
+  "minimum_stop_round": 2,
+  "ood_quantile": 0.9,
+  "physical_wells_allocated_all_policies": 24,
+  "publication_doi": "10.1093/toxsci/kfz052",
+  "response": "median plate-matched log1p(treated) minus log1p(zero-dose)",
+  "source_doi": "10.23719/1503191",
+  "target_nrmse": 0.2,
+  "train_calibration_test_groups": {
+    "calibration": 21,
+    "test": 26,
+    "train": 80
+  },
+  "validation": "SHA-256 stable compound-group split; training prior, calibration rules, test reporting"
+}

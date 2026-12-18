@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "ai_discovery_gate_rejected": true,
+    "development_evidence_labeled": true,
+    "early_stopping_disabled": true,
+    "effect_and_no_effect_never_overlap": true,
+    "four_mechanistic_layers_present": true,
+    "identical_reference_rows": true,
+    "incremental_active_groups_recomputes": true,
+    "incremental_recall_recomputes": true,
+    "metrics_recompute_adjacent_boundary_rule": true,
+    "metrics_recompute_direct_only": true,
+    "metrics_recompute_gates_agreement_release": true,
+    "metrics_recompute_strict_high_dose_rule": true,
+    "twelve_treated_plus_four_vehicle_cells": true
+  },
+  "schema": "gates-act-high-dose-falsification-independent-audit-v1",
+  "sha256": {
+    "high_dose_falsification_decisions.parquet": "ed834cb36159147a406ba71b598ac481e7e6f903238e18fe051ec4251e1474a1",
+    "high_dose_falsification_metrics.csv": "b33272f92db14780e2e7e8a6a0dbbce4c038caaf7ce773312466c34d515ff01d",
+    "high_dose_falsification_summary.json": "1134c9fdcdb2e5f7517f0c606532322caea2a5f5f1a7ca57540bd75cbfdcc9ac"
+  },
+  "status": "PASS"
+}
